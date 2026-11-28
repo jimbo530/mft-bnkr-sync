@@ -4234,14 +4234,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111915242435330160"
  },
  {
-  "band": "Rish",
-  "name": "The Good Way (We Grow Every Day)",
-  "triggers": [
-   "the good way (we grow every day)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111920288510193806"
- },
- {
   "band": "DD",
   "name": "Carry the Water",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the road made family"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126692656138830198"
+ },
+ {
+  "band": "Rish",
+  "name": "The Good Way (We Grow Every Day)",
+  "triggers": [
+   "the good way (we grow every day)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126745575928299931"
  }
 ]

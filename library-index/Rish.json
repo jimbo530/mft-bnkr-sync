@@ -225,14 +225,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Good Way (We Grow Every Day)",
-  "triggers": [
-   "the good way (we grow every day)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111920288510193806",
-  "tag": "$MfT"
- },
- {
   "name": "Plant It, Ye Giants",
   "triggers": [
    "plant it, ye giants"
@@ -406,6 +398,14 @@
    "wind beneath the spark"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126685117665992765",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Good Way (We Grow Every Day)",
+  "triggers": [
+   "the good way (we grow every day)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126745575928299931",
   "tag": "MfT"
  }
 ]
