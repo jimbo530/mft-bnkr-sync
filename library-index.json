@@ -4722,14 +4722,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113364724490342478"
  },
  {
-  "band": "DD",
-  "name": "The Road Made Family",
-  "triggers": [
-   "the road made family"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113369802186100769"
- },
- {
   "band": "Strut",
   "name": "We Throw The Party",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "wind beneath the spark"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126685117665992765"
+ },
+ {
+  "band": "DD",
+  "name": "The Road Made Family",
+  "triggers": [
+   "the road made family"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126692656138830198"
  }
 ]
