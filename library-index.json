@@ -5570,14 +5570,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115987119424393707"
  },
  {
-  "band": "NN",
-  "name": "Toast to Tomorrow",
-  "triggers": [
-   "toast to tomorrow"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116022340135862523"
- },
- {
   "band": "EBM",
   "name": "No Hands",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the good way (we grow every day)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126745575928299931"
+ },
+ {
+  "band": "NN",
+  "name": "Toast to Tomorrow",
+  "triggers": [
+   "toast to tomorrow"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126753079542374887"
  }
 ]
