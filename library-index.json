@@ -2722,14 +2722,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107204188295844019"
  },
  {
-  "band": "Rish",
-  "name": "Wind Beneath The Spark",
-  "triggers": [
-   "wind beneath the spark"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107209267723829354"
- },
- {
   "band": "MV",
   "name": "forest and sun   Jasmine",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "fast as the forge-fire"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126632258987507892"
+ },
+ {
+  "band": "Rish",
+  "name": "Wind Beneath The Spark",
+  "triggers": [
+   "wind beneath the spark"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126685117665992765"
  }
 ]

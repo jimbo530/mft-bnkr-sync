@@ -113,14 +113,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Wind Beneath The Spark",
-  "triggers": [
-   "wind beneath the spark"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107209267723829354",
-  "tag": "$MfT"
- },
- {
   "name": "The Planter's Rounds",
   "triggers": [
    "the planter's rounds"
@@ -406,6 +398,14 @@
    "the whole bar onchain"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126224525985550719",
+  "tag": "MfT"
+ },
+ {
+  "name": "Wind Beneath The Spark",
+  "triggers": [
+   "wind beneath the spark"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126685117665992765",
   "tag": "MfT"
  }
 ]
