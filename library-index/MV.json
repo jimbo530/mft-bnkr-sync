@@ -520,14 +520,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Digerie Dude - Photosynthesis of the Heart",
-  "triggers": [
-   "digerie dude - photosynthesis of the heart"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105976158680445368",
-  "tag": "$MfT"
- },
- {
   "name": "EBM - Meme to Green",
   "triggers": [
    "ebm - meme to green"
@@ -1301,6 +1293,14 @@
    "digerie dude - internet we dreamed of."
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126518973860597895",
+  "tag": "MfT"
+ },
+ {
+  "name": "Digerie Dude - Photosynthesis of the Heart",
+  "triggers": [
+   "digerie dude - photosynthesis of the heart"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126987104794095937",
   "tag": "MfT"
  }
 ]

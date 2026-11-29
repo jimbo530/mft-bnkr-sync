@@ -3473,19 +3473,6 @@
     "caption": "\"Side Effect\" — Elves of Ballinmoore\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2105976158680445368",
-    "translation": "Digerie Dude - Photosynthesis of the Heart",
-    "name": "Digerie Dude - Photosynthesis of the Heart",
-    "triggers": [
-      "digerie dude - photosynthesis of the heart"
-    ],
-    "band": "MV",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2105976158680445368",
-    "caption": "\"Digerie Dude - Photosynthesis of the Heart\"\nevery listen grows the jungle\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2105981200435229066",
     "translation": "EBM - Meme to Green",
     "name": "EBM - Meme to Green",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2126934242475036989",
     "caption": "\"March Of The Crownless\" — The Public Works\ngood tunes, real forests 🎵🌲\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2126987104794095937",
+    "translation": "Digerie Dude - Photosynthesis of the Heart",
+    "name": "Digerie Dude - Photosynthesis of the Heart",
+    "triggers": [
+      "digerie dude - photosynthesis of the heart"
+    ],
+    "band": "MV",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2126987104794095937",
+    "caption": "\"Digerie Dude - Photosynthesis of the Heart\"\ngrow with us 🌳🫶\n\nMfT"
   }
 ]
