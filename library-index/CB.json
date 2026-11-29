@@ -481,14 +481,6 @@
   "tag": "MfT"
  },
  {
-  "name": "Block by Block",
-  "triggers": [
-   "block by block"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2122948009591787942",
-  "tag": "MfT"
- },
- {
   "name": "Digerie Dude - Zoom Out",
   "triggers": [
    "digerie dude - zoom out"
@@ -558,6 +550,14 @@
    "eight inbound"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126866297308713388",
+  "tag": "MfT"
+ },
+ {
+  "name": "Block by Block",
+  "triggers": [
+   "block by block"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127168357178704343",
   "tag": "MfT"
  }
 ]
