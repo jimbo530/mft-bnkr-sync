@@ -4778,14 +4778,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113566085085630774"
  },
  {
-  "band": "CB",
-  "name": "Eight Inbound",
-  "triggers": [
-   "eight inbound"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113571126957711465"
- },
- {
   "band": "WarMachine",
   "name": "An Army Behind You",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "proof of good"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126813456053547175"
+ },
+ {
+  "band": "CB",
+  "name": "Eight Inbound",
+  "triggers": [
+   "eight inbound"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126866297308713388"
  }
 ]
