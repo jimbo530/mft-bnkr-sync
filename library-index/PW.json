@@ -33,14 +33,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "March Of The Crownless",
-  "triggers": [
-   "march of the crownless"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114653189622358368",
-  "tag": "$MfT"
- },
- {
   "name": "Cornerstone March",
   "triggers": [
    "cornerstone march"
@@ -63,5 +55,13 @@
   ],
   "xPost": "https://x.com/MemeForTrees/status/2118644640995856837",
   "tag": "$MfT"
+ },
+ {
+  "name": "March Of The Crownless",
+  "triggers": [
+   "march of the crownless"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126934242475036989",
+  "tag": "MfT"
  }
 ]

@@ -5130,14 +5130,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114617992516391392"
  },
  {
-  "band": "PW",
-  "name": "March Of The Crownless",
-  "triggers": [
-   "march of the crownless"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114653189622358368"
- },
- {
   "band": "Rish",
   "name": "The Town of the Cats",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "new soil"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126926698587271198"
+ },
+ {
+  "band": "PW",
+  "name": "March Of The Crownless",
+  "triggers": [
+   "march of the crownless"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126934242475036989"
  }
 ]
