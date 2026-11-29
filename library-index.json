@@ -4546,14 +4546,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112926896723841506"
  },
  {
-  "band": "JS",
-  "name": "Everybody Drinks",
-  "triggers": [
-   "everybody drinks"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112962127040229535"
- },
- {
   "band": "EBM",
   "name": "The Garden Watch",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "digerie dude - photosynthesis of the heart"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126987104794095937"
+ },
+ {
+  "band": "JS",
+  "name": "Everybody Drinks",
+  "triggers": [
+   "everybody drinks"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126994636115710135"
  }
 ]
