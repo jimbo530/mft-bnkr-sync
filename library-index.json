@@ -4202,14 +4202,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111834710368264556"
  },
  {
-  "band": "DD",
-  "name": "The Town That Grew A Monkey",
-  "triggers": [
-   "the town that grew a monkey"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111839774361153962"
- },
- {
   "band": "NN",
   "name": "Hoodies Keep Me Warm",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "eight inbound"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126866297308713388"
+ },
+ {
+  "band": "DD",
+  "name": "The Town That Grew A Monkey",
+  "triggers": [
+   "the town that grew a monkey"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126873853494194629"
  }
 ]
