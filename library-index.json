@@ -7746,14 +7746,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2124442843779317887"
  },
  {
-  "band": "Myco",
-  "name": "Play For Impact",
-  "triggers": [
-   "play for impact"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2124450375478468959"
- },
- {
   "band": "MV",
   "name": "Digerie Dude - Signal in the Noise",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "round up the good ones"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127107886257946859"
+ },
+ {
+  "band": "Myco",
+  "name": "Play For Impact",
+  "triggers": [
+   "play for impact"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127115438521766363"
  }
 ]
