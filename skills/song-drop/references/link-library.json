@@ -3460,19 +3460,6 @@
     "caption": "\"The Beat Votes Tomorrow\" — Bongo\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2105945951307194797",
-    "translation": "New Soil",
-    "name": "New Soil",
-    "triggers": [
-      "new soil"
-    ],
-    "band": "Myco",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2105945951307194797",
-    "caption": "\"- New Soil\" — Myco\nevery listen grows the jungle\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2105950974984556823",
     "translation": "Side Effect",
     "name": "Side Effect",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2126873853494194629",
     "caption": "\"The Town That Grew A Monkey\" — Digerie Dude\nstay amazing famitree 🌞🌱\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2126926698587271198",
+    "translation": "New Soil",
+    "name": "New Soil",
+    "triggers": [
+      "new soil"
+    ],
+    "band": "Myco",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2126926698587271198",
+    "caption": "\"- New Soil\" — Myco\nlisten, like, and share to fund forests 🎧🌳\n\nMfT"
   }
 ]

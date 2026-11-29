@@ -2130,14 +2130,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105920786707984561"
  },
  {
-  "band": "Myco",
-  "name": "New Soil",
-  "triggers": [
-   "new soil"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105945951307194797"
- },
- {
   "band": "EBM",
   "name": "Side Effect",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the town that grew a monkey"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126873853494194629"
+ },
+ {
+  "band": "Myco",
+  "name": "New Soil",
+  "triggers": [
+   "new soil"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2126926698587271198"
  }
 ]
