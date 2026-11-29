@@ -96,14 +96,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Gather the Light",
-  "triggers": [
-   "gather the light"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118712573725909373",
-  "tag": "$MfT"
- },
- {
   "name": "For the Tree and the Bees",
   "triggers": [
    "for the tree and the bees"
@@ -173,6 +165,14 @@
    "the lord who rules nobody"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126564307081073029",
+  "tag": "MfT"
+ },
+ {
+  "name": "Gather the Light",
+  "triggers": [
+   "gather the light"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127047482555109633",
   "tag": "MfT"
  }
 ]
