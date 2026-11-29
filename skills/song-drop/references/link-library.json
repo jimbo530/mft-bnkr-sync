@@ -6047,19 +6047,6 @@
     "caption": "\"Every Land Knows A Tyrant\" — Digerie Dude\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2110586522932072856",
-    "translation": "Digerie Dude - Stand Through the Storm",
-    "name": "Digerie Dude - Stand Through the Storm",
-    "triggers": [
-      "digerie dude - stand through the storm"
-    ],
-    "band": "MV",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2110586522932072856",
-    "caption": "\"Digerie Dude - Stand Through the Storm\"\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2110591560135946295",
     "translation": "Work now, dance later - Moon Rasta",
     "name": "Work now, dance later - Moon Rasta",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2127168357178704343",
     "caption": "\"Block by Block\" — CB\npaper hands plant trees too 🧻🌱\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2127175835140358433",
+    "translation": "Digerie Dude - Stand Through the Storm",
+    "name": "Digerie Dude - Stand Through the Storm",
+    "triggers": [
+      "digerie dude - stand through the storm"
+    ],
+    "band": "MV",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2127175835140358433",
+    "caption": "\"Digerie Dude - Stand Through the Storm\"\nforests go up 🌲📈\n\nMfT"
   }
 ]

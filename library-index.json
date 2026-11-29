@@ -3723,14 +3723,6 @@
  },
  {
   "band": "MV",
-  "name": "Digerie Dude - Stand Through the Storm",
-  "triggers": [
-   "digerie dude - stand through the storm"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110586522932072856"
- },
- {
-  "band": "MV",
   "name": "Work now, dance later - Moon Rasta",
   "triggers": [
    "work now, dance later - moon rasta"
@@ -8432,5 +8424,13 @@
    "block by block"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127168357178704343"
+ },
+ {
+  "band": "MV",
+  "name": "Digerie Dude - Stand Through the Storm",
+  "triggers": [
+   "digerie dude - stand through the storm"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127175835140358433"
  }
 ]
