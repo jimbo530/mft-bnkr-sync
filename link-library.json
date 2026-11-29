@@ -5995,19 +5995,6 @@
     "caption": "\"Biggins Mcjamin - Math isn't Mathing\"\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2110470757167894755",
-    "translation": "Build It Anyway",
-    "name": "Build It Anyway",
-    "triggers": [
-      "build it anyway"
-    ],
-    "band": "DD",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2110470757167894755",
-    "caption": "\"Build It Anyway\" — Digerie Dude\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2110505984053457021",
     "translation": "Every Ovation a Tree",
     "name": "Every Ovation a Tree",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2127047482555109633",
     "caption": "\"Gather the Light\" — ALAN\nself-watering money tree 🌳💧📈\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2127055039055163629",
+    "translation": "Build It Anyway",
+    "name": "Build It Anyway",
+    "triggers": [
+      "build it anyway"
+    ],
+    "band": "DD",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2127055039055163629",
+    "caption": "\"Build It Anyway\" — Digerie Dude\nbag pumps. trees grow. 🌳🔥\n\nMfT"
   }
 ]

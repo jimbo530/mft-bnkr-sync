@@ -185,14 +185,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Build It Anyway",
-  "triggers": [
-   "build it anyway"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110470757167894755",
-  "tag": "$MfT"
- },
- {
   "name": "Every Land Knows A Tyrant",
   "triggers": [
    "every land knows a tyrant"
@@ -534,6 +526,14 @@
    "the town that grew a monkey"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126873853494194629",
+  "tag": "MfT"
+ },
+ {
+  "name": "Build It Anyway",
+  "triggers": [
+   "build it anyway"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127055039055163629",
   "tag": "MfT"
  }
 ]

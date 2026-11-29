@@ -3690,14 +3690,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110465735625465967"
  },
  {
-  "band": "DD",
-  "name": "Build It Anyway",
-  "triggers": [
-   "build it anyway"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110470757167894755"
- },
- {
   "band": "NN",
   "name": "Every Ovation a Tree",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "gather the light"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127047482555109633"
+ },
+ {
+  "band": "DD",
+  "name": "Build It Anyway",
+  "triggers": [
+   "build it anyway"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127055039055163629"
  }
 ]
