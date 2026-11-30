@@ -1258,14 +1258,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2104420856290062646"
  },
  {
-  "band": "Rish",
-  "name": "Name Yer Monkey",
-  "triggers": [
-   "name yer monkey"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104440985262444616"
- },
- {
   "band": "JS",
   "name": "Penny By Penny",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "eight banners moving"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127417412790165669"
+ },
+ {
+  "band": "Rish",
+  "name": "Name Yer Monkey",
+  "triggers": [
+   "name yer monkey"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127470264338260319"
  }
 ]

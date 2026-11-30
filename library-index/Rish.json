@@ -33,14 +33,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Name Yer Monkey",
-  "triggers": [
-   "name yer monkey"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104440985262444616",
-  "tag": "$MfT"
- },
- {
   "name": "The Plantin' Crew",
   "triggers": [
    "the plantin' crew"
@@ -406,6 +398,14 @@
    "round up the good ones"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127107886257946859",
+  "tag": "MfT"
+ },
+ {
+  "name": "Name Yer Monkey",
+  "triggers": [
+   "name yer monkey"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127470264338260319",
   "tag": "MfT"
  }
 ]
