@@ -7066,14 +7066,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2121981599537340566"
  },
  {
-  "band": "MR",
-  "name": "Love Is The Power",
-  "triggers": [
-   "love is the power"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2122034448334012638"
- },
- {
   "band": "DD",
   "name": "(QUIET REVOLUTION OF LOVE)",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the more love you give - biggins mcjamin"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127530671350374744"
+ },
+ {
+  "band": "MR",
+  "name": "Love Is The Power",
+  "triggers": [
+   "love is the power"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127538219684135063"
  }
 ]

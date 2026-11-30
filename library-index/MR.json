@@ -433,14 +433,6 @@
   "tag": "MfT"
  },
  {
-  "name": "Love Is The Power",
-  "triggers": [
-   "love is the power"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2122034448334012638",
-  "tag": "MfT"
- },
- {
   "name": "Opportunity To Be Great",
   "triggers": [
    "opportunity to be great"
@@ -462,6 +454,14 @@
    "children of the living web"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126458577564864822",
+  "tag": "MfT"
+ },
+ {
+  "name": "Love Is The Power",
+  "triggers": [
+   "love is the power"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127538219684135063",
   "tag": "MfT"
  }
 ]
