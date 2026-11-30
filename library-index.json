@@ -4098,14 +4098,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111673655029616752"
  },
  {
-  "band": "DGT",
-  "name": "Party While You're Here",
-  "triggers": [
-   "party while you're here"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111678734033949028"
- },
- {
   "band": "JS",
   "name": "First Seat",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "built to outlast"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127357015802417159"
+ },
+ {
+  "band": "DGT",
+  "name": "Party While You're Here",
+  "triggers": [
+   "party while you're here"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127409909306171824"
  }
 ]
