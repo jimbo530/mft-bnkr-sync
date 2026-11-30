@@ -3106,14 +3106,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108120266135961638"
  },
  {
-  "band": "JS",
-  "name": "A Buck and an Acorn",
-  "triggers": [
-   "a buck and an acorn"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108125248583303441"
- },
- {
   "band": "Strut",
   "name": "Plant It Loud",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "onchain forest"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127236226553905219"
+ },
+ {
+  "band": "JS",
+  "name": "A Buck and an Acorn",
+  "triggers": [
+   "a buck and an acorn"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127289069864374379"
  }
 ]

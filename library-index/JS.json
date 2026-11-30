@@ -233,14 +233,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "A Buck and an Acorn",
-  "triggers": [
-   "a buck and an acorn"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108125248583303441",
-  "tag": "$MfT"
- },
- {
   "name": "Blockchain Boogie",
   "triggers": [
    "blockchain boogie"
@@ -782,6 +774,14 @@
    "everybody drinks"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126994636115710135",
+  "tag": "MfT"
+ },
+ {
+  "name": "A Buck and an Acorn",
+  "triggers": [
+   "a buck and an acorn"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127289069864374379",
   "tag": "MfT"
  }
 ]
