@@ -1834,14 +1834,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105392275781996720"
  },
  {
-  "band": "EBM",
-  "name": "Eight Banners Moving",
-  "triggers": [
-   "eight banners moving"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105412437574857103"
- },
- {
   "band": "MR",
   "name": "How You Made Them Feel",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "party while you're here"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127409909306171824"
+ },
+ {
+  "band": "EBM",
+  "name": "Eight Banners Moving",
+  "triggers": [
+   "eight banners moving"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127417412790165669"
  }
 ]
