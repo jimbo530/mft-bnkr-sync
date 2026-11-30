@@ -8699,19 +8699,6 @@
     "caption": "\"- Mycelium Never Empties\" — Myco\nlisten, like, and share to fund forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2115423284049174853",
-    "translation": "The Grove Remembers Who Showed Up",
-    "name": "The Grove Remembers Who Showed Up",
-    "triggers": [
-      "the grove remembers who showed up"
-    ],
-    "band": "EBM",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2115423284049174853",
-    "caption": "\"The Grove Remembers Who Showed Up\" — Elves of Ballinmoore\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2115458519130341504",
     "translation": "- The Beats Hit Different (When They Fund Forests)",
     "name": "- The Beats Hit Different (When They Fund Forests)",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2127175835140358433",
     "caption": "\"Digerie Dude - Stand Through the Storm\"\nforests go up 🌲📈\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2127228639682932834",
+    "translation": "The Grove Remembers Who Showed Up",
+    "name": "The Grove Remembers Who Showed Up",
+    "triggers": [
+      "the grove remembers who showed up"
+    ],
+    "band": "EBM",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2127228639682932834",
+    "caption": "\"The Grove Remembers Who Showed Up\" — Elves of Ballinmoore\npress play, plant trees ▶️🌲\n\nMfT"
   }
 ]
