@@ -1307,14 +1307,6 @@
  },
  {
   "band": "MV",
-  "name": "EBM- Alliance",
-  "triggers": [
-   "ebm- alliance"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104516500065337450"
- },
- {
-  "band": "MV",
   "name": "Green Hearts- Moon Rasta",
   "triggers": [
    "green hearts- moon rasta"
@@ -8432,5 +8424,13 @@
    "a buck and an acorn"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127289069864374379"
+ },
+ {
+  "band": "MV",
+  "name": "EBM- Alliance",
+  "triggers": [
+   "ebm- alliance"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127296641128427959"
  }
 ]
