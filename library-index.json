@@ -7202,14 +7202,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2122698828360851764"
  },
  {
-  "band": "NN",
-  "name": "1000 Futures",
-  "triggers": [
-   "1000 futures"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2122706358604611925"
- },
- {
   "band": "MV",
   "name": "Natalie 1000 futures",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the wall that never falls"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127651464780620110"
+ },
+ {
+  "band": "NN",
+  "name": "1000 Futures",
+  "triggers": [
+   "1000 futures"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127658955832787045"
  }
 ]

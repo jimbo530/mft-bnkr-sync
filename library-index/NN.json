@@ -313,14 +313,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "1000 Futures",
-  "triggers": [
-   "1000 futures"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2122706358604611925",
-  "tag": "MfT"
- },
- {
   "name": "Velvet And Valor",
   "triggers": [
    "velvet and valor"
@@ -390,6 +382,14 @@
    "open the jungle door"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127598568437375133",
+  "tag": "MfT"
+ },
+ {
+  "name": "1000 Futures",
+  "triggers": [
+   "1000 futures"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127658955832787045",
   "tag": "MfT"
  }
 ]
