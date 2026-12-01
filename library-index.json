@@ -2507,14 +2507,6 @@
  },
  {
   "band": "MV",
-  "name": "Dance to Defend The Earth",
-  "triggers": [
-   "dance to defend the earth"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106872021422330233"
- },
- {
-  "band": "MV",
   "name": "EBM- more love",
   "triggers": [
    "ebm- more love"
@@ -8432,5 +8424,13 @@
    "growalition"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127832654200402127"
+ },
+ {
+  "band": "MV",
+  "name": "Dance to Defend The Earth",
+  "triggers": [
+   "dance to defend the earth"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127840208183792119"
  }
 ]
