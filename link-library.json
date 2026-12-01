@@ -3161,19 +3161,6 @@
     "caption": "\"The Bringing-In\" — Rish\nevery listen grows the jungle\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2105638926392111217",
-    "translation": "Canopy Law",
-    "name": "Canopy Law",
-    "triggers": [
-      "canopy law"
-    ],
-    "band": "EBM",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2105638926392111217",
-    "caption": "\"Canopy Law\" — Elves of Ballinmoore\nevery listen grows the jungle\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2105643975017152587",
     "translation": "For the Short Lived",
     "name": "For the Short Lived",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2127719401424134518",
     "caption": "\"A Pouch That Holds It All\" — Digerie Dude\nlove you famitree 🌲💚\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2127772203236175944",
+    "translation": "Canopy Law",
+    "name": "Canopy Law",
+    "triggers": [
+      "canopy law"
+    ],
+    "band": "EBM",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2127772203236175944",
+    "caption": "\"Canopy Law\" — Elves of Ballinmoore\npaper hands plant trees too 🧻🌱\n\nMfT"
   }
 ]
