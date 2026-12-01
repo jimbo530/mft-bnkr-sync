@@ -1104,14 +1104,6 @@
   "tag": "MfT"
  },
  {
-  "name": "growalition",
-  "triggers": [
-   "growalition"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2123008314241937612",
-  "tag": "MfT"
- },
- {
   "name": "Digerie Dude- We Grow",
   "triggers": [
    "digerie dude- we grow"
@@ -1301,6 +1293,14 @@
    "the more love you give - biggins mcjamin"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127530671350374744",
+  "tag": "MfT"
+ },
+ {
+  "name": "growalition",
+  "triggers": [
+   "growalition"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127832654200402127",
   "tag": "MfT"
  }
 ]
