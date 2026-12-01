@@ -3954,14 +3954,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111396850771132504"
  },
  {
-  "band": "RickyBobbie",
-  "name": "Fastest Word in the Sky",
-  "triggers": [
-   "fastest word in the sky"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111437059281830310"
- },
- {
   "band": "Rish",
   "name": "Will Ye March",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "dance to defend the earth"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127840208183792119"
+ },
+ {
+  "band": "RickyBobbie",
+  "name": "Fastest Word in the Sky",
+  "triggers": [
+   "fastest word in the sky"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127893002580299978"
  }
 ]
