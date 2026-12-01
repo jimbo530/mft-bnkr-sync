@@ -4490,14 +4490,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113042604187123742"
  },
  {
-  "band": "WarMachine",
-  "name": "The Wall That Never Falls",
-  "triggers": [
-   "the wall that never falls"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113082916544675992"
- },
- {
   "band": "HammerTone",
   "name": "The Hall That Wouldn't Fall",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "open the jungle door"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127598568437375133"
+ },
+ {
+  "band": "WarMachine",
+  "name": "The Wall That Never Falls",
+  "triggers": [
+   "the wall that never falls"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127651464780620110"
  }
 ]

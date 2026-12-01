@@ -105,14 +105,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Wall That Never Falls",
-  "triggers": [
-   "the wall that never falls"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113082916544675992",
-  "tag": "$MfT"
- },
- {
   "name": "An Army Behind You",
   "triggers": [
    "an army behind you"
@@ -190,6 +182,14 @@
    "fast as the forge-fire"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126632258987507892",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Wall That Never Falls",
+  "triggers": [
+   "the wall that never falls"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127651464780620110",
   "tag": "MfT"
  }
 ]
