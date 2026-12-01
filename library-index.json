@@ -6106,14 +6106,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2117879532912885913"
  },
  {
-  "band": "Strut",
-  "name": "Throw The Party Now",
-  "triggers": [
-   "throw the party now"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117914723165393293"
- },
- {
   "band": "PW",
   "name": "Cornerstone March",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "1000 futures"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127658955832787045"
+ },
+ {
+  "band": "Strut",
+  "name": "Throw The Party Now",
+  "triggers": [
+   "throw the party now"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127711803639525671"
  }
 ]
