@@ -393,14 +393,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Finally Found The One",
-  "triggers": [
-   "finally found the one"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112000762184089970",
-  "tag": "$MfT"
- },
- {
   "name": "Pull Up a Stoop",
   "triggers": [
    "pull up a stoop"
@@ -782,6 +774,14 @@
    "a buck and an acorn"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127289069864374379",
+  "tag": "MfT"
+ },
+ {
+  "name": "Finally Found The One",
+  "triggers": [
+   "finally found the one"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127591118137102716",
   "tag": "MfT"
  }
 ]
