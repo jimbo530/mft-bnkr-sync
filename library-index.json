@@ -3043,14 +3043,6 @@
  },
  {
   "band": "Myco",
-  "name": "Forever Locked",
-  "triggers": [
-   "forever locked"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108095053570691187"
- },
- {
-  "band": "Myco",
   "name": "- Two Currents, One Flow",
   "triggers": [
    "- two currents, one flow"
@@ -8432,5 +8424,13 @@
    "fastest word in the sky"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127893002580299978"
+ },
+ {
+  "band": "Myco",
+  "name": "Forever Locked",
+  "triggers": [
+   "forever locked"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127900583428288822"
  }
 ]
