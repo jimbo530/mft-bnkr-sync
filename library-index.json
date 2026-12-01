@@ -3730,14 +3730,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110672075987771712"
  },
  {
-  "band": "NN",
-  "name": "Open The Jungle Door",
-  "triggers": [
-   "open the jungle door"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110712340832198809"
- },
- {
   "band": "JS",
   "name": "Move Like Magic",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "finally found the one"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127591118137102716"
+ },
+ {
+  "band": "NN",
+  "name": "Open The Jungle Door",
+  "triggers": [
+   "open the jungle door"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127598568437375133"
  }
 ]
