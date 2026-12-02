@@ -3474,14 +3474,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2109167162799603751"
  },
  {
-  "band": "Rish",
-  "name": "The Mending",
-  "triggers": [
-   "the mending"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2109172182043553988"
- },
- {
   "band": "Myco",
   "name": "Bloom on the Blockchain",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "quick word, quick run"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127953395340210337"
+ },
+ {
+  "band": "Rish",
+  "name": "The Mending",
+  "triggers": [
+   "the mending"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127960982869750148"
  }
 ]

@@ -137,14 +137,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Mending",
-  "triggers": [
-   "the mending"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2109172182043553988",
-  "tag": "$MfT"
- },
- {
   "name": "Let's Grow",
   "triggers": [
    "let's grow"
@@ -406,6 +398,14 @@
    "name yer monkey"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127470264338260319",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Mending",
+  "triggers": [
+   "the mending"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2127960982869750148",
   "tag": "MfT"
  }
 ]
