@@ -5627,14 +5627,6 @@
  },
  {
   "band": "DD",
-  "name": "Dance The World We Want",
-  "triggers": [
-   "dance the world we want"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116913162674921668"
- },
- {
-  "band": "DD",
   "name": "Everybody In",
   "triggers": [
    "everybody in"
@@ -8432,5 +8424,13 @@
    "regen rise"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128081793995735262"
+ },
+ {
+  "band": "DD",
+  "name": "Dance The World We Want",
+  "triggers": [
+   "dance the world we want"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128134594000027754"
  }
 ]
