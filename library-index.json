@@ -5651,14 +5651,6 @@
  },
  {
   "band": "Myco",
-  "name": "- Build The Future",
-  "triggers": [
-   "- build the future"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116993726476148996"
- },
- {
-  "band": "Myco",
   "name": "- Dream Out Loud",
   "triggers": [
    "- dream out loud"
@@ -8432,5 +8424,13 @@
    "dance the world we want"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128134594000027754"
+ },
+ {
+  "band": "Myco",
+  "name": "- Build The Future",
+  "triggers": [
+   "- build the future"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128142178882867675"
  }
 ]
