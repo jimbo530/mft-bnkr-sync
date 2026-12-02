@@ -5074,14 +5074,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115136366526828630"
  },
  {
-  "band": "Rish",
-  "name": "The Hillside Remembers",
-  "triggers": [
-   "the hillside remembers"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115176668868321547"
- },
- {
   "band": "EBM",
   "name": "Mutiny",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the well that never runs dry"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128194983987482873"
+ },
+ {
+  "band": "Rish",
+  "name": "The Hillside Remembers",
+  "triggers": [
+   "the hillside remembers"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128202529418662325"
  }
 ]

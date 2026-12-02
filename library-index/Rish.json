@@ -281,14 +281,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Hillside Remembers",
-  "triggers": [
-   "the hillside remembers"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115176668868321547",
-  "tag": "$MfT"
- },
- {
   "name": "Bread and Water",
   "triggers": [
    "bread and water"
@@ -406,6 +398,14 @@
    "the mending"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127960982869750148",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Hillside Remembers",
+  "triggers": [
+   "the hillside remembers"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128202529418662325",
   "tag": "MfT"
  }
 ]
