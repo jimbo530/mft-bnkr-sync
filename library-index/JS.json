@@ -265,14 +265,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Living It Up",
-  "triggers": [
-   "living it up"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108563200249655458",
-  "tag": "$MfT"
- },
- {
   "name": "The Block Plants Oaks",
   "triggers": [
    "the block plants oaks"
@@ -782,6 +774,14 @@
    "finally found the one"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2127591118137102716",
+  "tag": "MfT"
+ },
+ {
+  "name": "Living It Up",
+  "triggers": [
+   "living it up"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128255392668897508",
   "tag": "MfT"
  }
 ]

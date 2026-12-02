@@ -3218,14 +3218,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108527986194452579"
  },
  {
-  "band": "JS",
-  "name": "Living It Up",
-  "triggers": [
-   "living it up"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108563200249655458"
- },
- {
   "band": "DD",
   "name": "Signal in the Noise",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the hillside remembers"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128202529418662325"
+ },
+ {
+  "band": "JS",
+  "name": "Living It Up",
+  "triggers": [
+   "living it up"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128255392668897508"
  }
 ]
