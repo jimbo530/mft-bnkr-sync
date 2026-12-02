@@ -4114,14 +4114,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112081301910016348"
  },
  {
-  "band": "RickyBobbie",
-  "name": "The Well That Never Runs Dry",
-  "triggers": [
-   "the well that never runs dry"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112116563557900467"
- },
- {
   "band": "WarMachine",
   "name": "Da Long Road",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "- build the future"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128142178882867675"
+ },
+ {
+  "band": "RickyBobbie",
+  "name": "The Well That Never Runs Dry",
+  "triggers": [
+   "the well that never runs dry"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128194983987482873"
  }
 ]
