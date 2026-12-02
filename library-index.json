@@ -1850,14 +1850,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105487941900325272"
  },
  {
-  "band": "Rish",
-  "name": "That's How We Grow",
-  "triggers": [
-   "that's how we grow"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105513096529739881"
- },
- {
   "band": "EBM",
   "name": "Un Rugables",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "living it up"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128255392668897508"
+ },
+ {
+  "band": "Rish",
+  "name": "That's How We Grow",
+  "triggers": [
+   "that's how we grow"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128262942827168147"
  }
 ]
