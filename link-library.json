@@ -4682,19 +4682,6 @@
     "caption": "\"Move Your Feet, Fund The Forest\" — Myco\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2107762917638570454",
-    "translation": "Communities",
-    "name": "Communities",
-    "triggers": [
-      "communities"
-    ],
-    "band": "DD",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2107762917638570454",
-    "caption": "\"Communities\" — Digerie Dude\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2107788095143780591",
     "translation": "March to the Time War",
     "name": "March to the Time War",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2128021385863667785",
     "caption": "\"Something Real to Hold\" — Gurdy\npaper hands plant trees too 🧻🌱\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2128074233158783132",
+    "translation": "Communities",
+    "name": "Communities",
+    "triggers": [
+      "communities"
+    ],
+    "band": "DD",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2128074233158783132",
+    "caption": "\"Communities\" — Digerie Dude\nthis bag pumps itself while funding forests 🌲📈\n\nMfT"
   }
 ]

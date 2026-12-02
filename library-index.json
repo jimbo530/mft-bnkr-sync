@@ -2882,14 +2882,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107727693265457154"
  },
  {
-  "band": "DD",
-  "name": "Communities",
-  "triggers": [
-   "communities"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107762917638570454"
- },
- {
   "band": "WarMachine",
   "name": "March to the Time War",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "something real to hold"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128021385863667785"
+ },
+ {
+  "band": "DD",
+  "name": "Communities",
+  "triggers": [
+   "communities"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128074233158783132"
  }
 ]
