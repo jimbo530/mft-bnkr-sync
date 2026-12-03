@@ -4812,19 +4812,6 @@
     "caption": "\"Sign On\" — Ricky Bobbie\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2108090070624260591",
-    "translation": "Stands On Its Own",
-    "name": "Stands On Its Own",
-    "triggers": [
-      "stands on its own"
-    ],
-    "band": "JS",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2108090070624260591",
-    "caption": "\"Stands On Its Own\" — Jony Sings\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2108120266135961638",
     "translation": "- Two Currents, One Flow",
     "name": "- Two Currents, One Flow",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2128617815909290123",
     "caption": "\"BASE BASE BASE\" — CB\nlisten, like, and share to fund forests 🎧🌳\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2128625346463285259",
+    "translation": "Stands On Its Own",
+    "name": "Stands On Its Own",
+    "triggers": [
+      "stands on its own"
+    ],
+    "band": "JS",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2128625346463285259",
+    "caption": "\"Stands On Its Own\" — Jony Sings\nevery trade waters the forest 💧🌳\n\nMfT"
   }
 ]

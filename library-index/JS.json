@@ -217,14 +217,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Stands On Its Own",
-  "triggers": [
-   "stands on its own"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108090070624260591",
-  "tag": "$MfT"
- },
- {
   "name": "Blockchain Boogie",
   "triggers": [
    "blockchain boogie"
@@ -782,6 +774,14 @@
    "every day is an opportunity"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128436621720662149",
+  "tag": "MfT"
+ },
+ {
+  "name": "Stands On Its Own",
+  "triggers": [
+   "stands on its own"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128625346463285259",
   "tag": "MfT"
  }
 ]

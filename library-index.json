@@ -2962,14 +2962,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108064896298459342"
  },
  {
-  "band": "JS",
-  "name": "Stands On Its Own",
-  "triggers": [
-   "stands on its own"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108090070624260591"
- },
- {
   "band": "Myco",
   "name": "- Two Currents, One Flow",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "base base base"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128617815909290123"
+ },
+ {
+  "band": "JS",
+  "name": "Stands On Its Own",
+  "triggers": [
+   "stands on its own"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128625346463285259"
  }
 ]
