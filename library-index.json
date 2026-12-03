@@ -2370,14 +2370,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106570028246089868"
  },
  {
-  "band": "MV",
-  "name": "carry the light, G.O.A.T.",
-  "triggers": [
-   "carry the light, g.o.a.t."
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106575103748166092"
- },
- {
   "band": "MR",
   "name": "Give It Back Green",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "that's how we grow"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128262942827168147"
+ },
+ {
+  "band": "MV",
+  "name": "carry the light, G.O.A.T.",
+  "triggers": [
+   "carry the light, g.o.a.t."
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128315832581161249"
  }
 ]
