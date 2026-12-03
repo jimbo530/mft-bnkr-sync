@@ -7442,14 +7442,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2124503222542848380"
  },
  {
-  "band": "CB",
-  "name": "Need More Base",
-  "triggers": [
-   "need more base"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2124510781953699988"
- },
- {
   "band": "MV",
   "name": "Isle of 1,000 kingdoms Jasmine",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "carry the light, g.o.a.t."
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128315832581161249"
+ },
+ {
+  "band": "CB",
+  "name": "Need More Base",
+  "triggers": [
+   "need more base"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128323373910360562"
  }
 ]
