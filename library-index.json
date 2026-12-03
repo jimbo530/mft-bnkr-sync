@@ -5290,14 +5290,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116183394291740724"
  },
  {
-  "band": "Strut",
-  "name": "Bow To Nobody (Dance With Everybody)",
-  "triggers": [
-   "bow to nobody (dance with everybody)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116188432191922321"
- },
- {
   "band": "Myco",
   "name": "Rain Is the Reason",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "plant 'em where the ledger can't reach"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128504599707361734"
+ },
+ {
+  "band": "Strut",
+  "name": "Bow To Nobody (Dance With Everybody)",
+  "triggers": [
+   "bow to nobody (dance with everybody)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128557395966152833"
  }
 ]
