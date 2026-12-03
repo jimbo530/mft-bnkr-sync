@@ -5354,14 +5354,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116349450293580197"
  },
  {
-  "band": "DGT",
-  "name": "Plant 'Em Where the Ledger Can't Reach",
-  "triggers": [
-   "plant 'em where the ledger can't reach"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116384782305099989"
- },
- {
   "band": "Bongo",
   "name": "The Hungry Drum",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "building for the bulls"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128497104964272516"
+ },
+ {
+  "band": "DGT",
+  "name": "Plant 'Em Where the Ledger Can't Reach",
+  "triggers": [
+   "plant 'em where the ledger can't reach"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128504599707361734"
  }
 ]
