@@ -73,14 +73,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Every Day Is An Opportunity",
-  "triggers": [
-   "every day is an opportunity"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105437575112479009",
-  "tag": "$MfT"
- },
- {
   "name": "Concrete to Canopy",
   "triggers": [
    "concrete to canopy"
@@ -782,6 +774,14 @@
    "living it up"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128255392668897508",
+  "tag": "MfT"
+ },
+ {
+  "name": "Every Day Is An Opportunity",
+  "triggers": [
+   "every day is an opportunity"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128436621720662149",
   "tag": "MfT"
  }
 ]

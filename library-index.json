@@ -1818,14 +1818,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105417422991683752"
  },
  {
-  "band": "JS",
-  "name": "Every Day Is An Opportunity",
-  "triggers": [
-   "every day is an opportunity"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105437575112479009"
- },
- {
   "band": "NN",
   "name": "An Airdrop a Day",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "launch her off the slip"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128383771875352720"
+ },
+ {
+  "band": "JS",
+  "name": "Every Day Is An Opportunity",
+  "triggers": [
+   "every day is an opportunity"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128436621720662149"
  }
 ]
