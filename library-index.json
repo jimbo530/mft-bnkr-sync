@@ -2146,14 +2146,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106127156065517614"
  },
  {
-  "band": "Jasmine",
-  "name": "The Neighborly Lord",
-  "triggers": [
-   "the neighborly lord"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106157298083102733"
- },
- {
   "band": "EBM",
   "name": "Countless",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "bow to nobody (dance with everybody)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128557395966152833"
+ },
+ {
+  "band": "Jasmine",
+  "name": "The Neighborly Lord",
+  "triggers": [
+   "the neighborly lord"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128564958426190052"
  }
 ]

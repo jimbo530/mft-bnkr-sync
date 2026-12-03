@@ -33,14 +33,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Neighborly Lord",
-  "triggers": [
-   "the neighborly lord"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106157298083102733",
-  "tag": "$MfT"
- },
- {
   "name": "Warmth of the Dwarven Hearth",
   "triggers": [
    "warmth of the dwarven hearth"
@@ -150,6 +142,14 @@
    "plain words, open road"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2125197795602653580",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Neighborly Lord",
+  "triggers": [
+   "the neighborly lord"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128564958426190052",
   "tag": "MfT"
  }
 ]
