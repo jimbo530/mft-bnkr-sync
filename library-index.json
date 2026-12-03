@@ -2290,14 +2290,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106464309555466554"
  },
  {
-  "band": "CB",
-  "name": "BASE BASE BASE",
-  "triggers": [
-   "base base base"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106489531524358519"
- },
- {
   "band": "Myco",
   "name": "After the Winter Comes",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the neighborly lord"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128564958426190052"
+ },
+ {
+  "band": "CB",
+  "name": "BASE BASE BASE",
+  "triggers": [
+   "base base base"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128617815909290123"
  }
 ]
