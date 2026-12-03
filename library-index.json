@@ -6426,14 +6426,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2120230077195485399"
  },
  {
-  "band": "CB",
-  "name": "Building for the Bulls",
-  "triggers": [
-   "building for the bulls"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2120237678453043481"
- },
- {
   "band": "Myco",
   "name": "Agent Army",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "raid for the children"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128444151007969600"
+ },
+ {
+  "band": "CB",
+  "name": "Building for the Bulls",
+  "triggers": [
+   "building for the bulls"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128497104964272516"
  }
 ]
