@@ -3026,14 +3026,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108185697647575520"
  },
  {
-  "band": "EBM",
-  "name": "Raid for the Children",
-  "triggers": [
-   "raid for the children"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108210849105969386"
- },
- {
   "band": "MR",
   "name": "Shade For Tomorrow",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "every day is an opportunity"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128436621720662149"
+ },
+ {
+  "band": "EBM",
+  "name": "Raid for the Children",
+  "triggers": [
+   "raid for the children"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128444151007969600"
  }
 ]
