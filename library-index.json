@@ -2218,14 +2218,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106252967850446973"
  },
  {
-  "band": "SEAS",
-  "name": "Launch Her Off The Slip",
-  "triggers": [
-   "launch her off the slip"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106283167162229215"
- },
- {
   "band": "MV",
   "name": "EBM- Community of Communities",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "you can’t stop the meme"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128376175621796278"
+ },
+ {
+  "band": "SEAS",
+  "name": "Launch Her Off The Slip",
+  "triggers": [
+   "launch her off the slip"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128383771875352720"
  }
 ]

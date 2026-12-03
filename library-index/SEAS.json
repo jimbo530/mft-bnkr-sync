@@ -25,14 +25,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Launch Her Off The Slip",
-  "triggers": [
-   "launch her off the slip"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106283167162229215",
-  "tag": "$MfT"
- },
- {
   "name": "Set Sail",
   "triggers": [
    "set sail"
@@ -94,6 +86,14 @@
    "a captain, not a king"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2126277374903771397",
+  "tag": "MfT"
+ },
+ {
+  "name": "Launch Her Off The Slip",
+  "triggers": [
+   "launch her off the slip"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128383771875352720",
   "tag": "MfT"
  }
 ]
