@@ -302,14 +302,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "ELVES OF BALLINMOORE — “POUND BY POUND”",
-  "triggers": [
-   "elves of ballinmoore — “pound by pound”"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107551536230347211",
-  "tag": "$MfT"
- },
- {
   "name": "The Canopy Owes Nobody",
   "triggers": [
    "the canopy owes nobody"
@@ -875,6 +867,14 @@
    "can't fold us"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128866892580270212",
+  "tag": "MfT"
+ },
+ {
+  "name": "ELVES OF BALLINMOORE — “POUND BY POUND”",
+  "triggers": [
+   "elves of ballinmoore — “pound by pound”"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128980139191013478",
   "tag": "MfT"
  }
 ]

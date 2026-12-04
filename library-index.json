@@ -2762,14 +2762,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107546464851267791"
  },
  {
-  "band": "EBM",
-  "name": "ELVES OF BALLINMOORE — “POUND BY POUND”",
-  "triggers": [
-   "elves of ballinmoore — “pound by pound”"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107551536230347211"
- },
- {
   "band": "JS",
   "name": "Keep Dancing",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "meme for trees"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128927291593929203"
+ },
+ {
+  "band": "EBM",
+  "name": "ELVES OF BALLINMOORE — “POUND BY POUND”",
+  "triggers": [
+   "elves of ballinmoore — “pound by pound”"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128980139191013478"
  }
 ]
