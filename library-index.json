@@ -5491,14 +5491,6 @@
  },
  {
   "band": "EBM",
-  "name": "Can't Fold Us",
-  "triggers": [
-   "can't fold us"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116872881736974458"
- },
- {
-  "band": "EBM",
   "name": "Dirt Money",
   "triggers": [
    "dirt money"
@@ -8432,5 +8424,13 @@
    "the orchard that was a fence"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128859394238456196"
+ },
+ {
+  "band": "EBM",
+  "name": "Can't Fold Us",
+  "triggers": [
+   "can't fold us"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128866892580270212"
  }
 ]
