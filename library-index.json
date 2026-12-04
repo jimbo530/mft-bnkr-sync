@@ -7434,14 +7434,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2124835434026995915"
  },
  {
-  "band": "ALAN",
-  "name": "The Chest That Never Empties",
-  "triggers": [
-   "the chest that never empties"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2124888275689066927"
- },
- {
   "band": "MV",
   "name": "You matter here -G.O.A.T.",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "raise it together"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128678188481929389"
+ },
+ {
+  "band": "ALAN",
+  "name": "The Chest That Never Empties",
+  "triggers": [
+   "the chest that never empties"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128685748094144636"
  }
 ]
