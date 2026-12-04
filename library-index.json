@@ -6122,14 +6122,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2119127802138038571"
  },
  {
-  "band": "NN",
-  "name": "Learn To Earn",
-  "triggers": [
-   "learn to earn"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2119135340942205374"
- },
- {
   "band": "Strut",
   "name": "FUD Off the Runway",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "a toast to what we'll build"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128738598023319830"
+ },
+ {
+  "band": "NN",
+  "name": "Learn To Earn",
+  "triggers": [
+   "learn to earn"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128746150530261149"
  }
 ]
