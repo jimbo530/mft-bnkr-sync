@@ -5899,14 +5899,6 @@
  },
  {
   "band": "ALAN",
-  "name": "A Toast To What We'll Build",
-  "triggers": [
-   "a toast to what we'll build"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117965148014977334"
- },
- {
-  "band": "ALAN",
   "name": "Gather The Whole Hall",
   "triggers": [
    "gather the whole hall"
@@ -8432,5 +8424,13 @@
    "the chest that never empties"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128685748094144636"
+ },
+ {
+  "band": "ALAN",
+  "name": "A Toast To What We'll Build",
+  "triggers": [
+   "a toast to what we'll build"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128738598023319830"
  }
 ]

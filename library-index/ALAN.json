@@ -72,14 +72,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "A Toast To What We'll Build",
-  "triggers": [
-   "a toast to what we'll build"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117965148014977334",
-  "tag": "$MfT"
- },
- {
   "name": "Gather The Whole Hall",
   "triggers": [
    "gather the whole hall"
@@ -173,6 +165,14 @@
    "the chest that never empties"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128685748094144636",
+  "tag": "MfT"
+ },
+ {
+  "name": "A Toast To What We'll Build",
+  "triggers": [
+   "a toast to what we'll build"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128738598023319830",
   "tag": "MfT"
  }
 ]
