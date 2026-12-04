@@ -5851,14 +5851,6 @@
  },
  {
   "band": "Rish",
-  "name": "Raise It Together",
-  "triggers": [
-   "raise it together"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117799001973997600"
- },
- {
-  "band": "Rish",
   "name": "Stone Upon Stone",
   "triggers": [
    "stone upon stone"
@@ -8432,5 +8424,13 @@
    "stands on its own"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128625346463285259"
+ },
+ {
+  "band": "Rish",
+  "name": "Raise It Together",
+  "triggers": [
+   "raise it together"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128678188481929389"
  }
 ]

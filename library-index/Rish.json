@@ -305,14 +305,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Raise It Together",
-  "triggers": [
-   "raise it together"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117799001973997600",
-  "tag": "$MfT"
- },
- {
   "name": "Stone Upon Stone",
   "triggers": [
    "stone upon stone"
@@ -406,6 +398,14 @@
    "that's how we grow"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128262942827168147",
+  "tag": "MfT"
+ },
+ {
+  "name": "Raise It Together",
+  "triggers": [
+   "raise it together"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128678188481929389",
   "tag": "MfT"
  }
 ]
