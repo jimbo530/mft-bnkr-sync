@@ -4379,14 +4379,6 @@
  },
  {
   "band": "DD",
-  "name": "The Sun Comes Back",
-  "triggers": [
-   "the sun comes back"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113289277731688729"
- },
- {
-  "band": "DD",
   "name": "Hands That Lift The Maker",
   "triggers": [
    "hands that lift the maker"
@@ -8432,5 +8424,13 @@
    "can't fold us"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128866892580270212"
+ },
+ {
+  "band": "DD",
+  "name": "The Sun Comes Back",
+  "triggers": [
+   "the sun comes back"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128919747999773048"
  }
 ]
