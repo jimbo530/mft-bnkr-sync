@@ -3882,14 +3882,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111557858252734831"
  },
  {
-  "band": "Bongo",
-  "name": "Meme For Trees",
-  "triggers": [
-   "meme for trees"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111593083024412909"
- },
- {
   "band": "Myco",
   "name": "Underground Choir",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the sun comes back"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128919747999773048"
+ },
+ {
+  "band": "Bongo",
+  "name": "Meme For Trees",
+  "triggers": [
+   "meme for trees"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128927291593929203"
  }
 ]

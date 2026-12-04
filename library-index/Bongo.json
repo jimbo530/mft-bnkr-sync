@@ -177,14 +177,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Meme For Trees",
-  "triggers": [
-   "meme for trees"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111593083024412909",
-  "tag": "$MfT"
- },
- {
   "name": "What Is Happening (Welcome, Friend)",
   "triggers": [
    "what is happening (welcome, friend)"
@@ -414,6 +406,14 @@
    "for no reason at all"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128013801005937070",
+  "tag": "MfT"
+ },
+ {
+  "name": "Meme For Trees",
+  "triggers": [
+   "meme for trees"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128927291593929203",
   "tag": "MfT"
  }
 ]
