@@ -5699,14 +5699,6 @@
  },
  {
   "band": "RickyBobbie",
-  "name": "All Hands",
-  "triggers": [
-   "all hands"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117431588774371677"
- },
- {
-  "band": "RickyBobbie",
   "name": "Can't Stop Won't Stop",
   "triggers": [
    "can't stop won't stop"
@@ -8432,5 +8424,13 @@
    "learn to earn"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128746150530261149"
+ },
+ {
+  "band": "RickyBobbie",
+  "name": "All Hands",
+  "triggers": [
+   "all hands"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2128798954930213148"
  }
 ]
