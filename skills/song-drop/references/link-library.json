@@ -11481,19 +11481,6 @@
     "caption": "\"Circular Didgeridoo\" — Myco\ngrow with us 🌳🫶\n\nMfT"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2123363179539427422",
-    "translation": "Velvet And Valor",
-    "name": "Velvet And Valor",
-    "triggers": [
-      "velvet and valor"
-    ],
-    "band": "NN",
-    "tag": "MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2123363179539427422",
-    "caption": "\"Velvet And Valor\" — Natilie Nightclub\nit pumps itself so you can hug trees 🫂🌲\n\nMfT"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2123370741282353460",
     "translation": "EBM - Every Signal Plants Trees",
     "name": "EBM - Every Signal Plants Trees",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2128798954930213148",
     "caption": "\"All Hands\" — Ricky Bobbie\nturn it up for the trees 🔊🌳\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2128806510230655143",
+    "translation": "Velvet And Valor",
+    "name": "Velvet And Valor",
+    "triggers": [
+      "velvet and valor"
+    ],
+    "band": "NN",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2128806510230655143",
+    "caption": "\"Velvet And Valor\" — Natilie Nightclub\nit pumps itself so you can hug trees 🫂🌲\n\nMfT"
   }
 ]
