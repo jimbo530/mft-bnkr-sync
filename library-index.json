@@ -4850,14 +4850,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114859581562061271"
  },
  {
-  "band": "EBM",
-  "name": "Compost By The Snow",
-  "triggers": [
-   "compost by the snow"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114894805595537856"
- },
- {
   "band": "RickyBobbie",
   "name": "No Value But Songs We Sing",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "lucky to be here"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129221752450416872"
+ },
+ {
+  "band": "EBM",
+  "name": "Compost By The Snow",
+  "triggers": [
+   "compost by the snow"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129229268047560714"
  }
 ]

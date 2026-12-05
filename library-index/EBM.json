@@ -446,14 +446,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Compost By The Snow",
-  "triggers": [
-   "compost by the snow"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114894805595537856",
-  "tag": "$MfT"
- },
- {
   "name": "Name It Once",
   "triggers": [
    "name it once"
@@ -875,6 +867,14 @@
    "elves of ballinmoore — “pound by pound”"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128980139191013478",
+  "tag": "MfT"
+ },
+ {
+  "name": "Compost By The Snow",
+  "triggers": [
+   "compost by the snow"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129229268047560714",
   "tag": "MfT"
  }
 ]
