@@ -5266,14 +5266,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116389758452531687"
  },
  {
-  "band": "DGT",
-  "name": "Lucky To Be Here",
-  "triggers": [
-   "lucky to be here"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116425007089819782"
- },
- {
   "band": "Biggins",
   "name": "Name It Once",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "born on chain"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129168900864585824"
+ },
+ {
+  "band": "DGT",
+  "name": "Lucky To Be Here",
+  "triggers": [
+   "lucky to be here"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129221752450416872"
  }
 ]
