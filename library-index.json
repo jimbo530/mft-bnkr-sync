@@ -3322,14 +3322,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2109051416618619046"
  },
  {
-  "band": "WarMachine",
-  "name": "Morale (Da Sad Ork Shanty)",
-  "triggers": [
-   "morale (da sad ork shanty)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2109086629755285665"
- },
- {
   "band": "JS",
   "name": "Circulate Good",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "pass it on natilie"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128987691974836446"
+ },
+ {
+  "band": "WarMachine",
+  "name": "Morale (Da Sad Ork Shanty)",
+  "triggers": [
+   "morale (da sad ork shanty)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129040533683114332"
  }
 ]
