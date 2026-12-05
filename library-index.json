@@ -1562,14 +1562,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2104999676344697224"
  },
  {
-  "band": "Myco",
-  "name": "Til We’re Done",
-  "triggers": [
-   "til we’re done"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105004761628004645"
- },
- {
   "band": "NN",
   "name": "It Came With Its Own",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "keeper of the flame"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129342523596247364"
+ },
+ {
+  "band": "Myco",
+  "name": "Til We’re Done",
+  "triggers": [
+   "til we’re done"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129350074769551403"
  }
 ]
