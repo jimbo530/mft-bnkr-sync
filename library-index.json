@@ -6450,14 +6450,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2120962388342055072"
  },
  {
-  "band": "MR",
-  "name": "Love Being Alive vid",
-  "triggers": [
-   "love being alive vid"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2121015177856303535"
- },
- {
   "band": "JS",
   "name": "jony sings Polyraiders",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "ship it loud"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129108474978050108"
+ },
+ {
+  "band": "MR",
+  "name": "Love Being Alive vid",
+  "triggers": [
+   "love being alive vid"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129161327427932652"
  }
 ]
