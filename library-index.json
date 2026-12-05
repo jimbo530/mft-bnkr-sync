@@ -3634,14 +3634,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110908629645746594"
  },
  {
-  "band": "RickyBobbie",
-  "name": "She Keeps Herself Flying",
-  "triggers": [
-   "she keeps herself flying"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110913620691370009"
- },
- {
   "band": "NN",
   "name": "Darling That s the Magic",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "still here (forward)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129048089293939086"
+ },
+ {
+  "band": "RickyBobbie",
+  "name": "She Keeps Herself Flying",
+  "triggers": [
+   "she keeps herself flying"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129100935955718390"
  }
 ]
