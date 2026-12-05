@@ -3242,14 +3242,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108845000951779521"
  },
  {
-  "band": "PW",
-  "name": "Ship It Loud",
-  "triggers": [
-   "ship it loud"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108850044883312958"
- },
- {
   "band": "JS",
   "name": "Name Your Nobody",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "she keeps herself flying"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129100935955718390"
+ },
+ {
+  "band": "PW",
+  "name": "Ship It Loud",
+  "triggers": [
+   "ship it loud"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129108474978050108"
  }
 ]
