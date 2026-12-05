@@ -217,14 +217,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Keeper Of The Flame",
-  "triggers": [
-   "keeper of the flame"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112926896723841506",
-  "tag": "$MfT"
- },
- {
   "name": "Will Ye Come to Shillwood",
   "triggers": [
    "will ye come to shillwood"
@@ -406,6 +398,14 @@
    "raise it together"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128678188481929389",
+  "tag": "MfT"
+ },
+ {
+  "name": "Keeper Of The Flame",
+  "triggers": [
+   "keeper of the flame"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129342523596247364",
   "tag": "MfT"
  }
 ]

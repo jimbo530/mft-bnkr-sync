@@ -4226,14 +4226,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112921859117195468"
  },
  {
-  "band": "Rish",
-  "name": "Keeper Of The Flame",
-  "triggers": [
-   "keeper of the flame"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112926896723841506"
- },
- {
   "band": "EBM",
   "name": "The Garden Watch",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "digerie dude-  tender resilience."
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129289674069880935"
+ },
+ {
+  "band": "Rish",
+  "name": "Keeper Of The Flame",
+  "triggers": [
+   "keeper of the flame"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129342523596247364"
  }
 ]
