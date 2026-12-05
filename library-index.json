@@ -6698,14 +6698,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2122041999364604133"
  },
  {
-  "band": "CB",
-  "name": "Born on Chain",
-  "triggers": [
-   "born on chain"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2122094864410009951"
- },
- {
   "band": "MV",
   "name": "Digerie Dude - Plastic in the tide",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "love being alive vid"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129161327427932652"
+ },
+ {
+  "band": "CB",
+  "name": "Born on Chain",
+  "triggers": [
+   "born on chain"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129168900864585824"
  }
 ]
