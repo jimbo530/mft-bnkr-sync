@@ -3562,14 +3562,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110787843962400850"
  },
  {
-  "band": "MV",
-  "name": "EBM- DOUBT CANT TOUCH US.",
-  "triggers": [
-   "ebm- doubt cant touch us."
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110792844638028096"
- },
- {
   "band": "MR",
   "name": "The Long Rains",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "gather the whole hall"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129402913373962540"
+ },
+ {
+  "band": "MV",
+  "name": "EBM- DOUBT CANT TOUCH US.",
+  "triggers": [
+   "ebm- doubt cant touch us."
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129410462160658585"
  }
 ]
