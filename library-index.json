@@ -3242,14 +3242,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108930562350080338"
  },
  {
-  "band": "JS",
-  "name": "Pull Up to the Space",
-  "triggers": [
-   "pull up to the space"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108970864733483334"
- },
- {
   "band": "MV",
   "name": "Digerie Dude - Early and Right",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "forest and sun   jasmine"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129470874918985937"
+ },
+ {
+  "band": "JS",
+  "name": "Pull Up to the Space",
+  "triggers": [
+   "pull up to the space"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129523707668300198"
  }
 ]
