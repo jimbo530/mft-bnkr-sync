@@ -7466,14 +7466,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2125854609549705476"
  },
  {
-  "band": "NN",
-  "name": "Ask Me Why I Stay",
-  "triggers": [
-   "ask me why i stay"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2125862155656339845"
- },
- {
   "band": "Myco",
   "name": "Altcoin Blossoms",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "pull up to the space"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129523707668300198"
+ },
+ {
+  "band": "NN",
+  "name": "Ask Me Why I Stay",
+  "triggers": [
+   "ask me why i stay"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129531261651694018"
  }
 ]
