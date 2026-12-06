@@ -792,14 +792,6 @@
   "tag": "MfT"
  },
  {
-  "name": "Go Do Something Nice",
-  "triggers": [
-   "go do something nice"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2123121590648889692",
-  "tag": "MfT"
- },
- {
   "name": "Circular Didgeridoo",
   "triggers": [
    "circular didgeridoo"
@@ -933,6 +925,14 @@
    "til we’re done"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129350074769551403",
+  "tag": "MfT"
+ },
+ {
+  "name": "Go Do Something Nice",
+  "triggers": [
+   "go do something nice"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129697425325433073",
   "tag": "MfT"
  }
 ]
