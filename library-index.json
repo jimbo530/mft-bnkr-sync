@@ -3394,14 +3394,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110269431716684016"
  },
  {
-  "band": "JS",
-  "name": "Proof Of Life",
-  "triggers": [
-   "proof of life"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110304671143166198"
- },
- {
   "band": "ALAN",
   "name": "Here Building Anyway",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the keep we dance in"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129591657452449841"
+ },
+ {
+  "band": "JS",
+  "name": "Proof Of Life",
+  "triggers": [
+   "proof of life"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129637020314071385"
  }
 ]
