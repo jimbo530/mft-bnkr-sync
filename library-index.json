@@ -2091,14 +2091,6 @@
  },
  {
   "band": "EBM",
-  "name": "“EVERY SIGNAL PLANTS TREES”",
-  "triggers": [
-   "“every signal plants trees”"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106041600975532531"
- },
- {
-  "band": "EBM",
   "name": "Diamond Hands Endure",
   "triggers": [
    "diamond hands endure"
@@ -8432,5 +8424,13 @@
    "ebm- doubt cant touch us."
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129410462160658585"
+ },
+ {
+  "band": "EBM",
+  "name": "“EVERY SIGNAL PLANTS TREES”",
+  "triggers": [
+   "“every signal plants trees”"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129463310584021492"
  }
 ]
