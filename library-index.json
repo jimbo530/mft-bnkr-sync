@@ -6706,14 +6706,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2122517633685737898"
  },
  {
-  "band": "EBM",
-  "name": "ELVES OF BALLINMOORE — “LISTEN, LIKE, AN",
-  "triggers": [
-   "elves of ballinmoore — “listen, like, an"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2122525186637386227"
- },
- {
   "band": "JS",
   "name": "Jony Sings Welcome to the show",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "ask me why i stay"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129531261651694018"
+ },
+ {
+  "band": "EBM",
+  "name": "ELVES OF BALLINMOORE — “LISTEN, LIKE, AN",
+  "triggers": [
+   "elves of ballinmoore — “listen, like, an"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129584098293260599"
  }
 ]
