@@ -5738,14 +5738,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2117955042359521503"
  },
  {
-  "band": "ALAN",
-  "name": "The Keep We Dance In",
-  "triggers": [
-   "the keep we dance in"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117975218039759273"
- },
- {
   "band": "Myco",
   "name": "- True Things Grow",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "elves of ballinmoore — “listen, like, an"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129584098293260599"
+ },
+ {
+  "band": "ALAN",
+  "name": "The Keep We Dance In",
+  "triggers": [
+   "the keep we dance in"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129591657452449841"
  }
 ]
