@@ -5771,14 +5771,6 @@
  },
  {
   "band": "ALAN",
-  "name": "Gather The Whole Hall",
-  "triggers": [
-   "gather the whole hall"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117970181464969519"
- },
- {
-  "band": "ALAN",
   "name": "The Keep We Dance In",
   "triggers": [
    "the keep we dance in"
@@ -8432,5 +8424,13 @@
    "til we’re done"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129350074769551403"
+ },
+ {
+  "band": "ALAN",
+  "name": "Gather The Whole Hall",
+  "triggers": [
+   "gather the whole hall"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129402913373962540"
  }
 ]

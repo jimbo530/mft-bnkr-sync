@@ -72,14 +72,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Gather The Whole Hall",
-  "triggers": [
-   "gather the whole hall"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117970181464969519",
-  "tag": "$MfT"
- },
- {
   "name": "The Keep We Dance In",
   "triggers": [
    "the keep we dance in"
@@ -173,6 +165,14 @@
    "a toast to what we'll build"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128738598023319830",
+  "tag": "MfT"
+ },
+ {
+  "name": "Gather The Whole Hall",
+  "triggers": [
+   "gather the whole hall"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129402913373962540",
   "tag": "MfT"
  }
 ]
