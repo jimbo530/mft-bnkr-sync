@@ -2618,14 +2618,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107365260734627957"
  },
  {
-  "band": "DGT",
-  "name": "The Vault That Keeps Its Word",
-  "triggers": [
-   "the vault that keeps its word"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107370365546578415"
- },
- {
   "band": "JS",
   "name": "The Daily Dose",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "morning mist lifts from the hills"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129825753873186925"
+ },
+ {
+  "band": "DGT",
+  "name": "The Vault That Keeps Its Word",
+  "triggers": [
+   "the vault that keeps its word"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129878631740518731"
  }
 ]

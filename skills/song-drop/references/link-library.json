@@ -4253,19 +4253,6 @@
     "caption": "\"Roots In The Rhythm\" — Moon Rasta\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2107370365546578415",
-    "translation": "The Vault That Keeps Its Word",
-    "name": "The Vault That Keeps Its Word",
-    "triggers": [
-      "the vault that keeps its word"
-    ],
-    "band": "DGT",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2107370365546578415",
-    "caption": "\"The Vault That Keeps Its Word\" — Damned Good Time Orchestra\nevery listen grows the jungle\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2107400488463257702",
     "translation": "The Daily Dose",
     "name": "The Daily Dose",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2129825753873186925",
     "caption": "\"Morning Mist Lifts from the Hills\" — Rish\nit pumps itself so you can hug trees 🫂🌲\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2129878631740518731",
+    "translation": "The Vault That Keeps Its Word",
+    "name": "The Vault That Keeps Its Word",
+    "triggers": [
+      "the vault that keeps its word"
+    ],
+    "band": "DGT",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2129878631740518731",
+    "caption": "\"The Vault That Keeps Its Word\" — Damned Good Time Orchestra\npumps itself. plants forests. 🌲💰\n\nMfT"
   }
 ]
