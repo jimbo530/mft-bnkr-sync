@@ -3058,14 +3058,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108522962047414364"
  },
  {
-  "band": "Myco",
-  "name": "- The Sky People Came To Party",
-  "triggers": [
-   "- the sky people came to party"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108527986194452579"
- },
- {
   "band": "DD",
   "name": "Signal in the Noise",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the door in the halls"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129886155038396524"
+ },
+ {
+  "band": "Myco",
+  "name": "- The Sky People Came To Party",
+  "triggers": [
+   "- the sky people came to party"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129946606803824813"
  }
 ]
