@@ -105,14 +105,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "A Little Kid Said Thank You",
-  "triggers": [
-   "a little kid said thank you"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107606891677315330",
-  "tag": "$MfT"
- },
- {
   "name": "A Coin for the Round",
   "triggers": [
    "a coin for the round"
@@ -406,6 +398,14 @@
    "morning mist lifts from the hills"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129825753873186925",
+  "tag": "MfT"
+ },
+ {
+  "name": "A Little Kid Said Thank You",
+  "triggers": [
+   "a little kid said thank you"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130006949752135762",
   "tag": "MfT"
  }
 ]

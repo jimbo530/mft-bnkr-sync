@@ -2706,14 +2706,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107576701710393489"
  },
  {
-  "band": "Rish",
-  "name": "A Little Kid Said Thank You",
-  "triggers": [
-   "a little kid said thank you"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107606891677315330"
- },
- {
   "band": "HammerTone",
   "name": "The Wall That Pays",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "- two currents, one flow"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129999405189108005"
+ },
+ {
+  "band": "Rish",
+  "name": "A Little Kid Said Thank You",
+  "triggers": [
+   "a little kid said thank you"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130006949752135762"
  }
 ]
