@@ -2610,14 +2610,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107335132369600823"
  },
  {
-  "band": "HammerTone",
-  "name": "The Vault Sealed by Oath",
-  "triggers": [
-   "the vault sealed by oath"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107340139714257031"
- },
- {
   "band": "MR",
   "name": "Roots In The Rhythm",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the architecture of trust"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129765363176869928"
+ },
+ {
+  "band": "HammerTone",
+  "name": "The Vault Sealed by Oath",
+  "triggers": [
+   "the vault sealed by oath"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129818210291667111"
  }
 ]

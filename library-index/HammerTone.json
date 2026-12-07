@@ -49,14 +49,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Vault Sealed by Oath",
-  "triggers": [
-   "the vault sealed by oath"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107340139714257031",
-  "tag": "$MfT"
- },
- {
   "name": "The Wall That Pays",
   "triggers": [
    "the wall that pays"
@@ -174,6 +166,14 @@
    "raise the hall"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2125318548545327573",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Vault Sealed by Oath",
+  "triggers": [
+   "the vault sealed by oath"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129818210291667111",
   "tag": "MfT"
  }
 ]
