@@ -3618,14 +3618,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111109983639097463"
  },
  {
-  "band": "JS",
-  "name": "The Architecture of Trust",
-  "triggers": [
-   "the architecture of trust"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111114992191721480"
- },
- {
   "band": "Myco",
   "name": "- The Cost of the Canopy",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "thanks for listening"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129757812557308286"
+ },
+ {
+  "band": "JS",
+  "name": "The Architecture of Trust",
+  "triggers": [
+   "the architecture of trust"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129765363176869928"
  }
 ]
