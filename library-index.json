@@ -2890,14 +2890,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108064896298459342"
  },
  {
-  "band": "Myco",
-  "name": "- Two Currents, One Flow",
-  "triggers": [
-   "- two currents, one flow"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108120266135961638"
- },
- {
   "band": "Strut",
   "name": "Plant It Loud",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "- the sky people came to party"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129946606803824813"
+ },
+ {
+  "band": "Myco",
+  "name": "- Two Currents, One Flow",
+  "triggers": [
+   "- two currents, one flow"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129999405189108005"
  }
 ]

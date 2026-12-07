@@ -328,14 +328,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "- Two Currents, One Flow",
-  "triggers": [
-   "- two currents, one flow"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108120266135961638",
-  "tag": "$MfT"
- },
- {
   "name": "Pizza Day Party",
   "triggers": [
    "pizza day party"
@@ -933,6 +925,14 @@
    "- the sky people came to party"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129946606803824813",
+  "tag": "MfT"
+ },
+ {
+  "name": "- Two Currents, One Flow",
+  "triggers": [
+   "- two currents, one flow"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129999405189108005",
   "tag": "MfT"
  }
 ]
