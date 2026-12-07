@@ -2306,14 +2306,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106570028246089868"
  },
  {
-  "band": "MR",
-  "name": "Give It Back Green",
-  "triggers": [
-   "give it back green"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106600234839081261"
- },
- {
   "band": "MV",
   "name": "EBM- Trees up Bags Up.",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "a little kid said thank you"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130006949752135762"
+ },
+ {
+  "band": "MR",
+  "name": "Give It Back Green",
+  "triggers": [
+   "give it back green"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130059792022421565"
  }
 ]
