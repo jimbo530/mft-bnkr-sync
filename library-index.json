@@ -3050,14 +3050,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108482629079007522"
  },
  {
-  "band": "HammerTone",
-  "name": "The Door in the Halls",
-  "triggers": [
-   "the door in the halls"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108487701653598697"
- },
- {
   "band": "MV",
   "name": "EBM - No Turning back.",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the vault that keeps its word"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129878631740518731"
+ },
+ {
+  "band": "HammerTone",
+  "name": "The Door in the Halls",
+  "triggers": [
+   "the door in the halls"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129886155038396524"
  }
 ]
