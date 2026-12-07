@@ -305,14 +305,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Morning Mist Lifts from the Hills",
-  "triggers": [
-   "morning mist lifts from the hills"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118591729016144338",
-  "tag": "$MfT"
- },
- {
   "name": "The Ground Remembers",
   "triggers": [
    "the ground remembers"
@@ -406,6 +398,14 @@
    "keeper of the flame"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129342523596247364",
+  "tag": "MfT"
+ },
+ {
+  "name": "Morning Mist Lifts from the Hills",
+  "triggers": [
+   "morning mist lifts from the hills"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2129825753873186925",
   "tag": "MfT"
  }
 ]
