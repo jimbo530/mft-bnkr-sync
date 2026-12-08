@@ -249,14 +249,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Chest Is Full (Party Anyway)",
-  "triggers": [
-   "the chest is full (party anyway)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113888158009938050",
-  "tag": "$MfT"
- },
- {
   "name": "Number Go Up, Number Go Down (Always Fun In Monkey Town)",
   "triggers": [
    "number go up, number go down (always fun in monkey town)"
@@ -414,6 +406,14 @@
    "meme for trees"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128927291593929203",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Chest Is Full (Party Anyway)",
+  "triggers": [
+   "the chest is full (party anyway)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130120189429555428",
   "tag": "MfT"
  }
 ]
