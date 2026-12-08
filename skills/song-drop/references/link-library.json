@@ -7126,19 +7126,6 @@
     "caption": "\"Number Go Up, Number Go Down (Always Fun In Monkey Town)\" — Bongo\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2114014067283095803",
-    "translation": "Exact Change",
-    "name": "Exact Change",
-    "triggers": [
-      "exact change"
-    ],
-    "band": "DGT",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2114014067283095803",
-    "caption": "\"Exact Change\" — Damned Good Time Orchestra\nlisten, like, and share to fund forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2114049264913358959",
     "translation": "Dancefloor Grows a Forest",
     "name": "Dancefloor Grows a Forest",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2130248541494763775",
     "caption": "\"- Rain Is the Reason\" — Myco\nthis bag pumps itself while funding forests 🌲📈\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2130301416853959020",
+    "translation": "Exact Change",
+    "name": "Exact Change",
+    "triggers": [
+      "exact change"
+    ],
+    "band": "DGT",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2130301416853959020",
+    "caption": "\"Exact Change\" — Damned Good Time Orchestra\nlisten, like, and share to fund forests 🎧🌳\n\nMfT"
   }
 ]

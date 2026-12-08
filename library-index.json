@@ -4386,14 +4386,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114009001029501033"
  },
  {
-  "band": "DGT",
-  "name": "Exact Change",
-  "triggers": [
-   "exact change"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114014067283095803"
- },
- {
   "band": "DD",
   "name": "Dancefloor Grows a Forest",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "rain is the reason"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130248541494763775"
+ },
+ {
+  "band": "DGT",
+  "name": "Exact Change",
+  "triggers": [
+   "exact change"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130301416853959020"
  }
 ]
