@@ -329,14 +329,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Carnival Of Tomorrow",
-  "triggers": [
-   "carnival of tomorrow"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117351033206649005",
-  "tag": "$MfT"
- },
- {
   "name": "Drums Don't Stop",
   "triggers": [
    "drums don't stop"
@@ -414,6 +406,14 @@
    "the chest is full (party anyway)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130120189429555428",
+  "tag": "MfT"
+ },
+ {
+  "name": "Carnival Of Tomorrow",
+  "triggers": [
+   "carnival of tomorrow"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130180592197157174",
   "tag": "MfT"
  }
 ]

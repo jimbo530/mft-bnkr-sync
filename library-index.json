@@ -5403,14 +5403,6 @@
  },
  {
   "band": "Bongo",
-  "name": "Carnival Of Tomorrow",
-  "triggers": [
-   "carnival of tomorrow"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117351033206649005"
- },
- {
-  "band": "Bongo",
   "name": "Drums Don't Stop",
   "triggers": [
    "drums don't stop"
@@ -8432,5 +8424,13 @@
    "harder to get in (if your daddy did)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130127737260048809"
+ },
+ {
+  "band": "Bongo",
+  "name": "Carnival Of Tomorrow",
+  "triggers": [
+   "carnival of tomorrow"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130180592197157174"
  }
 ]
