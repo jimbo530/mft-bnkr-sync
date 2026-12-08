@@ -2330,14 +2330,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106660680799490441"
  },
  {
-  "band": "Bongo",
-  "name": "All You Have To Do Is Dance",
-  "triggers": [
-   "all you have to do is dance"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106665648130535733"
- },
- {
   "band": "NN",
   "name": "Grow Greatness",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "carnival of tomorrow"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130180592197157174"
+ },
+ {
+  "band": "Bongo",
+  "name": "All You Have To Do Is Dance",
+  "triggers": [
+   "all you have to do is dance"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130188135896174944"
  }
 ]

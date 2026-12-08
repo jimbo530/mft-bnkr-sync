@@ -145,14 +145,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "All You Have To Do Is Dance",
-  "triggers": [
-   "all you have to do is dance"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106665648130535733",
-  "tag": "$MfT"
- },
- {
   "name": "1,312 Jpegs",
   "triggers": [
    "1,312 jpegs"
@@ -414,6 +406,14 @@
    "carnival of tomorrow"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130180592197157174",
+  "tag": "MfT"
+ },
+ {
+  "name": "All You Have To Do Is Dance",
+  "triggers": [
+   "all you have to do is dance"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130188135896174944",
   "tag": "MfT"
  }
 ]
