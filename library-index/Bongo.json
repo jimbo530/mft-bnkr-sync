@@ -73,14 +73,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Bridge That Folds",
-  "triggers": [
-   "the bridge that folds"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104667475157700757",
-  "tag": "$MfT"
- },
- {
   "name": "The Agent Does It",
   "triggers": [
    "the agent does it"
@@ -414,6 +406,14 @@
    "all you have to do is dance"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130188135896174944",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Bridge That Folds",
+  "triggers": [
+   "the bridge that folds"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130240988144607452",
   "tag": "MfT"
  }
 ]
