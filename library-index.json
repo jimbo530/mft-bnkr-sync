@@ -4098,14 +4098,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113002382221070576"
  },
  {
-  "band": "DD",
-  "name": "The Giving Floor",
-  "triggers": [
-   "the giving floor"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113007435275223309"
- },
- {
   "band": "MR",
   "name": "The Roar Plants the Grove",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "light the spark"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130422177711153649"
+ },
+ {
+  "band": "DD",
+  "name": "The Giving Floor",
+  "triggers": [
+   "the giving floor"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130429727936548983"
  }
 ]
