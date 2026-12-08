@@ -4794,14 +4794,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115297484318613660"
  },
  {
-  "band": "CB",
-  "name": "Light The Spark",
-  "triggers": [
-   "light the spark"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115302494511231432"
- },
- {
   "band": "HammerTone",
   "name": "The Guild That Raises You",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the long rain feeds"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130369328910410051"
+ },
+ {
+  "band": "CB",
+  "name": "Light The Spark",
+  "triggers": [
+   "light the spark"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130422177711153649"
  }
 ]
