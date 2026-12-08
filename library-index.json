@@ -4946,14 +4946,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115941769112170708"
  },
  {
-  "band": "DD",
-  "name": "Your Name Arrives Before You",
-  "triggers": [
-   "your name arrives before you"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115987119424393707"
- },
- {
   "band": "EBM",
   "name": "No Hands",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the drone that holds"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130308942563536907"
+ },
+ {
+  "band": "DD",
+  "name": "Your Name Arrives Before You",
+  "triggers": [
+   "your name arrives before you"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130361783445594549"
  }
 ]
