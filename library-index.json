@@ -1818,14 +1818,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105518142810157155"
  },
  {
-  "band": "JS",
-  "name": "Concrete to Canopy",
-  "triggers": [
-   "concrete to canopy"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105538258549551572"
- },
- {
   "band": "Bongo",
   "name": "Money Grows Trees (They Said It Wrong)",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "- the beats hit different (when they fund forests)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130490125767389380"
+ },
+ {
+  "band": "JS",
+  "name": "Concrete to Canopy",
+  "triggers": [
+   "concrete to canopy"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130542959833554967"
  }
 ]
