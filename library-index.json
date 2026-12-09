@@ -5018,14 +5018,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116470267950088604"
  },
  {
-  "band": "Myco",
-  "name": "- Name It Once (Monkey Town)",
-  "triggers": [
-   "- name it once (monkey town)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116510566399299629"
- },
- {
   "band": "NN",
   "name": "The Velvet Ledger",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "sing to the machine"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130618522619314611"
+ },
+ {
+  "band": "Myco",
+  "name": "- Name It Once (Monkey Town)",
+  "triggers": [
+   "- name it once (monkey town)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130626046567285141"
  }
 ]

@@ -8153,19 +8153,6 @@
     "caption": "\"The Coconut Takes Requests!\" — Bongo\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2116510566399299629",
-    "translation": "- Name It Once (Monkey Town)",
-    "name": "- Name It Once (Monkey Town)",
-    "triggers": [
-      "- name it once (monkey town)"
-    ],
-    "band": "Myco",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2116510566399299629",
-    "caption": "\"- Name It Once (Monkey Town)\" — Myco\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2116545743880081458",
     "translation": "The Velvet Ledger",
     "name": "The Velvet Ledger",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2130618522619314611",
     "caption": "\"Sing To the Machine\" — War Machine\npumps itself. plants forests. 🌲💰\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2130626046567285141",
+    "translation": "- Name It Once (Monkey Town)",
+    "name": "- Name It Once (Monkey Town)",
+    "triggers": [
+      "- name it once (monkey town)"
+    ],
+    "band": "Myco",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2130626046567285141",
+    "caption": "\"- Name It Once (Monkey Town)\" — Myco\ndance to defend the earth 💃🌍\n\nMfT"
   }
 ]
