@@ -4722,14 +4722,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115221961068458131"
  },
  {
-  "band": "JS",
-  "name": "The Magic s in the Crowd",
-  "triggers": [
-   "the magic s in the crowd"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115257149433446412"
- },
- {
   "band": "CB",
   "name": "Proof of Function",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "one piece at a time"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130686434520506629"
+ },
+ {
+  "band": "JS",
+  "name": "The Magic s in the Crowd",
+  "triggers": [
+   "the magic s in the crowd"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130739273892593835"
  }
 ]
