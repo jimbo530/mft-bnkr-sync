@@ -1354,14 +1354,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2104617181891768420"
  },
  {
-  "band": "DGT",
-  "name": "We Built the Furnace Ourselves",
-  "triggers": [
-   "we built the furnace ourselves"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104622230978097427"
- },
- {
   "band": "SEAS",
   "name": "Stores That Never Empty",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the giving floor"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130429727936548983"
+ },
+ {
+  "band": "DGT",
+  "name": "We Built the Furnace Ourselves",
+  "triggers": [
+   "we built the furnace ourselves"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130482596966457671"
  }
 ]
