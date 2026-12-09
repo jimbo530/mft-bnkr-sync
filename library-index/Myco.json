@@ -528,14 +528,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "- The Beats Hit Different (When They Fund Forests)",
-  "triggers": [
-   "- the beats hit different (when they fund forests)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115458519130341504",
-  "tag": "$MfT"
- },
- {
   "name": "Love Is the Light",
   "triggers": [
    "love is the light"
@@ -933,6 +925,14 @@
    "rain is the reason"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130248541494763775",
+  "tag": "MfT"
+ },
+ {
+  "name": "- The Beats Hit Different (When They Fund Forests)",
+  "triggers": [
+   "- the beats hit different (when they fund forests)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130490125767389380",
   "tag": "MfT"
  }
 ]
