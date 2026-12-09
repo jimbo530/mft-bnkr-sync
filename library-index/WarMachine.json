@@ -41,14 +41,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Sing To the Machine",
-  "triggers": [
-   "sing to the machine"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106811620131319890",
-  "tag": "$MfT"
- },
- {
   "name": "The Hordes Keep Coming",
   "triggers": [
    "the hordes keep coming"
@@ -190,6 +182,14 @@
    "morale (da sad ork shanty)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129040533683114332",
+  "tag": "MfT"
+ },
+ {
+  "name": "Sing To the Machine",
+  "triggers": [
+   "sing to the machine"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130618522619314611",
   "tag": "MfT"
  }
 ]

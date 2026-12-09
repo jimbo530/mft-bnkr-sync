@@ -2346,14 +2346,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106756285106442318"
  },
  {
-  "band": "WarMachine",
-  "name": "Sing To the Machine",
-  "triggers": [
-   "sing to the machine"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106811620131319890"
- },
- {
   "band": "NN",
   "name": "Neighbors Now",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "concrete to canopy"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130542959833554967"
+ },
+ {
+  "band": "WarMachine",
+  "name": "Sing To the Machine",
+  "triggers": [
+   "sing to the machine"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130618522619314611"
  }
 ]
