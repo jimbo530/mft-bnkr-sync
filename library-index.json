@@ -4266,14 +4266,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113732148423258407"
  },
  {
-  "band": "PW",
-  "name": "The Public Works March",
-  "triggers": [
-   "the public works march"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113767357835288818"
- },
- {
   "band": "SEAS",
   "name": "Feed Your Crew",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "- name it once (monkey town)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130626046567285141"
+ },
+ {
+  "band": "PW",
+  "name": "The Public Works March",
+  "triggers": [
+   "the public works march"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130678866599391424"
  }
 ]

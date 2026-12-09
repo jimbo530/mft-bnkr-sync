@@ -17,14 +17,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Public Works March",
-  "triggers": [
-   "the public works march"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113767357835288818",
-  "tag": "$MfT"
- },
- {
   "name": "Cornerstone March",
   "triggers": [
    "cornerstone march"
@@ -62,6 +54,14 @@
    "ship it loud"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129108474978050108",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Public Works March",
+  "triggers": [
+   "the public works march"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130678866599391424",
   "tag": "MfT"
  }
 ]
