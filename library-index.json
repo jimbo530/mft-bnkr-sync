@@ -2114,14 +2114,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106192533428552033"
  },
  {
-  "band": "Bongo",
-  "name": "Blessed. Again.",
-  "triggers": [
-   "blessed. again."
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106217733142548783"
- },
- {
   "band": "Myco",
   "name": "Make The Change You Want To See",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "love is the light"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131101671015031176"
+ },
+ {
+  "band": "Bongo",
+  "name": "Blessed. Again.",
+  "triggers": [
+   "blessed. again."
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131109204203065660"
  }
 ]
