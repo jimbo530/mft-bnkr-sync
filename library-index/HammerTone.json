@@ -121,14 +121,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Foundation Stone",
-  "triggers": [
-   "foundation stone"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117557442795966938",
-  "tag": "$MfT"
- },
- {
   "name": "The Wall Still Stands",
   "triggers": [
    "the wall still stands"
@@ -174,6 +166,14 @@
    "the door in the halls"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129886155038396524",
+  "tag": "MfT"
+ },
+ {
+  "name": "Foundation Stone",
+  "triggers": [
+   "foundation stone"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130980866742493344",
   "tag": "MfT"
  }
 ]

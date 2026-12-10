@@ -5299,14 +5299,6 @@
  },
  {
   "band": "HammerTone",
-  "name": "Foundation Stone",
-  "triggers": [
-   "foundation stone"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117557442795966938"
- },
- {
-  "band": "HammerTone",
   "name": "The Wall Still Stands",
   "triggers": [
    "the wall still stands"
@@ -8432,5 +8424,13 @@
    "the first loaf"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130928019590013166"
+ },
+ {
+  "band": "HammerTone",
+  "name": "Foundation Stone",
+  "triggers": [
+   "foundation stone"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130980866742493344"
  }
 ]
