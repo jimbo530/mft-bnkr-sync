@@ -129,14 +129,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Trench Grinder",
-  "triggers": [
-   "trench grinder"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117673139282788698",
-  "tag": "$MfT"
- },
- {
   "name": "Strike Up Da Bands",
   "triggers": [
    "strike up da bands"
@@ -190,6 +182,14 @@
    "sing to the machine"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130618522619314611",
+  "tag": "MfT"
+ },
+ {
+  "name": "Trench Grinder",
+  "triggers": [
+   "trench grinder"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131169606353969488",
   "tag": "MfT"
  }
 ]
