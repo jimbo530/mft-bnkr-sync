@@ -4850,14 +4850,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116107858185994538"
  },
  {
-  "band": "Myco",
-  "name": "Love Is the Light",
-  "triggers": [
-   "love is the light"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116148186276368799"
- },
- {
   "band": "RickyBobbie",
   "name": "Sail With The Crownless",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "they paid me to play the forest"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131048809073463462"
+ },
+ {
+  "band": "Myco",
+  "name": "Love Is the Light",
+  "triggers": [
+   "love is the light"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131101671015031176"
  }
 ]
