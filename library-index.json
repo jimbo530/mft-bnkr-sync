@@ -4906,14 +4906,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116228654053126346"
  },
  {
-  "band": "EBM",
-  "name": "The Patient Ones",
-  "triggers": [
-   "the patient ones"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116263893437739014"
- },
- {
   "band": "CB",
   "name": "STILL HERE FORWARD",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "no chains in the garden"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130807230924574987"
+ },
+ {
+  "band": "EBM",
+  "name": "The Patient Ones",
+  "triggers": [
+   "the patient ones"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130860068736270629"
  }
 ]

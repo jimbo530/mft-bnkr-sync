@@ -486,14 +486,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Patient Ones",
-  "triggers": [
-   "the patient ones"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116263893437739014",
-  "tag": "$MfT"
- },
- {
   "name": "The Bulletin",
   "triggers": [
    "the bulletin"
@@ -875,6 +867,14 @@
    "elves of ballinmoore — “listen, like, an"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2129584098293260599",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Patient Ones",
+  "triggers": [
+   "the patient ones"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130860068736270629",
   "tag": "MfT"
  }
 ]
