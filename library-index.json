@@ -1314,14 +1314,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2104541658612224101"
  },
  {
-  "band": "DD",
-  "name": "Quite Revolution of Love",
-  "triggers": [
-   "quite revolution of love"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104566790038712525"
- },
- {
   "band": "Myco",
   "name": "Forward",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "foundation stone"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130980866742493344"
+ },
+ {
+  "band": "DD",
+  "name": "Quite Revolution of Love",
+  "triggers": [
+   "quite revolution of love"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130988428984553532"
  }
 ]

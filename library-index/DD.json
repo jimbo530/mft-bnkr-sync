@@ -41,14 +41,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Quite Revolution of Love",
-  "triggers": [
-   "quite revolution of love"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104566790038712525",
-  "tag": "$MfT"
- },
- {
   "name": "Every Language Sings a Tree",
   "triggers": [
    "every language sings a tree"
@@ -534,6 +526,14 @@
    "the giving floor"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130429727936548983",
+  "tag": "MfT"
+ },
+ {
+  "name": "Quite Revolution of Love",
+  "triggers": [
+   "quite revolution of love"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130988428984553532",
   "tag": "MfT"
  }
 ]
