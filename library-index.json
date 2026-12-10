@@ -5371,14 +5371,6 @@
  },
  {
   "band": "Jasmine",
-  "name": "All Of Us",
-  "triggers": [
-   "all of us"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117718435912122371"
- },
- {
-  "band": "Jasmine",
   "name": "Plant It Anyway",
   "triggers": [
    "plant it anyway"
@@ -8432,5 +8424,13 @@
    "the patient ones"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130860068736270629"
+ },
+ {
+  "band": "Jasmine",
+  "name": "All Of Us",
+  "triggers": [
+   "all of us"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130867612468776988"
  }
 ]
