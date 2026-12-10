@@ -217,14 +217,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The First Loaf",
-  "triggers": [
-   "the first loaf"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114295883525222553",
-  "tag": "$MfT"
- },
- {
   "name": "The Warden's Round",
   "triggers": [
    "the warden's round"
@@ -406,6 +398,14 @@
    "one piece at a time"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130686434520506629",
+  "tag": "MfT"
+ },
+ {
+  "name": "The First Loaf",
+  "triggers": [
+   "the first loaf"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130928019590013166",
   "tag": "MfT"
  }
 ]

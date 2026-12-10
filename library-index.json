@@ -4411,14 +4411,6 @@
  },
  {
   "band": "Rish",
-  "name": "The First Loaf",
-  "triggers": [
-   "the first loaf"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114295883525222553"
- },
- {
-  "band": "Rish",
   "name": "The Warden's Round",
   "triggers": [
    "the warden's round"
@@ -8432,5 +8424,13 @@
    "for no reason at all"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130920472208445690"
+ },
+ {
+  "band": "Rish",
+  "name": "The First Loaf",
+  "triggers": [
+   "the first loaf"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2130928019590013166"
  }
 ]
