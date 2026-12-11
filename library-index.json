@@ -4243,14 +4243,6 @@
  },
  {
   "band": "JS",
-  "name": "Nobody At the Back",
-  "triggers": [
-   "nobody at the back"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113928479158735297"
- },
- {
-  "band": "JS",
   "name": "Money That Feeds",
   "triggers": [
    "money that feeds"
@@ -8432,5 +8424,13 @@
    "the chorus is a network"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131282852704567745"
+ },
+ {
+  "band": "JS",
+  "name": "Nobody At the Back",
+  "triggers": [
+   "nobody at the back"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131290394788786205"
  }
 ]
