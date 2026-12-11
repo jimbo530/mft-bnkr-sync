@@ -113,14 +113,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Something That Stays",
-  "triggers": [
-   "something that stays"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117758698965659996",
-  "tag": "$MfT"
- },
- {
   "name": "Settle Like Fertile Rain",
   "triggers": [
    "settle like fertile rain"
@@ -150,6 +142,14 @@
    "all of us"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130867612468776988",
+  "tag": "MfT"
+ },
+ {
+  "name": "Something That Stays",
+  "triggers": [
+   "something that stays"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131222448276201833",
   "tag": "MfT"
  }
 ]
