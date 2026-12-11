@@ -105,14 +105,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "A Coin for the Round",
-  "triggers": [
-   "a coin for the round"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108402143665250413",
-  "tag": "$MfT"
- },
- {
   "name": "Come All Ye (Sing a Forest)",
   "triggers": [
    "come all ye (sing a forest)"
@@ -406,6 +398,14 @@
    "the love you give"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131041263117832677",
+  "tag": "MfT"
+ },
+ {
+  "name": "A Coin for the Round",
+  "triggers": [
+   "a coin for the round"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131343249105109180",
   "tag": "MfT"
  }
 ]
