@@ -1906,14 +1906,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105704383765708828"
  },
  {
-  "band": "CB",
-  "name": "Love Builds the Forest",
-  "triggers": [
-   "love builds the forest"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105729531126358183"
- },
- {
   "band": "EBM",
   "name": "Mean Green Meme Team",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "built to outlive me"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131471590567117238"
+ },
+ {
+  "band": "CB",
+  "name": "Love Builds the Forest",
+  "triggers": [
+   "love builds the forest"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131524438088671518"
  }
 ]
