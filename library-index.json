@@ -4634,14 +4634,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115342805342056558"
  },
  {
-  "band": "MR",
-  "name": "Built To Outlive Me",
-  "triggers": [
-   "built to outlive me"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115377985947648248"
- },
- {
   "band": "Myco",
   "name": "- Mycelium Never Empties",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "- every day above the dark"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131464047979622760"
+ },
+ {
+  "band": "MR",
+  "name": "Built To Outlive Me",
+  "triggers": [
+   "built to outlive me"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131471590567117238"
  }
 ]

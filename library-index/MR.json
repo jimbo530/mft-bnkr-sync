@@ -337,14 +337,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Built To Outlive Me",
-  "triggers": [
-   "built to outlive me"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115377985947648248",
-  "tag": "$MfT"
- },
- {
   "name": "Everybody in the Circle",
   "triggers": [
    "everybody in the circle"
@@ -462,6 +454,14 @@
    "before the drums wake"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131350796587475261",
+  "tag": "MfT"
+ },
+ {
+  "name": "Built To Outlive Me",
+  "triggers": [
+   "built to outlive me"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131471590567117238",
   "tag": "MfT"
  }
 ]
