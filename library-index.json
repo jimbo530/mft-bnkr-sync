@@ -4922,14 +4922,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116671607657697514"
  },
  {
-  "band": "EBM",
-  "name": "Grove Report — Jun 18, 2026",
-  "triggers": [
-   "grove report — jun 18, 2026"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116706800707744149"
- },
- {
   "band": "Bongo",
   "name": "CHARGE! (The Ballad of Bold Nobi)",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "before the drums wake"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131350796587475261"
+ },
+ {
+  "band": "EBM",
+  "name": "Grove Report — Jun 18, 2026",
+  "triggers": [
+   "grove report — jun 18, 2026"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131403646503964994"
  }
 ]

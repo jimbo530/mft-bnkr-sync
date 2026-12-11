@@ -494,14 +494,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Grove Report — Jun 18, 2026",
-  "triggers": [
-   "grove report — jun 18, 2026"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116706800707744149",
-  "tag": "$MfT"
- },
- {
   "name": "Dirt Money",
   "triggers": [
    "dirt money"
@@ -875,6 +867,14 @@
    "the patient ones"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2130860068736270629",
+  "tag": "MfT"
+ },
+ {
+  "name": "Grove Report — Jun 18, 2026",
+  "triggers": [
+   "grove report — jun 18, 2026"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131403646503964994",
   "tag": "MfT"
  }
 ]
