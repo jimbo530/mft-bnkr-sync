@@ -4418,14 +4418,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114451902905700606"
  },
  {
-  "band": "Myco",
-  "name": "The Chorus Is a Network",
-  "triggers": [
-   "the chorus is a network"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114456898808188990"
- },
- {
   "band": "DGT",
   "name": "Somebody Bet On You",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "hoodies keep me warm"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131229998916813072"
+ },
+ {
+  "band": "Myco",
+  "name": "The Chorus Is a Network",
+  "triggers": [
+   "the chorus is a network"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131282852704567745"
  }
 ]
