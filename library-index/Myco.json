@@ -496,14 +496,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "- Every Day Above the Dark",
-  "triggers": [
-   "- every day above the dark"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115020652843290660",
-  "tag": "$MfT"
- },
- {
   "name": "- Mycelium Never Empties",
   "triggers": [
    "- mycelium never empties"
@@ -933,6 +925,14 @@
    "the chorus is a network"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131282852704567745",
+  "tag": "MfT"
+ },
+ {
+  "name": "- Every Day Above the Dark",
+  "triggers": [
+   "- every day above the dark"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131464047979622760",
   "tag": "MfT"
  }
 ]

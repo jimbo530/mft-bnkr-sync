@@ -4546,14 +4546,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114980329840693303"
  },
  {
-  "band": "Myco",
-  "name": "- Every Day Above the Dark",
-  "triggers": [
-   "- every day above the dark"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115020652843290660"
- },
- {
   "band": "CB",
   "name": "Attention Tree Appreciators",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "i saw you first"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131411188231573833"
+ },
+ {
+  "band": "Myco",
+  "name": "- Every Day Above the Dark",
+  "triggers": [
+   "- every day above the dark"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131464047979622760"
  }
 ]
