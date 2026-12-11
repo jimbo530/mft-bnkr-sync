@@ -2691,14 +2691,6 @@
  },
  {
   "band": "Myco",
-  "name": "The Deep Foundation",
-  "triggers": [
-   "the deep foundation"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107848487261831400"
- },
- {
-  "band": "Myco",
   "name": "Dance To Defend The Earth",
   "triggers": [
    "dance to defend the earth"
@@ -8432,5 +8424,13 @@
    "love builds the forest"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131524438088671518"
+ },
+ {
+  "band": "Myco",
+  "name": "The Deep Foundation",
+  "triggers": [
+   "the deep foundation"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131531992340595022"
  }
 ]
