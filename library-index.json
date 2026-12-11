@@ -3842,14 +3842,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112403453485961720"
  },
  {
-  "band": "MR",
-  "name": "Before the Drums Wake",
-  "triggers": [
-   "before the drums wake"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112438636981404078"
- },
- {
   "band": "CB",
   "name": "The Based Lord",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "a coin for the round"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131343249105109180"
+ },
+ {
+  "band": "MR",
+  "name": "Before the Drums Wake",
+  "triggers": [
+   "before the drums wake"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131350796587475261"
  }
 ]
