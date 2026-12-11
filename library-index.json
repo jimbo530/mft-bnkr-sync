@@ -3778,14 +3778,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112197093754298424"
  },
  {
-  "band": "NN",
-  "name": "I Saw You First",
-  "triggers": [
-   "i saw you first"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112202125715382676"
- },
- {
   "band": "DGT",
   "name": "Requests at Last Call",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "grove report — jun 18, 2026"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131403646503964994"
+ },
+ {
+  "band": "NN",
+  "name": "I Saw You First",
+  "triggers": [
+   "i saw you first"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131411188231573833"
  }
 ]
