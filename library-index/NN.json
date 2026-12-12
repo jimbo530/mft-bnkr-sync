@@ -217,14 +217,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "A Lord With Manners",
-  "triggers": [
-   "a lord with manners"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114617992516391392",
-  "tag": "$MfT"
- },
- {
   "name": "New Address",
   "triggers": [
    "new address"
@@ -390,6 +382,14 @@
    "i saw you first"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131411188231573833",
+  "tag": "MfT"
+ },
+ {
+  "name": "A Lord With Manners",
+  "triggers": [
+   "a lord with manners"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131652776300003649",
   "tag": "MfT"
  }
 ]
