@@ -1498,14 +1498,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2104904100873744735"
  },
  {
-  "band": "CB",
-  "name": "Never Runs Dry",
-  "triggers": [
-   "never runs dry"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104924262431690816"
- },
- {
   "band": "MV",
   "name": "Horse of a thousand names",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "a lord with manners"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131652776300003649"
+ },
+ {
+  "band": "CB",
+  "name": "Never Runs Dry",
+  "triggers": [
+   "never runs dry"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131705633959215454"
  }
 ]
