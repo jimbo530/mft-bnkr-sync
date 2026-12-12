@@ -3347,14 +3347,6 @@
  },
  {
   "band": "MR",
-  "name": "Something Real Beneath Our Feet",
-  "triggers": [
-   "something real beneath our feet"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110787843962400850"
- },
- {
-  "band": "MR",
   "name": "The Long Rains",
   "triggers": [
    "the long rains"
@@ -8432,5 +8424,13 @@
    "the street takes requests"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131766014207578150"
+ },
+ {
+  "band": "MR",
+  "name": "Something Real Beneath Our Feet",
+  "triggers": [
+   "something real beneath our feet"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131773589409902900"
  }
 ]
