@@ -472,14 +472,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Connect the Good",
-  "triggers": [
-   "connect the good"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114612968717423018",
-  "tag": "$MfT"
- },
- {
   "name": "- Spark In The Soil",
   "triggers": [
    "- spark in the soil"
@@ -933,6 +925,14 @@
    "the deep foundation"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131531992340595022",
+  "tag": "MfT"
+ },
+ {
+  "name": "Connect the Good",
+  "triggers": [
+   "connect the good"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131584843930574882",
   "tag": "MfT"
  }
 ]
