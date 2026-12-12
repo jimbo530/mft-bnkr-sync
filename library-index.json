@@ -5186,14 +5186,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2117632916985364605"
  },
  {
-  "band": "WarMachine",
-  "name": "Hidden Gems",
-  "triggers": [
-   "hidden gems"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117637959541268533"
- },
- {
   "band": "Biggins",
   "name": "Down In The Dirt",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "connect the good"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131584843930574882"
+ },
+ {
+  "band": "WarMachine",
+  "name": "Hidden Gems",
+  "triggers": [
+   "hidden gems"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131592384072818764"
  }
 ]

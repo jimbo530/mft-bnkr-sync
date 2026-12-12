@@ -121,14 +121,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Hidden Gems",
-  "triggers": [
-   "hidden gems"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117637959541268533",
-  "tag": "$MfT"
- },
- {
   "name": "Strike Up Da Bands",
   "triggers": [
    "strike up da bands"
@@ -190,6 +182,14 @@
    "trench grinder"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131169606353969488",
+  "tag": "MfT"
+ },
+ {
+  "name": "Hidden Gems",
+  "triggers": [
+   "hidden gems"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131592384072818764",
   "tag": "MfT"
  }
 ]
