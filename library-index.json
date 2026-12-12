@@ -1834,14 +1834,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105588561135235560"
  },
  {
-  "band": "EBM",
-  "name": "The Street Takes Requests",
-  "triggers": [
-   "the street takes requests"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105593580534309342"
- },
- {
   "band": "MV",
   "name": "herbs and rimes",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "dig where the map says x"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131713168074330230"
+ },
+ {
+  "band": "EBM",
+  "name": "The Street Takes Requests",
+  "triggers": [
+   "the street takes requests"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131766014207578150"
  }
 ]
