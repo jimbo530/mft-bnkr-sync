@@ -4554,14 +4554,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115136366526828630"
  },
  {
-  "band": "EBM",
-  "name": "Mutiny",
-  "triggers": [
-   "mutiny"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115181695364178015"
- },
- {
   "band": "DD",
   "name": "Kind Folk (In the Strangest Places)",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "hidden gems"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131592384072818764"
+ },
+ {
+  "band": "EBM",
+  "name": "Mutiny",
+  "triggers": [
+   "mutiny"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2131645219875467338"
  }
 ]
