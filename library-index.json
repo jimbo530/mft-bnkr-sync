@@ -4939,14 +4939,6 @@
  },
  {
   "band": "DGT",
-  "name": "Diggin' In The Dark",
-  "triggers": [
-   "diggin' in the dark"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117310801673351574"
- },
- {
-  "band": "DGT",
   "name": "The Show Goes On",
   "triggers": [
    "the show goes on"
@@ -8432,5 +8424,13 @@
    "- the network never stops"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132249199353721183"
+ },
+ {
+  "band": "DGT",
+  "name": "Diggin' In The Dark",
+  "triggers": [
+   "diggin' in the dark"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132256748501151854"
  }
 ]

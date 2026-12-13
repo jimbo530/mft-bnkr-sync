@@ -217,14 +217,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Diggin' In The Dark",
-  "triggers": [
-   "diggin' in the dark"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117310801673351574",
-  "tag": "$MfT"
- },
- {
   "name": "The Show Goes On",
   "triggers": [
    "the show goes on"
@@ -310,6 +302,14 @@
    "the machine broke down (the band did not)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132015188970766393",
+  "tag": "MfT"
+ },
+ {
+  "name": "Diggin' In The Dark",
+  "triggers": [
+   "diggin' in the dark"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132256748501151854",
   "tag": "MfT"
  }
 ]
