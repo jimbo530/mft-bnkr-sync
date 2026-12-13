@@ -512,14 +512,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "- The Network Never Stops",
-  "triggers": [
-   "- the network never stops"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117074253421891928",
-  "tag": "$MfT"
- },
- {
   "name": "- True Things Grow",
   "triggers": [
    "- true things grow"
@@ -933,6 +925,14 @@
    "underground choir"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132128410247815552",
+  "tag": "MfT"
+ },
+ {
+  "name": "- The Network Never Stops",
+  "triggers": [
+   "- the network never stops"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132249199353721183",
   "tag": "MfT"
  }
 ]
