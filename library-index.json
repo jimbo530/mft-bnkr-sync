@@ -5018,14 +5018,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2117517112679821512"
  },
  {
-  "band": "HammerTone",
-  "name": "Built To Last",
-  "triggers": [
-   "built to last"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117552382460527011"
- },
- {
   "band": "WarMachine",
   "name": "Can't Be Stopped",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "name him once"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132188810574229734"
+ },
+ {
+  "band": "HammerTone",
+  "name": "Built To Last",
+  "triggers": [
+   "built to last"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132196350225748395"
  }
 ]
