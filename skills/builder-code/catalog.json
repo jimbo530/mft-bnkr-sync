@@ -1,0 +1,8 @@
+{
+  "name": "builder-code",
+  "description": "Append an ERC-8021 Schema-0 attribution suffix to raw calldata (Base Builder Codes / grant attribution).",
+  "script": "builder-code.cjs",
+  "usage": "node builder-code.cjs <calldata-hex> <code[,code2]>",
+  "keys": false,
+  "chain": "base"
+}

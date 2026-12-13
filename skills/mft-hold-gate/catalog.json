@@ -1,0 +1,8 @@
+{
+  "name": "mft-hold-gate",
+  "description": "Keyless MfT balance + KOL-call frequency tier check (DROP-KOL-MODEL gates: 0.5%–10% of supply).",
+  "script": "mft-hold-gate.cjs",
+  "usage": "node mft-hold-gate.cjs 0x<address>",
+  "keys": false,
+  "chain": "base"
+}
