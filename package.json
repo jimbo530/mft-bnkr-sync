@@ -1,0 +1,14 @@
+{
+  "name": "mft-bnkr-sync",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MfT/CEN skills, verify tooling, and staging packages",
+  "scripts": {
+    "verify:health": "node verify/verify-ecosystem-health.cjs",
+    "metrics": "node verify/impact-metrics.cjs",
+    "metrics:cen": "node verify/cen-metrics.cjs"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  }
+}
