@@ -5042,14 +5042,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2118095975596142684"
  },
  {
-  "band": "DD",
-  "name": "Pulses of Time and Space",
-  "triggers": [
-   "pulses of time and space"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118131248921022900"
- },
- {
   "band": "Myco",
   "name": "- Messengers of Harmony",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the house keeps its word"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132505925109871030"
+ },
+ {
+  "band": "DD",
+  "name": "Pulses of Time and Space",
+  "triggers": [
+   "pulses of time and space"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132513480062243089"
  }
 ]

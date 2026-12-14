@@ -297,14 +297,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Pulses of Time and Space",
-  "triggers": [
-   "pulses of time and space"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118131248921022900",
-  "tag": "$MfT"
- },
- {
   "name": "Carry the Seed",
   "triggers": [
    "carry the seed"
@@ -534,6 +526,14 @@
    "every land knows a tyrant"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131954764480905435",
+  "tag": "MfT"
+ },
+ {
+  "name": "Pulses of Time and Space",
+  "triggers": [
+   "pulses of time and space"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132513480062243089",
   "tag": "MfT"
  }
 ]
