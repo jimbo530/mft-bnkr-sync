@@ -5462,19 +5462,6 @@
     "caption": "\"Five Hundred Homes\" — Moon Rasta\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2111029384484184516",
-    "translation": "A Banana A Day",
-    "name": "A Banana A Day",
-    "triggers": [
-      "a banana a day"
-    ],
-    "band": "SEAS",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2111029384484184516",
-    "caption": "\"A Banana A Day\" — Seize the Seas\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2111034421956473016",
     "translation": "The Vault That Feeds",
     "name": "The Vault That Feeds",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2132430388475711726",
     "caption": "\"Set a Table\" — Moon Rasta\nit pumps itself so you can hug trees 🫂🌲\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2132437933139325399",
+    "translation": "A Banana A Day",
+    "name": "A Banana A Day",
+    "triggers": [
+      "a banana a day"
+    ],
+    "band": "SEAS",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2132437933139325399",
+    "caption": "\"A Banana A Day\" — Seize the Seas\nthis bag pumps itself while funding forests 🌲📈\n\nMfT"
   }
 ]

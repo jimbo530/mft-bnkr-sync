@@ -3362,14 +3362,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110989153894633797"
  },
  {
-  "band": "SEAS",
-  "name": "A Banana A Day",
-  "triggers": [
-   "a banana a day"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111029384484184516"
- },
- {
   "band": "Myco",
   "name": "The Vault That Feeds",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "set a table"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132430388475711726"
+ },
+ {
+  "band": "SEAS",
+  "name": "A Banana A Day",
+  "triggers": [
+   "a banana a day"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132437933139325399"
  }
 ]
