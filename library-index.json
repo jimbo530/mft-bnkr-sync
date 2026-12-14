@@ -3691,14 +3691,6 @@
  },
  {
   "band": "DGT",
-  "name": "Gone in a Second",
-  "triggers": [
-   "gone in a second"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112282677969604970"
- },
- {
-  "band": "DGT",
   "name": "Open The Gates (Monkey Town Tonight)",
   "triggers": [
    "open the gates (monkey town tonight)"
@@ -8432,5 +8424,13 @@
    "pay the bills (then we play)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132317140862513606"
+ },
+ {
+  "band": "DGT",
+  "name": "Gone in a Second",
+  "triggers": [
+   "gone in a second"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132370014443381071"
  }
 ]
