@@ -3930,14 +3930,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113248999381651957"
  },
  {
-  "band": "Bongo",
-  "name": "Pay the Bills (Then We Play)",
-  "triggers": [
-   "pay the bills (then we play)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113284233263268195"
- },
- {
   "band": "DD",
   "name": "Hands That Lift The Maker",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "grind it out"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132309594412101672"
+ },
+ {
+  "band": "Bongo",
+  "name": "Pay the Bills (Then We Play)",
+  "triggers": [
+   "pay the bills (then we play)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132317140862513606"
  }
 ]
