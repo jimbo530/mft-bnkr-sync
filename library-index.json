@@ -2251,14 +2251,6 @@
  },
  {
   "band": "NN",
-  "name": "The House Keeps Its Word",
-  "triggers": [
-   "the house keeps its word"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106756285106442318"
- },
- {
-  "band": "NN",
   "name": "Neighbors Now",
   "triggers": [
    "neighbors now"
@@ -8432,5 +8424,13 @@
    "the kid the vault fed"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132498330252915130"
+ },
+ {
+  "band": "NN",
+  "name": "The House Keeps Its Word",
+  "triggers": [
+   "the house keeps its word"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132505925109871030"
  }
 ]
