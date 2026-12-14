@@ -49,14 +49,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Grind It Out",
-  "triggers": [
-   "grind it out"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117230278821253238",
-  "tag": "$MfT"
- },
- {
   "name": "The Drone Won't Die",
   "triggers": [
    "the drone won't die"
@@ -86,6 +78,14 @@
    "something real to hold"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2128021385863667785",
+  "tag": "MfT"
+ },
+ {
+  "name": "Grind It Out",
+  "triggers": [
+   "grind it out"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132309594412101672",
   "tag": "MfT"
  }
 ]

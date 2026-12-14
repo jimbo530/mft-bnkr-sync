@@ -4907,14 +4907,6 @@
  },
  {
   "band": "Gurdy",
-  "name": "Grind It Out",
-  "triggers": [
-   "grind it out"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117230278821253238"
- },
- {
-  "band": "Gurdy",
   "name": "The Drone Won't Die",
   "triggers": [
    "the drone won't die"
@@ -8432,5 +8424,13 @@
    "diggin' in the dark"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132256748501151854"
+ },
+ {
+  "band": "Gurdy",
+  "name": "Grind It Out",
+  "triggers": [
+   "grind it out"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132309594412101672"
  }
 ]
