@@ -4626,14 +4626,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116183394291740724"
  },
  {
-  "band": "MR",
-  "name": "Everybody in the Circle",
-  "triggers": [
-   "everybody in the circle"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116228654053126346"
- },
- {
   "band": "CB",
   "name": "STILL HERE FORWARD",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "gone in a second"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132370014443381071"
+ },
+ {
+  "band": "MR",
+  "name": "Everybody in the Circle",
+  "triggers": [
+   "everybody in the circle"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132377543093199220"
  }
 ]
