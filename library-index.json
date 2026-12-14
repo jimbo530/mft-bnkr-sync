@@ -2786,14 +2786,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108246047235494149"
  },
  {
-  "band": "JS",
-  "name": "The Kid The Vault Fed",
-  "triggers": [
-   "the kid the vault fed"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108271208181399596"
- },
- {
   "band": "MV",
   "name": "Myko - Listen Close",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "crank the wheel (monkey town)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132490787212427606"
+ },
+ {
+  "band": "JS",
+  "name": "The Kid The Vault Fed",
+  "triggers": [
+   "the kid the vault fed"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132498330252915130"
  }
 ]
