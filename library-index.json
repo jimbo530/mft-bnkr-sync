@@ -2114,14 +2114,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106343526145380369"
  },
  {
-  "band": "MR",
-  "name": "Set a Table",
-  "triggers": [
-   "set a table"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106368726341689525"
- },
- {
   "band": "MV",
   "name": "Garden spinning green",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "everybody in the circle"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132377543093199220"
+ },
+ {
+  "band": "MR",
+  "name": "Set a Table",
+  "triggers": [
+   "set a table"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132430388475711726"
  }
 ]

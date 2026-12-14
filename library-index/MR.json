@@ -89,14 +89,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Set a Table",
-  "triggers": [
-   "set a table"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106368726341689525",
-  "tag": "$MfT"
- },
- {
   "name": "Lift Dem Up",
   "triggers": [
    "lift dem up"
@@ -462,6 +454,14 @@
    "everybody in the circle"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132377543093199220",
+  "tag": "MfT"
+ },
+ {
+  "name": "Set a Table",
+  "triggers": [
+   "set a table"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132430388475711726",
   "tag": "MfT"
  }
 ]
