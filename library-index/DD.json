@@ -249,14 +249,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Kind Folk (In the Strangest Places)",
-  "triggers": [
-   "kind folk (in the strangest places)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115216970958184591",
-  "tag": "$MfT"
- },
- {
   "name": "Roots That Hold Forever",
   "triggers": [
    "roots that hold forever"
@@ -534,6 +526,14 @@
    "pulses of time and space"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132513480062243089",
+  "tag": "MfT"
+ },
+ {
+  "name": "Kind Folk (In the Strangest Places)",
+  "triggers": [
+   "kind folk (in the strangest places)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132573876299153728",
   "tag": "MfT"
  }
 ]

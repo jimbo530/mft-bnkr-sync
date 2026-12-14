@@ -4394,14 +4394,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115136366526828630"
  },
  {
-  "band": "DD",
-  "name": "Kind Folk (In the Strangest Places)",
-  "triggers": [
-   "kind folk (in the strangest places)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115216970958184591"
- },
- {
   "band": "Bongo",
   "name": "The Chest That Never Empties",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "light in every heart"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132566329659924783"
+ },
+ {
+  "band": "DD",
+  "name": "Kind Folk (In the Strangest Places)",
+  "triggers": [
+   "kind folk (in the strangest places)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132573876299153728"
  }
 ]
