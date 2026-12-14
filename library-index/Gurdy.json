@@ -41,14 +41,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Crank The Wheel (Monkey Town)",
-  "triggers": [
-   "crank the wheel (monkey town)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115498780350898667",
-  "tag": "$MfT"
- },
- {
   "name": "The Drone Won't Die",
   "triggers": [
    "the drone won't die"
@@ -86,6 +78,14 @@
    "grind it out"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132309594412101672",
+  "tag": "MfT"
+ },
+ {
+  "name": "Crank The Wheel (Monkey Town)",
+  "triggers": [
+   "crank the wheel (monkey town)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132490787212427606",
   "tag": "MfT"
  }
 ]

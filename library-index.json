@@ -4474,14 +4474,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115463546075009206"
  },
  {
-  "band": "Gurdy",
-  "name": "Crank The Wheel (Monkey Town)",
-  "triggers": [
-   "crank the wheel (monkey town)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115498780350898667"
- },
- {
   "band": "Strut",
   "name": "Learn Out Loud",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "a banana a day"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132437933139325399"
+ },
+ {
+  "band": "Gurdy",
+  "name": "Crank The Wheel (Monkey Town)",
+  "triggers": [
+   "crank the wheel (monkey town)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132490787212427606"
  }
 ]
