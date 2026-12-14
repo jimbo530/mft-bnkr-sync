@@ -5058,14 +5058,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2118176546242400612"
  },
  {
-  "band": "CB",
-  "name": "Light in Every Heart",
-  "triggers": [
-   "light in every heart"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118470941751587174"
- },
- {
   "band": "Bongo",
   "name": "Pulse of Living Time",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "pulses of time and space"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132513480062243089"
+ },
+ {
+  "band": "CB",
+  "name": "Light in Every Heart",
+  "triggers": [
+   "light in every heart"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132566329659924783"
  }
 ]
