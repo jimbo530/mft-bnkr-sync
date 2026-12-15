@@ -4922,14 +4922,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2117955042359521503"
  },
  {
-  "band": "Myco",
-  "name": "- True Things Grow",
-  "triggers": [
-   "- true things grow"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118010483689111876"
- },
- {
   "band": "CB",
   "name": "Dance All Day Long",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the benevolent racket"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132959112509960636"
+ },
+ {
+  "band": "Myco",
+  "name": "- True Things Grow",
+  "triggers": [
+   "- true things grow"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132974020043714672"
  }
 ]
