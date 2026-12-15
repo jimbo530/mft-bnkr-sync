@@ -57,14 +57,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Sail With The Crownless",
-  "triggers": [
-   "sail with the crownless"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116183394291740724",
-  "tag": "$MfT"
- },
- {
   "name": "Quick Off the Line",
   "triggers": [
    "quick off the line"
@@ -142,6 +134,14 @@
    "dig where the map says x"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2131713168074330230",
+  "tag": "MfT"
+ },
+ {
+  "name": "Sail With The Crownless",
+  "triggers": [
+   "sail with the crownless"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132981559061823882",
   "tag": "MfT"
  }
 ]
