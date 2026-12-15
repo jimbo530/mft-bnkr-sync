@@ -33,14 +33,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Society is a Meme",
-  "triggers": [
-   "society is a meme"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110833145553592728",
-  "tag": "$MfT"
- },
- {
   "name": "The Drone Won't Die",
   "triggers": [
    "the drone won't die"
@@ -86,6 +78,14 @@
    "crank the wheel (monkey town)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132490787212427606",
+  "tag": "MfT"
+ },
+ {
+  "name": "Society is a Meme",
+  "triggers": [
+   "society is a meme"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132951930263515591",
   "tag": "MfT"
  }
 ]
