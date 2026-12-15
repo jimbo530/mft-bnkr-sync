@@ -4418,14 +4418,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115337731102450114"
  },
  {
-  "band": "DGT",
-  "name": "More Life Than Half the Charts",
-  "triggers": [
-   "more life than half the charts"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115342805342056558"
- },
- {
   "band": "Myco",
   "name": "- Mycelium Never Empties",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "dirt money"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132656909513547907"
+ },
+ {
+  "band": "DGT",
+  "name": "More Life Than Half the Charts",
+  "triggers": [
+   "more life than half the charts"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132709808859971744"
  }
 ]
