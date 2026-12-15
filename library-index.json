@@ -4146,14 +4146,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114336157676798145"
  },
  {
-  "band": "DGT",
-  "name": "The Benevolent Racket",
-  "triggers": [
-   "the benevolent racket"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114371436496236577"
- },
- {
   "band": "Rish",
   "name": "The Long Weather",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "society is a meme"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132951930263515591"
+ },
+ {
+  "band": "DGT",
+  "name": "The Benevolent Racket",
+  "triggers": [
+   "the benevolent racket"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132959112509960636"
  }
 ]
