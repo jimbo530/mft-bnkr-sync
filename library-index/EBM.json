@@ -438,14 +438,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Dirt Money",
-  "triggers": [
-   "dirt money"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116908113764766061",
-  "tag": "$MfT"
- },
- {
   "name": "Meme For Trees",
   "triggers": [
    "meme for trees"
@@ -875,6 +867,14 @@
    "vault that don't run dry"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132135950490767766",
+  "tag": "MfT"
+ },
+ {
+  "name": "Dirt Money",
+  "triggers": [
+   "dirt money"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132656909513547907",
   "tag": "MfT"
  }
 ]

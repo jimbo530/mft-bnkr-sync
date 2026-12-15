@@ -4730,14 +4730,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116867936472154391"
  },
  {
-  "band": "EBM",
-  "name": "Dirt Money",
-  "triggers": [
-   "dirt money"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116908113764766061"
- },
- {
   "band": "DD",
   "name": "Everybody In",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "doors locked open"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132626716115812694"
+ },
+ {
+  "band": "EBM",
+  "name": "Dirt Money",
+  "triggers": [
+   "dirt money"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132656909513547907"
  }
 ]
