@@ -414,14 +414,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "No Hands",
-  "triggers": [
-   "no hands"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116027330573291779",
-  "tag": "$MfT"
- },
- {
   "name": "Hoodies for the People",
   "triggers": [
    "hoodies for the people"
@@ -875,6 +867,14 @@
    "dirt money"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132656909513547907",
+  "tag": "MfT"
+ },
+ {
+  "name": "No Hands",
+  "triggers": [
+   "no hands"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132770153356042247",
   "tag": "MfT"
  }
 ]

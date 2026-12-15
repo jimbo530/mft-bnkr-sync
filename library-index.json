@@ -4514,14 +4514,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115941769112170708"
  },
  {
-  "band": "EBM",
-  "name": "No Hands",
-  "triggers": [
-   "no hands"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116027330573291779"
- },
- {
   "band": "Jasmine",
   "name": "One Family At A Time",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "darling that s the magic"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132717312293679117"
+ },
+ {
+  "band": "EBM",
+  "name": "No Hands",
+  "triggers": [
+   "no hands"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132770153356042247"
  }
 ]
