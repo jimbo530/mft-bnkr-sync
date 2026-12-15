@@ -3315,14 +3315,6 @@
  },
  {
   "band": "NN",
-  "name": "Darling That s the Magic",
-  "triggers": [
-   "darling that s the magic"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110948899036819917"
- },
- {
-  "band": "NN",
   "name": "It Does It for You",
   "triggers": [
    "it does it for you"
@@ -8432,5 +8424,13 @@
    "more life than half the charts"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132709808859971744"
+ },
+ {
+  "band": "NN",
+  "name": "Darling That s the Magic",
+  "triggers": [
+   "darling that s the magic"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132717312293679117"
  }
 ]
