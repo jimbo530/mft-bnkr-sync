@@ -3378,14 +3378,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111230764637442172"
  },
  {
-  "band": "Jasmine",
-  "name": "It Rides for You",
-  "triggers": [
-   "it rides for you"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111235817288949815"
- },
- {
   "band": "Bongo",
   "name": "The Famitree",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "everybody plants"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132838101533737232"
+ },
+ {
+  "band": "Jasmine",
+  "name": "It Rides for You",
+  "triggers": [
+   "it rides for you"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132898502497751455"
  }
 ]
