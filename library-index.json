@@ -3418,14 +3418,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111351500073013388"
  },
  {
-  "band": "JS",
-  "name": "Everybody Plants",
-  "triggers": [
-   "everybody plants"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111356572257374507"
- },
- {
   "band": "EBM",
   "name": "Witness In The Timber",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "a song not written yet"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132777708077637949"
+ },
+ {
+  "band": "JS",
+  "name": "Everybody Plants",
+  "triggers": [
+   "everybody plants"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2132838101533737232"
  }
 ]
