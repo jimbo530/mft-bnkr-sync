@@ -4258,14 +4258,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114940108826681552"
  },
  {
-  "band": "Strut",
-  "name": "Clown Around Town",
-  "triggers": [
-   "clown around town"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114975336471404675"
- },
- {
   "band": "EBM",
   "name": "Name It Once",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the kindest well"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133155195748037077"
+ },
+ {
+  "band": "Strut",
+  "name": "Clown Around Town",
+  "triggers": [
+   "clown around town"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133162739971285211"
  }
 ]
