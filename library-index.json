@@ -1698,14 +1698,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105336940727792094"
  },
  {
-  "band": "Myco",
-  "name": "Char in the Soil",
-  "triggers": [
-   "char in the soil"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105342014560608465"
- },
- {
   "band": "JS",
   "name": "Still on the Stoop",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "she just said it"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133094793970376902"
+ },
+ {
+  "band": "Myco",
+  "name": "Char in the Soil",
+  "triggers": [
+   "char in the soil"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133102360205357511"
  }
 ]
