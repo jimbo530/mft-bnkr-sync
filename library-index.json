@@ -3011,14 +3011,6 @@
  },
  {
   "band": "Myco",
-  "name": "The Canopy Drinks the Bass",
-  "triggers": [
-   "the canopy drinks the bass"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2109167162799603751"
- },
- {
-  "band": "Myco",
   "name": "Bloom on the Blockchain",
   "triggers": [
    "bloom on the blockchain"
@@ -8432,5 +8424,13 @@
    "sing ye for a coin"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133283537256059093"
+ },
+ {
+  "band": "Myco",
+  "name": "The Canopy Drinks the Bass",
+  "triggers": [
+   "the canopy drinks the bass"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133336402360152321"
  }
 ]
