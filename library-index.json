@@ -4003,14 +4003,6 @@
  },
  {
   "band": "Myco",
-  "name": "The Soil Remembers",
-  "triggers": [
-   "the soil remembers"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114089536850448581"
- },
- {
-  "band": "Myco",
   "name": "Already Connected",
   "triggers": [
    "already connected"
@@ -8432,5 +8424,13 @@
    "keep your purse"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133223139618300112"
+ },
+ {
+  "band": "Myco",
+  "name": "The Soil Remembers",
+  "triggers": [
+   "the soil remembers"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133275998049260022"
  }
 ]

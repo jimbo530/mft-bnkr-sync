@@ -424,14 +424,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Soil Remembers",
-  "triggers": [
-   "the soil remembers"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114089536850448581",
-  "tag": "$MfT"
- },
- {
   "name": "Already Connected",
   "triggers": [
    "already connected"
@@ -933,6 +925,14 @@
    "char in the soil"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133102360205357511",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Soil Remembers",
+  "triggers": [
+   "the soil remembers"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133275998049260022",
   "tag": "MfT"
  }
 ]
