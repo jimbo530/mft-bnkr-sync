@@ -1322,14 +1322,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2104591945402114508"
  },
  {
-  "band": "Bongo",
-  "name": "They Paid Me Nothing (And I Love It)",
-  "triggers": [
-   "they paid me nothing (and i love it)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104596973189779667"
- },
- {
   "band": "Rish",
   "name": "The Road to Robinhood",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "clown around town"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133162739971285211"
+ },
+ {
+  "band": "Bongo",
+  "name": "They Paid Me Nothing (And I Love It)",
+  "triggers": [
+   "they paid me nothing (and i love it)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133215592333066418"
  }
 ]
