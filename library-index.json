@@ -1522,14 +1522,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105050058244669826"
  },
  {
-  "band": "Rish",
-  "name": "Sing Ye for a Coin",
-  "triggers": [
-   "sing ye for a coin"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105055072413450750"
- },
- {
   "band": "Myco",
   "name": "One Mycelium",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the soil remembers"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133275998049260022"
+ },
+ {
+  "band": "Rish",
+  "name": "Sing Ye for a Coin",
+  "triggers": [
+   "sing ye for a coin"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133283537256059093"
  }
 ]
