@@ -57,14 +57,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "She Just Said It",
-  "triggers": [
-   "she just said it"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104873829331845488",
-  "tag": "$MfT"
- },
- {
   "name": "Still on the Stoop",
   "triggers": [
    "still on the stoop"
@@ -782,6 +774,14 @@
    "everybody plants"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132838101533737232",
+  "tag": "MfT"
+ },
+ {
+  "name": "She Just Said It",
+  "triggers": [
+   "she just said it"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133094793970376902",
   "tag": "MfT"
  }
 ]

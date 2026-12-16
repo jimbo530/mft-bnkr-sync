@@ -1466,14 +1466,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2104843592564977666"
  },
  {
-  "band": "JS",
-  "name": "She Just Said It",
-  "triggers": [
-   "she just said it"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104873829331845488"
- },
- {
   "band": "CB",
   "name": "A Billion in a Day",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "da grot wot whittles"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133041942309093871"
+ },
+ {
+  "band": "JS",
+  "name": "She Just Said It",
+  "triggers": [
+   "she just said it"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133094793970376902"
  }
 ]
