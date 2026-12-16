@@ -121,14 +121,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Kindest Well",
-  "triggers": [
-   "the kindest well"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110269431716684016",
-  "tag": "$MfT"
- },
- {
   "name": "Setups in Disguise",
   "triggers": [
    "setups in disguise"
@@ -406,6 +398,14 @@
    "welcome to the race (holm's reel)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133034401814454738",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Kindest Well",
+  "triggers": [
+   "the kindest well"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133155195748037077",
   "tag": "MfT"
  }
 ]
