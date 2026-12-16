@@ -2210,14 +2210,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106690810666234203"
  },
  {
-  "band": "WarMachine",
-  "name": "Da Grot Wot Whittles",
-  "triggers": [
-   "da grot wot whittles"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106695886210290102"
- },
- {
   "band": "Bongo",
   "name": "1,312 Jpegs",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "welcome to the race (holm's reel)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133034401814454738"
+ },
+ {
+  "band": "WarMachine",
+  "name": "Da Grot Wot Whittles",
+  "triggers": [
+   "da grot wot whittles"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133041942309093871"
  }
 ]
