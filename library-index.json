@@ -3194,14 +3194,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110828062451421618"
  },
  {
-  "band": "DD",
-  "name": "The Wide Path",
-  "triggers": [
-   "the wide path"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110868376146808880"
- },
- {
   "band": "EBM",
   "name": "The First Joke",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "receipts"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133577964176503175"
+ },
+ {
+  "band": "DD",
+  "name": "The Wide Path",
+  "triggers": [
+   "the wide path"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133585525495722177"
  }
 ]
