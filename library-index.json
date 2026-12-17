@@ -1586,14 +1586,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105155817569660970"
  },
  {
-  "band": "SEAS",
-  "name": "The Empire's Cut",
-  "triggers": [
-   "the empire's cut"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105175870247706824"
- },
- {
   "band": "MR",
   "name": "Joy in the Ground",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "grow something great"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133464726378016858"
+ },
+ {
+  "band": "SEAS",
+  "name": "The Empire's Cut",
+  "triggers": [
+   "the empire's cut"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133517567159349496"
  }
 ]

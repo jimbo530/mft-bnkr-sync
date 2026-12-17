@@ -2576,19 +2576,6 @@
     "caption": "\"Building for the Bulls\" — Elves of Ballinmoore\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2105175870247706824",
-    "translation": "The Empire's Cut",
-    "name": "The Empire's Cut",
-    "triggers": [
-      "the empire's cut"
-    ],
-    "band": "SEAS",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2105175870247706824",
-    "caption": "\"The Empire's Cut\" — Seize the Seas\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2105180903530017043",
     "translation": "Joy in the Ground",
     "name": "Joy in the Ground",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2133464726378016858",
     "caption": "\"Grow Something Great\" — Natilie Nightclub\nkeep it growing 🍃🔥\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2133517567159349496",
+    "translation": "The Empire's Cut",
+    "name": "The Empire's Cut",
+    "triggers": [
+      "the empire's cut"
+    ],
+    "band": "SEAS",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2133517567159349496",
+    "caption": "\"The Empire's Cut\" — Seize the Seas\nbag pumps. trees grow. 🌳🔥\n\nMfT"
   }
 ]
