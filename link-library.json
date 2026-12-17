@@ -4227,19 +4227,6 @@
     "caption": "\"Live in Seconds\" — CB\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2107939119217136106",
-    "translation": "The Long Walk's Done",
-    "name": "The Long Walk's Done",
-    "triggers": [
-      "the long walk's done"
-    ],
-    "band": "DD",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2107939119217136106",
-    "caption": "\"The Long Walk's Done\" — Digerie Dude\nlisten, like, and share to fund forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2107974261163831379",
     "translation": "Frens in the Field",
     "name": "Frens in the Field",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2133404329641939227",
     "caption": "\"We Are Happy, We Are Growing\" — Miss Strut\nthe FIRST bag that buys itself and grows forests — and we left the door open 🚪♻️🌳\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2133457177037742091",
+    "translation": "The Long Walk's Done",
+    "name": "The Long Walk's Done",
+    "triggers": [
+      "the long walk's done"
+    ],
+    "band": "DD",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2133457177037742091",
+    "caption": "\"The Long Walk's Done\" — Digerie Dude\npaper hands plant trees too 🧻🌱\n\nMfT"
   }
 ]

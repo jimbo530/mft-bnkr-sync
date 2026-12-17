@@ -2602,14 +2602,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107913907973042306"
  },
  {
-  "band": "DD",
-  "name": "The Long Walk's Done",
-  "triggers": [
-   "the long walk's done"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107939119217136106"
- },
- {
   "band": "JS",
   "name": "Frens in the Field",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "we are happy, we are growing"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133404329641939227"
+ },
+ {
+  "band": "DD",
+  "name": "The Long Walk's Done",
+  "triggers": [
+   "the long walk's done"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133457177037742091"
  }
 ]
