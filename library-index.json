@@ -4698,14 +4698,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2117632916985364605"
  },
  {
-  "band": "Biggins",
-  "name": "Won't Quit",
-  "triggers": [
-   "won't quit"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117713439627870477"
- },
- {
   "band": "Jasmine",
   "name": "Plant It Anyway",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "quick as a drumbeat"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133638361600458980"
+ },
+ {
+  "band": "Biggins",
+  "name": "Won't Quit",
+  "triggers": [
+   "won't quit"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133645904569630895"
  }
 ]
