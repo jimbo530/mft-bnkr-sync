@@ -73,14 +73,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Come and Stay Free",
-  "triggers": [
-   "come and stay free"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114774023431221366",
-  "tag": "$MfT"
- },
- {
   "name": "One Family At A Time",
   "triggers": [
    "one family at a time"
@@ -150,6 +142,14 @@
    "glad you're here"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133698762530816088",
+  "tag": "MfT"
+ },
+ {
+  "name": "Come and Stay Free",
+  "triggers": [
+   "come and stay free"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133706314945614315",
   "tag": "MfT"
  }
 ]
