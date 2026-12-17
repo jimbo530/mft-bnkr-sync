@@ -1602,14 +1602,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105201051041239249"
  },
  {
-  "band": "Bongo",
-  "name": "Quick as a Drumbeat",
-  "triggers": [
-   "quick as a drumbeat"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105226202696855773"
- },
- {
   "band": "MV",
   "name": "Digerie Dude - Open Mic",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the wide path"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133585525495722177"
+ },
+ {
+  "band": "Bongo",
+  "name": "Quick as a Drumbeat",
+  "triggers": [
+   "quick as a drumbeat"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133638361600458980"
  }
 ]

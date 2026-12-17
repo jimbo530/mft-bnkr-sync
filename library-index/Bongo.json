@@ -81,14 +81,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Quick as a Drumbeat",
-  "triggers": [
-   "quick as a drumbeat"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105226202696855773",
-  "tag": "$MfT"
- },
- {
   "name": "No Crying in the Casino",
   "triggers": [
    "no crying in the casino"
@@ -414,6 +406,14 @@
    "they paid me nothing (and i love it)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133215592333066418",
+  "tag": "MfT"
+ },
+ {
+  "name": "Quick as a Drumbeat",
+  "triggers": [
+   "quick as a drumbeat"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133638361600458980",
   "tag": "MfT"
  }
 ]
