@@ -297,14 +297,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "First The Forest Eats",
-  "triggers": [
-   "first the forest eats"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114859581562061271",
-  "tag": "$MfT"
- },
- {
   "name": "Feed the Column",
   "triggers": [
    "feed the column"
@@ -462,6 +454,14 @@
    "set a table"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132430388475711726",
+  "tag": "MfT"
+ },
+ {
+  "name": "First The Forest Eats",
+  "triggers": [
+   "first the forest eats"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133396781950030249",
   "tag": "MfT"
  }
 ]

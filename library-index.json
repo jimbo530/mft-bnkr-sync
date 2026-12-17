@@ -4178,14 +4178,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114854571080061294"
  },
  {
-  "band": "MR",
-  "name": "First The Forest Eats",
-  "triggers": [
-   "first the forest eats"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114859581562061271"
- },
- {
   "band": "RickyBobbie",
   "name": "No Value But Songs We Sing",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "requests at last call"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133343954179420334"
+ },
+ {
+  "band": "MR",
+  "name": "First The Forest Eats",
+  "triggers": [
+   "first the forest eats"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133396781950030249"
  }
 ]
