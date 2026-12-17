@@ -3186,14 +3186,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110667059654725939"
  },
  {
-  "band": "NN",
-  "name": "Grow Something Great",
-  "triggers": [
-   "grow something great"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110672075987771712"
- },
- {
   "band": "JS",
   "name": "Move Like Magic",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the long walk's done"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133457177037742091"
+ },
+ {
+  "band": "NN",
+  "name": "Grow Something Great",
+  "triggers": [
+   "grow something great"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133464726378016858"
  }
 ]
