@@ -193,14 +193,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Good Road",
-  "triggers": [
-   "the good road"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115866316800172187",
-  "tag": "$MfT"
- },
- {
   "name": "Bet On Yourself",
   "triggers": [
    "bet on yourself"
@@ -406,6 +398,14 @@
    "let's grow"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133759158029623610",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Good Road",
+  "triggers": [
+   "the good road"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133879951573008886",
   "tag": "MfT"
  }
 ]

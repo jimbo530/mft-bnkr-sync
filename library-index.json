@@ -4258,14 +4258,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115861285887762502"
  },
  {
-  "band": "Rish",
-  "name": "The Good Road",
-  "triggers": [
-   "the good road"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115866316800172187"
- },
- {
   "band": "DGT",
   "name": "One More Plate Before Dawn",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the judge s table"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133827104579961321"
+ },
+ {
+  "band": "Rish",
+  "name": "The Good Road",
+  "triggers": [
+   "the good road"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133879951573008886"
  }
 ]

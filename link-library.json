@@ -6918,19 +6918,6 @@
     "caption": "\"Roots That Hold Forever\" — Digerie Dude\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2115866316800172187",
-    "translation": "The Good Road",
-    "name": "The Good Road",
-    "triggers": [
-      "the good road"
-    ],
-    "band": "Rish",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2115866316800172187",
-    "caption": "\"The Good Road\" — Rish\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2115901645783527734",
     "translation": "One More Plate Before Dawn",
     "name": "One More Plate Before Dawn",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2133827104579961321",
     "caption": "\"The Judge s Table\" — Natilie Nightclub\ngood tunes, real forests 🎵🌲\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2133879951573008886",
+    "translation": "The Good Road",
+    "name": "The Good Road",
+    "triggers": [
+      "the good road"
+    ],
+    "band": "Rish",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2133879951573008886",
+    "caption": "\"The Good Road\" — Rish\nthis bag pumps itself while funding forests 🌲📈\n\nMfT"
   }
 ]
