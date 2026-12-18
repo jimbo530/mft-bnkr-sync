@@ -4707,14 +4707,6 @@
  },
  {
   "band": "Myco",
-  "name": "- Messengers of Harmony",
-  "triggers": [
-   "- messengers of harmony"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118171517196390761"
- },
- {
-  "band": "Myco",
   "name": "- Roots Drink Our Intention",
   "triggers": [
    "- roots drink our intention"
@@ -8432,5 +8424,13 @@
    "name your nobody"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133887500674318807"
+ },
+ {
+  "band": "Myco",
+  "name": "- Messengers of Harmony",
+  "triggers": [
+   "- messengers of harmony"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133940354571219448"
  }
 ]
