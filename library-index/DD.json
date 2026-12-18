@@ -41,14 +41,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Every Language Sings a Tree",
-  "triggers": [
-   "every language sings a tree"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104591945402114508",
-  "tag": "$MfT"
- },
- {
   "name": "The Tool On My Back",
   "triggers": [
    "the tool on my back"
@@ -534,6 +526,14 @@
    "the wide path"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133585525495722177",
+  "tag": "MfT"
+ },
+ {
+  "name": "Every Language Sings a Tree",
+  "triggers": [
+   "every language sings a tree"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133947897255170525",
   "tag": "MfT"
  }
 ]
