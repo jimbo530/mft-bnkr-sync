@@ -2890,14 +2890,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108845000951779521"
  },
  {
-  "band": "JS",
-  "name": "Name Your Nobody",
-  "triggers": [
-   "name your nobody"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108885265506869587"
- },
- {
   "band": "MR",
   "name": "Coast to the Cabinet",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the good road"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133879951573008886"
+ },
+ {
+  "band": "JS",
+  "name": "Name Your Nobody",
+  "triggers": [
+   "name your nobody"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133887500674318807"
  }
 ]
