@@ -3034,14 +3034,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110183868754014352"
  },
  {
-  "band": "Rish",
-  "name": "Let's Grow",
-  "triggers": [
-   "let's grow"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110188863872266719"
- },
- {
   "band": "EBM",
   "name": "Locked Forever",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "come and stay free"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133706314945614315"
+ },
+ {
+  "band": "Rish",
+  "name": "Let's Grow",
+  "triggers": [
+   "let's grow"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133759158029623610"
  }
 ]
