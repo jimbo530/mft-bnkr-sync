@@ -4523,14 +4523,6 @@
  },
  {
   "band": "CB",
-  "name": "Foundations (Keep It Simple)",
-  "triggers": [
-   "foundations (keep it simple)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117270545091764421"
- },
- {
-  "band": "CB",
   "name": "Open The Door",
   "triggers": [
    "open the door"
@@ -8432,5 +8424,13 @@
    "hand in hand"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134061138031559127"
+ },
+ {
+  "band": "CB",
+  "name": "Foundations (Keep It Simple)",
+  "triggers": [
+   "foundations (keep it simple)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134068690463125743"
  }
 ]
