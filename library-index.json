@@ -4555,14 +4555,6 @@
  },
  {
   "band": "Bongo",
-  "name": "Hand In Hand",
-  "triggers": [
-   "hand in hand"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117391331123179686"
- },
- {
-  "band": "Bongo",
   "name": "We All Got To Build It",
   "triggers": [
    "we all got to build it"
@@ -8432,5 +8424,13 @@
    "the road to robinhood"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134008295123759168"
+ },
+ {
+  "band": "Bongo",
+  "name": "Hand In Hand",
+  "triggers": [
+   "hand in hand"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134061138031559127"
  }
 ]
