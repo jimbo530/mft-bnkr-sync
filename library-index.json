@@ -2234,14 +2234,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106967695799312465"
  },
  {
-  "band": "MR",
-  "name": "Lift Dem Up",
-  "triggers": [
-   "lift dem up"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106992795206496639"
- },
- {
   "band": "EBM",
   "name": "Chorus Like an Army",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "every language sings a tree"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133947897255170525"
+ },
+ {
+  "band": "MR",
+  "name": "Lift Dem Up",
+  "triggers": [
+   "lift dem up"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134000740771168721"
  }
 ]
