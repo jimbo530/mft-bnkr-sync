@@ -4730,14 +4730,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2118050673057030513"
  },
  {
-  "band": "CB",
-  "name": "Something True",
-  "triggers": [
-   "something true"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118090995795390538"
- },
- {
   "band": "DD",
   "name": "Inhale the Nourish",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "let's grow"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133759158029623610"
+ },
+ {
+  "band": "CB",
+  "name": "Something True",
+  "triggers": [
+   "something true"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2133766713522966659"
  }
 ]
