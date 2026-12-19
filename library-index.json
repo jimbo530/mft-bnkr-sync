@@ -4330,14 +4330,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116470267950088604"
  },
  {
-  "band": "NN",
-  "name": "The Velvet Ledger",
-  "triggers": [
-   "the velvet ledger"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116545743880081458"
- },
- {
   "band": "SEAS",
   "name": "Pull for the Horizon",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "foundations (keep it simple)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134068690463125743"
+ },
+ {
+  "band": "NN",
+  "name": "The Velvet Ledger",
+  "triggers": [
+   "the velvet ledger"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134121534901899670"
  }
 ]
