@@ -2927,19 +2927,6 @@
     "caption": "\"Mean Green Meme Team\" — Elves of Ballinmoore\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2105759724817752104",
-    "translation": "Seize the Seas",
-    "name": "Seize the Seas",
-    "triggers": [
-      "seize the seas"
-    ],
-    "band": "MR",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2105759724817752104",
-    "caption": "\"Seize the Seas\" — Moon Rasta\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2105789933084434512",
     "translation": "Walk With the Eight",
     "name": "Walk With the Eight",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2134181926797754426",
     "caption": "\"The Bulletin\" — Elves of Ballinmoore\npumps itself. plants forests. 🌲💰\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2134189477035696145",
+    "translation": "Seize the Seas",
+    "name": "Seize the Seas",
+    "triggers": [
+      "seize the seas"
+    ],
+    "band": "MR",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2134189477035696145",
+    "caption": "\"Seize the Seas\" — Moon Rasta\nevery trade waters the forest 💧🌳\n\nMfT"
   }
 ]

@@ -57,14 +57,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Seize the Seas",
-  "triggers": [
-   "seize the seas"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105759724817752104",
-  "tag": "$MfT"
- },
- {
   "name": "Take Your Shot",
   "triggers": [
    "take your shot"
@@ -462,6 +454,14 @@
    "lift dem up"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134000740771168721",
+  "tag": "MfT"
+ },
+ {
+  "name": "Seize the Seas",
+  "triggers": [
+   "seize the seas"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134189477035696145",
   "tag": "MfT"
  }
 ]
