@@ -153,14 +153,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Can t Doomscroll And Dance",
-  "triggers": [
-   "can t doomscroll and dance"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113525819326738767",
-  "tag": "$MfT"
- },
- {
   "name": "The Money Never Leaves The Party",
   "triggers": [
    "the money never leaves the party"
@@ -390,6 +382,14 @@
    "the velvet ledger"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134121534901899670",
+  "tag": "MfT"
+ },
+ {
+  "name": "Can t Doomscroll And Dance",
+  "triggers": [
+   "can t doomscroll and dance"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134302721066852370",
   "tag": "MfT"
  }
 ]

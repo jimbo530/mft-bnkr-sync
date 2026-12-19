@@ -3714,14 +3714,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113485592990228985"
  },
  {
-  "band": "NN",
-  "name": "Can t Doomscroll And Dance",
-  "triggers": [
-   "can t doomscroll and dance"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113525819326738767"
- },
- {
   "band": "Myco",
   "name": "- Sky People (Good Vibes Make Forests)",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "she carries her own"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134249879249523083"
+ },
+ {
+  "band": "NN",
+  "name": "Can t Doomscroll And Dance",
+  "triggers": [
+   "can t doomscroll and dance"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134302721066852370"
  }
 ]
