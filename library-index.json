@@ -3658,14 +3658,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113208751658283165"
  },
  {
-  "band": "RickyBobbie",
-  "name": "She Carries Her Own",
-  "triggers": [
-   "she carries her own"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113248999381651957"
- },
- {
   "band": "DD",
   "name": "Hands That Lift The Maker",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the trust that can't be repossessed"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134242347537912085"
+ },
+ {
+  "band": "RickyBobbie",
+  "name": "She Carries Her Own",
+  "triggers": [
+   "she carries her own"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134249879249523083"
  }
 ]
