@@ -414,14 +414,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Bulletin",
-  "triggers": [
-   "the bulletin"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116349450293580197",
-  "tag": "$MfT"
- },
- {
   "name": "Meme For Trees",
   "triggers": [
    "meme for trees"
@@ -875,6 +867,14 @@
    "receipts"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133577964176503175",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Bulletin",
+  "triggers": [
+   "the bulletin"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134181926797754426",
   "tag": "MfT"
  }
 ]
