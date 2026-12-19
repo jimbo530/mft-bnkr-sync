@@ -177,14 +177,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Bread and Water",
-  "triggers": [
-   "bread and water"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115539043781874134",
-  "tag": "$MfT"
- },
- {
   "name": "Bet On Yourself",
   "triggers": [
    "bet on yourself"
@@ -406,6 +398,14 @@
    "the road to robinhood"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134008295123759168",
+  "tag": "MfT"
+ },
+ {
+  "name": "Bread and Water",
+  "triggers": [
+   "bread and water"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134363756645789799",
   "tag": "MfT"
  }
 ]

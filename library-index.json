@@ -4130,14 +4130,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115503807576641957"
  },
  {
-  "band": "Rish",
-  "name": "Bread and Water",
-  "triggers": [
-   "bread and water"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115539043781874134"
- },
- {
   "band": "EBM",
   "name": "Never Miss a Day",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "one reason (trees)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134310277092962510"
+ },
+ {
+  "band": "Rish",
+  "name": "Bread and Water",
+  "triggers": [
+   "bread and water"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134363756645789799"
  }
 ]
