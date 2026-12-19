@@ -1674,14 +1674,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105392275781996720"
  },
  {
-  "band": "MR",
-  "name": "How You Made Them Feel",
-  "triggers": [
-   "how you made them feel"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105417422991683752"
- },
- {
   "band": "NN",
   "name": "An Airdrop a Day",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "dance all day long"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134371373363397098"
+ },
+ {
+  "band": "MR",
+  "name": "How You Made Them Feel",
+  "triggers": [
+   "how you made them feel"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134423537700032655"
  }
 ]
