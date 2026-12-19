@@ -3980,19 +3980,6 @@
     "caption": "\"Keep Dancing\" — Jony Sings\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2107637090015928803",
-    "translation": "The Wall That Pays",
-    "name": "The Wall That Pays",
-    "triggers": [
-      "the wall that pays"
-    ],
-    "band": "HammerTone",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2107637090015928803",
-    "caption": "\"The Wall That Pays\" — Hammer Tone\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2107667311192584228",
     "translation": "- It Does Not Go Unseen",
     "name": "- It Does Not Go Unseen",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2134121534901899670",
     "caption": "\"The Velvet Ledger\" — Natilie Nightclub\nthis bag pumps itself while funding forests 🌲📈\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2134129085601271986",
+    "translation": "The Wall That Pays",
+    "name": "The Wall That Pays",
+    "triggers": [
+      "the wall that pays"
+    ],
+    "band": "HammerTone",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2134129085601271986",
+    "caption": "\"The Wall That Pays\" — Hammer Tone\nthis bag pumps itself while funding forests 🌲📈\n\nMfT"
   }
 ]

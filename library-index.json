@@ -2450,14 +2450,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107576701710393489"
  },
  {
-  "band": "HammerTone",
-  "name": "The Wall That Pays",
-  "triggers": [
-   "the wall that pays"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107637090015928803"
- },
- {
   "band": "Myco",
   "name": "- It Does Not Go Unseen",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the velvet ledger"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134121534901899670"
+ },
+ {
+  "band": "HammerTone",
+  "name": "The Wall That Pays",
+  "triggers": [
+   "the wall that pays"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134129085601271986"
  }
 ]
