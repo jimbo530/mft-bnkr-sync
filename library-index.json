@@ -4042,14 +4042,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114779073159299420"
  },
  {
-  "band": "DGT",
-  "name": "The Trust That Can't Be Repossessed",
-  "triggers": [
-   "the trust that can't be repossessed"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114854571080061294"
- },
- {
   "band": "RickyBobbie",
   "name": "No Value But Songs We Sing",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "seize the seas"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134189477035696145"
+ },
+ {
+  "band": "DGT",
+  "name": "The Trust That Can't Be Repossessed",
+  "triggers": [
+   "the trust that can't be repossessed"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134242347537912085"
  }
 ]

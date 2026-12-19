@@ -6567,19 +6567,6 @@
     "caption": "\"- Spark In The Soil\" — Myco\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2114854571080061294",
-    "translation": "The Trust That Can't Be Repossessed",
-    "name": "The Trust That Can't Be Repossessed",
-    "triggers": [
-      "the trust that can't be repossessed"
-    ],
-    "band": "DGT",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2114854571080061294",
-    "caption": "\"The Trust That Can't Be Repossessed\" — Damned Good Time Orchestra\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2114899815456776459",
     "translation": "No Value But Songs We Sing",
     "name": "No Value But Songs We Sing",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2134189477035696145",
     "caption": "\"Seize the Seas\" — Moon Rasta\nevery trade waters the forest 💧🌳\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2134242347537912085",
+    "translation": "The Trust That Can't Be Repossessed",
+    "name": "The Trust That Can't Be Repossessed",
+    "triggers": [
+      "the trust that can't be repossessed"
+    ],
+    "band": "DGT",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2134242347537912085",
+    "caption": "\"The Trust That Can't Be Repossessed\" — Damned Good Time Orchestra\ngrow with us 🌳🫶\n\nMfT"
   }
 ]
