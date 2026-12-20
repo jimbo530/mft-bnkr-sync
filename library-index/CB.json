@@ -233,14 +233,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Based Lord",
-  "triggers": [
-   "the based lord"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112443717021815180",
-  "tag": "$MfT"
- },
- {
   "name": "Join the Raid",
   "triggers": [
    "join the raid"
@@ -558,6 +550,14 @@
    "green it up"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134733069764399109",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Based Lord",
+  "triggers": [
+   "the based lord"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134785918267478364",
   "tag": "MfT"
  }
 ]

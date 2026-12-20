@@ -3418,14 +3418,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112403453485961720"
  },
  {
-  "band": "CB",
-  "name": "The Based Lord",
-  "triggers": [
-   "the based lord"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112443717021815180"
- },
- {
   "band": "Myco",
   "name": "Roots That Hold",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "green it up"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134733069764399109"
+ },
+ {
+  "band": "CB",
+  "name": "The Based Lord",
+  "triggers": [
+   "the based lord"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134785918267478364"
  }
 ]
