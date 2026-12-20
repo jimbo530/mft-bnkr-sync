@@ -3314,14 +3314,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111718979056091205"
  },
  {
-  "band": "Bongo",
-  "name": "What Is Happening (Welcome, Friend)",
-  "triggers": [
-   "what is happening (welcome, friend)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111754141584282027"
- },
- {
   "band": "MR",
   "name": "The Ground We Stand On",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "proof from the sky"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134544330639483290"
+ },
+ {
+  "band": "Bongo",
+  "name": "What Is Happening (Welcome, Friend)",
+  "triggers": [
+   "what is happening (welcome, friend)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134551875261181977"
  }
 ]

@@ -121,14 +121,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "What Is Happening (Welcome, Friend)",
-  "triggers": [
-   "what is happening (welcome, friend)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111754141584282027",
-  "tag": "$MfT"
- },
- {
   "name": "For MemeForTrees — 0fcd",
   "triggers": [
    "for memefortrees — 0fcd"
@@ -414,6 +406,14 @@
    "they paid me to feed you"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134491483621237122",
+  "tag": "MfT"
+ },
+ {
+  "name": "What Is Happening (Welcome, Friend)",
+  "triggers": [
+   "what is happening (welcome, friend)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134551875261181977",
   "tag": "MfT"
  }
 ]
