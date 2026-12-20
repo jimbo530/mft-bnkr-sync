@@ -2810,14 +2810,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108769564464955711"
  },
  {
-  "band": "MV",
-  "name": "Forest on Fire   rock (v2)",
-  "triggers": [
-   "forest on fire   rock (v2)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108804783544959482"
- },
- {
   "band": "EBM",
   "name": "The Realest Magic",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "what is happening (welcome, friend)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134551875261181977"
+ },
+ {
+  "band": "MV",
+  "name": "Forest on Fire   rock (v2)",
+  "triggers": [
+   "forest on fire   rock (v2)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134604733071466959"
  }
 ]
