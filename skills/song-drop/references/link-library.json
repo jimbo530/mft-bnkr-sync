@@ -6294,19 +6294,6 @@
     "caption": "\"Noon Over The New Grove\" — Digerie Dude\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2114255640642085025",
-    "translation": "Proof From the Sky",
-    "name": "Proof From the Sky",
-    "triggers": [
-      "proof from the sky"
-    ],
-    "band": "HammerTone",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2114255640642085025",
-    "caption": "\"Proof From the Sky\" — Hammer Tone\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2114290847508263144",
     "translation": "The Catalog of Tools",
     "name": "The Catalog of Tools",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2134491483621237122",
     "caption": "\"They Paid Me To Feed You\" — Bongo\nthis bag pumps itself while funding forests 🌲📈\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2134544330639483290",
+    "translation": "Proof From the Sky",
+    "name": "Proof From the Sky",
+    "triggers": [
+      "proof from the sky"
+    ],
+    "band": "HammerTone",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2134544330639483290",
+    "caption": "\"Proof From the Sky\" — Hammer Tone\nevery trade waters the forest 💧🌳\n\nMfT"
   }
 ]

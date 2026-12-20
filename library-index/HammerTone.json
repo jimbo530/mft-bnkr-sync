@@ -81,14 +81,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Proof From the Sky",
-  "triggers": [
-   "proof from the sky"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114255640642085025",
-  "tag": "$MfT"
- },
- {
   "name": "The Guild That Raises You",
   "triggers": [
    "the guild that raises you"
@@ -174,6 +166,14 @@
    "the wall that pays"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134129085601271986",
+  "tag": "MfT"
+ },
+ {
+  "name": "Proof From the Sky",
+  "triggers": [
+   "proof from the sky"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134544330639483290",
   "tag": "MfT"
  }
 ]
