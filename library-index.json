@@ -1554,14 +1554,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105130532765827563"
  },
  {
-  "band": "Rish",
-  "name": "The Céilí House",
-  "triggers": [
-   "the céilí house"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105150664225534134"
- },
- {
   "band": "EBM",
   "name": "Building for the Bulls",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "forest on fire   rock (v2)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134604733071466959"
+ },
+ {
+  "band": "Rish",
+  "name": "The Céilí House",
+  "triggers": [
+   "the céilí house"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134612271242350936"
  }
 ]
