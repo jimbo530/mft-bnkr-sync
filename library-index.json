@@ -2602,14 +2602,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108155495928266841"
  },
  {
-  "band": "Bongo",
-  "name": "They Paid Me To Feed You",
-  "triggers": [
-   "they paid me to feed you"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108180618483752977"
- },
- {
   "band": "JS",
   "name": "Blockchain Boogie",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "we make things work"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134483929230885354"
+ },
+ {
+  "band": "Bongo",
+  "name": "They Paid Me To Feed You",
+  "triggers": [
+   "they paid me to feed you"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134491483621237122"
  }
 ]
