@@ -3554,14 +3554,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112841324206367119"
  },
  {
-  "band": "MR",
-  "name": "The Heaviest End",
-  "triggers": [
-   "the heaviest end"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112921859117195468"
- },
- {
   "band": "EBM",
   "name": "The Garden Watch",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the lady keeps the leaves"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134665125026017464"
+ },
+ {
+  "band": "MR",
+  "name": "The Heaviest End",
+  "triggers": [
+   "the heaviest end"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134672675544924566"
  }
 ]
