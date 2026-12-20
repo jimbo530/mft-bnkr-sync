@@ -4042,14 +4042,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115096138487316537"
  },
  {
-  "band": "Strut",
-  "name": "We Make Things Work",
-  "triggers": [
-   "we make things work"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115101167080362466"
- },
- {
   "band": "MR",
   "name": "Feed the Column",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "already connected"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134431089322061911"
+ },
+ {
+  "band": "Strut",
+  "name": "We Make Things Work",
+  "triggers": [
+   "we make things work"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134483929230885354"
  }
 ]
