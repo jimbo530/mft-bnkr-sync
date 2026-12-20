@@ -3794,14 +3794,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114175040543474066"
  },
  {
-  "band": "MR",
-  "name": "Third of the Harvest",
-  "triggers": [
-   "third of the harvest"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114210320663130162"
- },
- {
   "band": "DD",
   "name": "Noon Over The New Grove",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the based lord"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134785918267478364"
+ },
+ {
+  "band": "MR",
+  "name": "Third of the Harvest",
+  "triggers": [
+   "third of the harvest"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134793467167482253"
  }
 ]
