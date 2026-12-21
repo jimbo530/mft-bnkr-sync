@@ -4018,14 +4018,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116062599993299167"
  },
  {
-  "band": "DD",
-  "name": "Where the Maps Run Out",
-  "triggers": [
-   "where the maps run out"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116102874472100034"
- },
- {
   "band": "EBM",
   "name": "Hoodies for the People",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "one clean drop"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135080415505355068"
+ },
+ {
+  "band": "DD",
+  "name": "Where the Maps Run Out",
+  "triggers": [
+   "where the maps run out"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135133259453366595"
  }
 ]
