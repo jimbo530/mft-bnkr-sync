@@ -3010,14 +3010,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110510984112566416"
  },
  {
-  "band": "NN",
-  "name": "The Club Is Open Darlings",
-  "triggers": [
-   "the club is open darlings"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110546248977571988"
- },
- {
   "band": "MV",
   "name": "Work now, dance later - Moon Rasta",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the whole orchard swings"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134914285117599828"
+ },
+ {
+  "band": "NN",
+  "name": "The Club Is Open Darlings",
+  "triggers": [
+   "the club is open darlings"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134967101139923255"
  }
 ]
