@@ -3218,14 +3218,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111552818809122841"
  },
  {
-  "band": "NN",
-  "name": "One Clean Drop",
-  "triggers": [
-   "one clean drop"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111633352142868639"
- },
- {
   "band": "Myco",
   "name": "- Counted and Kept",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the hall that wouldn't fall"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135072864374030520"
+ },
+ {
+  "band": "NN",
+  "name": "One Clean Drop",
+  "triggers": [
+   "one clean drop"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135080415505355068"
  }
 ]
