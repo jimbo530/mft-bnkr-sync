@@ -185,14 +185,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Whole Orchard Swings",
-  "triggers": [
-   "the whole orchard swings"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2123423592750715243",
-  "tag": "MfT"
- },
- {
   "name": "One More Grove Tonight",
   "triggers": [
    "one more grove tonight"
@@ -310,6 +302,14 @@
    "the trust that can't be repossessed"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134242347537912085",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Whole Orchard Swings",
+  "triggers": [
+   "the whole orchard swings"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134914285117599828",
   "tag": "MfT"
  }
 ]

@@ -5498,14 +5498,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2123370741282353460"
  },
  {
-  "band": "DGT",
-  "name": "The Whole Orchard Swings",
-  "triggers": [
-   "the whole orchard swings"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2123423592750715243"
- },
- {
   "band": "Bongo",
   "name": "Grow It Loud",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "it feeds its own fire"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134906709697089888"
+ },
+ {
+  "band": "DGT",
+  "name": "The Whole Orchard Swings",
+  "triggers": [
+   "the whole orchard swings"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134914285117599828"
  }
 ]
