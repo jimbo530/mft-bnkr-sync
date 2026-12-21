@@ -3002,14 +3002,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110465735625465967"
  },
  {
-  "band": "NN",
-  "name": "Every Ovation a Tree",
-  "triggers": [
-   "every ovation a tree"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110505984053457021"
- },
- {
   "band": "ALAN",
   "name": "Burgers Feed the People",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "two chains, one forward"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134846323182457244"
+ },
+ {
+  "band": "NN",
+  "name": "Every Ovation a Tree",
+  "triggers": [
+   "every ovation a tree"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134853857888833965"
  }
 ]
