@@ -1250,14 +1250,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2104420856290062646"
  },
  {
-  "band": "JS",
-  "name": "Penny By Penny",
-  "triggers": [
-   "penny by penny"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104446020394381766"
- },
- {
   "band": "EBM",
   "name": "Halls Outlive Kingdoms",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the ground we stand on"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134974656142541259"
+ },
+ {
+  "band": "JS",
+  "name": "Penny By Penny",
+  "triggers": [
+   "penny by penny"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135012442295939270"
  }
 ]
