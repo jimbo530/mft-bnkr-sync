@@ -3690,14 +3690,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113893210288201839"
  },
  {
-  "band": "JS",
-  "name": "Money That Feeds",
-  "triggers": [
-   "money that feeds"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113933454215655500"
- },
- {
   "band": "MR",
   "name": "Feed the Village",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "penny by penny"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135012442295939270"
+ },
+ {
+  "band": "JS",
+  "name": "Money That Feeds",
+  "triggers": [
+   "money that feeds"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135019984338223577"
  }
 ]
