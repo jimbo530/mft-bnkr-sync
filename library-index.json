@@ -3258,14 +3258,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111718979056091205"
  },
  {
-  "band": "MR",
-  "name": "The Ground We Stand On",
-  "triggers": [
-   "the ground we stand on"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111799527640285238"
- },
- {
   "band": "Myco",
   "name": "- Fruiting Bodies",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the club is open darlings"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134967101139923255"
+ },
+ {
+  "band": "MR",
+  "name": "The Ground We Stand On",
+  "triggers": [
+   "the ground we stand on"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134974656142541259"
  }
 ]

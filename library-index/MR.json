@@ -177,14 +177,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Ground We Stand On",
-  "triggers": [
-   "the ground we stand on"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111799527640285238",
-  "tag": "$MfT"
- },
- {
   "name": "Water Is Life",
   "triggers": [
    "water is life"
@@ -462,6 +454,14 @@
    "it feeds its own fire"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134906709697089888",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Ground We Stand On",
+  "triggers": [
+   "the ground we stand on"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2134974656142541259",
   "tag": "MfT"
  }
 ]
