@@ -2578,14 +2578,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108150456375525805"
  },
  {
-  "band": "CB",
-  "name": "Sing It, Plant It",
-  "triggers": [
-   "sing it, plant it"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108155495928266841"
- },
- {
   "band": "JS",
   "name": "Blockchain Boogie",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "where the maps run out"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135133259453366595"
+ },
+ {
+  "band": "CB",
+  "name": "Sing It, Plant It",
+  "triggers": [
+   "sing it, plant it"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135140796491792418"
  }
 ]

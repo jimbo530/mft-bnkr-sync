@@ -177,14 +177,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Sing It, Plant It",
-  "triggers": [
-   "sing it, plant it"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108155495928266841",
-  "tag": "$MfT"
- },
- {
   "name": "EBM - Getting Based",
   "triggers": [
    "ebm - getting based"
@@ -558,6 +550,14 @@
    "two chains, one forward"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134846323182457244",
+  "tag": "MfT"
+ },
+ {
+  "name": "Sing It, Plant It",
+  "triggers": [
+   "sing it, plant it"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135140796491792418",
   "tag": "MfT"
  }
 ]
