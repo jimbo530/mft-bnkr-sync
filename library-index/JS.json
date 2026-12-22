@@ -81,14 +81,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Better Than We Found It",
-  "triggers": [
-   "better than we found it"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106539866620096712",
-  "tag": "$MfT"
- },
- {
   "name": "You Dont Know",
   "triggers": [
    "you dont know"
@@ -782,6 +774,14 @@
    "still on the stoop"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135201185980121378",
+  "tag": "MfT"
+ },
+ {
+  "name": "Better Than We Found It",
+  "triggers": [
+   "better than we found it"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135254024962146519",
   "tag": "MfT"
  }
 ]

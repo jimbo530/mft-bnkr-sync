@@ -2042,14 +2042,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106514692642419000"
  },
  {
-  "band": "JS",
-  "name": "Better Than We Found It",
-  "triggers": [
-   "better than we found it"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106539866620096712"
- },
- {
   "band": "Rish",
   "name": "Will Ye Join the Crew",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "still on the stoop"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135201185980121378"
+ },
+ {
+  "band": "JS",
+  "name": "Better Than We Found It",
+  "triggers": [
+   "better than we found it"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135254024962146519"
  }
 ]
