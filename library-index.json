@@ -3074,14 +3074,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111109983639097463"
  },
  {
-  "band": "Myco",
-  "name": "- The Cost of the Canopy",
-  "triggers": [
-   "- the cost of the canopy"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111150233686020152"
- },
- {
   "band": "DD",
   "name": "The Seed In My Pack",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "an army behind you"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135321977061568746"
+ },
+ {
+  "band": "Myco",
+  "name": "- The Cost of the Canopy",
+  "triggers": [
+   "- the cost of the canopy"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135374881399152762"
  }
 ]
