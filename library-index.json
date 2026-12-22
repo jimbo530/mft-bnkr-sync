@@ -3418,14 +3418,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112645035661431028"
  },
  {
-  "band": "DGT",
-  "name": "A Damned Good Time",
-  "triggers": [
-   "a damned good time"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112720555833008200"
- },
- {
   "band": "JS",
   "name": "Pull Up a Stoop",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "sing it, plant it"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135140796491792418"
+ },
+ {
+  "band": "DGT",
+  "name": "A Damned Good Time",
+  "triggers": [
+   "a damned good time"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135193657330344126"
  }
 ]
