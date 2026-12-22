@@ -3250,14 +3250,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112121596160655553"
  },
  {
-  "band": "Rish",
-  "name": "Plant It, Ye Giants",
-  "triggers": [
-   "plant it, ye giants"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112161860812255732"
- },
- {
   "band": "MR",
   "name": "Water Is Life",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "plant it loud"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135495614196523255"
+ },
+ {
+  "band": "Rish",
+  "name": "Plant It, Ye Giants",
+  "triggers": [
+   "plant it, ye giants"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135503167429234792"
  }
 ]

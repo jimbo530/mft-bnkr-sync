@@ -5280,19 +5280,6 @@
     "caption": "\"Da Long Road\" — War Machine\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2112161860812255732",
-    "translation": "Plant It, Ye Giants",
-    "name": "Plant It, Ye Giants",
-    "triggers": [
-      "plant it, ye giants"
-    ],
-    "band": "Rish",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2112161860812255732",
-    "caption": "\"Plant It, Ye Giants\" — Rish\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2112197093754298424",
     "translation": "Water Is Life",
     "name": "Water Is Life",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2135495614196523255",
     "caption": "\"Plant It Loud\" — Miss Strut\nbag pumps. trees grow. 🌳🔥\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2135503167429234792",
+    "translation": "Plant It, Ye Giants",
+    "name": "Plant It, Ye Giants",
+    "triggers": [
+      "plant it, ye giants"
+    ],
+    "band": "Rish",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2135503167429234792",
+    "caption": "\"Plant It, Ye Giants\" — Rish\nthe machine never sleeps, the forest never stops 🌲⚙️\n\nMfT"
   }
 ]
