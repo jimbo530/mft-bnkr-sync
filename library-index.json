@@ -3954,14 +3954,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116107858185994538"
  },
  {
-  "band": "CB",
-  "name": "STILL HERE FORWARD",
-  "triggers": [
-   "still here forward"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116268959326421486"
- },
- {
   "band": "WarMachine",
   "name": "Earn It",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "let the agent handle it"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135382400603447313"
+ },
+ {
+  "band": "CB",
+  "name": "STILL HERE FORWARD",
+  "triggers": [
+   "still here forward"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135435221734490579"
  }
 ]
