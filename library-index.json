@@ -3546,14 +3546,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113566085085630774"
  },
  {
-  "band": "WarMachine",
-  "name": "An Army Behind You",
-  "triggers": [
-   "an army behind you"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113611403059659015"
- },
- {
   "band": "EBM",
   "name": "The Whole Block Came",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the long parade"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135314433475772417"
+ },
+ {
+  "band": "WarMachine",
+  "name": "An Army Behind You",
+  "triggers": [
+   "an army behind you"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135321977061568746"
  }
 ]

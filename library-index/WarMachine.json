@@ -81,14 +81,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "An Army Behind You",
-  "triggers": [
-   "an army behind you"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113611403059659015",
-  "tag": "$MfT"
- },
- {
   "name": "Earn It",
   "triggers": [
    "earn it"
@@ -190,6 +182,14 @@
    "da grot wot whittles"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2133041942309093871",
+  "tag": "MfT"
+ },
+ {
+  "name": "An Army Behind You",
+  "triggers": [
+   "an army behind you"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135321977061568746",
   "tag": "MfT"
  }
 ]
