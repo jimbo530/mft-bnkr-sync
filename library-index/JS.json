@@ -49,14 +49,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Still on the Stoop",
-  "triggers": [
-   "still on the stoop"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105362065422500187",
-  "tag": "$MfT"
- },
- {
   "name": "For the Short Lived",
   "triggers": [
    "for the short lived"
@@ -782,6 +774,14 @@
    "money that feeds"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135019984338223577",
+  "tag": "MfT"
+ },
+ {
+  "name": "Still on the Stoop",
+  "triggers": [
+   "still on the stoop"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135201185980121378",
   "tag": "MfT"
  }
 ]
