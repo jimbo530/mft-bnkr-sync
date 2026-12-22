@@ -3762,14 +3762,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114537470066876909"
  },
  {
-  "band": "MR",
-  "name": "Name It Once",
-  "triggers": [
-   "name it once"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114572696503607751"
- },
- {
   "band": "Rish",
   "name": "The Town of the Cats",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "better than we found it"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135254024962146519"
+ },
+ {
+  "band": "MR",
+  "name": "Name It Once",
+  "triggers": [
+   "name it once"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135261579553788037"
  }
 ]
