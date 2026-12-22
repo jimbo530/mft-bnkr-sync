@@ -2530,14 +2530,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108064896298459342"
  },
  {
-  "band": "Strut",
-  "name": "Plant It Loud",
-  "triggers": [
-   "plant it loud"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108150456375525805"
- },
- {
   "band": "JS",
   "name": "Blockchain Boogie",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the laughing lord"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135442775554269624"
+ },
+ {
+  "band": "Strut",
+  "name": "Plant It Loud",
+  "triggers": [
+   "plant it loud"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135495614196523255"
  }
 ]

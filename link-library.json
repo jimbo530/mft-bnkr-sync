@@ -4110,19 +4110,6 @@
     "caption": "\"Sign On\" — Ricky Bobbie\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2108150456375525805",
-    "translation": "Plant It Loud",
-    "name": "Plant It Loud",
-    "triggers": [
-      "plant it loud"
-    ],
-    "band": "Strut",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2108150456375525805",
-    "caption": "\"Plant It Loud\" — Miss Strut\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2108185697647575520",
     "translation": "Blockchain Boogie",
     "name": "Blockchain Boogie",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2135442775554269624",
     "caption": "\"The Laughing Lord\" — Rish\none bag. self-pumping. forest-funding. 🍃📈\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2135495614196523255",
+    "translation": "Plant It Loud",
+    "name": "Plant It Loud",
+    "triggers": [
+      "plant it loud"
+    ],
+    "band": "Strut",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2135495614196523255",
+    "caption": "\"Plant It Loud\" — Miss Strut\nbag pumps. trees grow. 🌳🔥\n\nMfT"
   }
 ]
