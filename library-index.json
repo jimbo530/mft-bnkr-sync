@@ -1994,14 +1994,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106404045803909177"
  },
  {
-  "band": "Rish",
-  "name": "The Laughing Lord",
-  "triggers": [
-   "the laughing lord"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106429132846313803"
- },
- {
   "band": "MV",
   "name": "Digerie Dude- Weather the storm",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "still here forward"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135435221734490579"
+ },
+ {
+  "band": "Rish",
+  "name": "The Laughing Lord",
+  "triggers": [
+   "the laughing lord"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135442775554269624"
  }
 ]

@@ -41,14 +41,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Laughing Lord",
-  "triggers": [
-   "the laughing lord"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106429132846313803",
-  "tag": "$MfT"
- },
- {
   "name": "Will Ye Join the Crew",
   "triggers": [
    "will ye join the crew"
@@ -406,6 +398,14 @@
    "the céilí house"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134612271242350936",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Laughing Lord",
+  "triggers": [
+   "the laughing lord"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135442775554269624",
   "tag": "MfT"
  }
 ]
