@@ -1475,14 +1475,6 @@
  },
  {
   "band": "NN",
-  "name": "Let the Agent Handle It",
-  "triggers": [
-   "let the agent handle it"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104999676344697224"
- },
- {
-  "band": "NN",
   "name": "It Came With Its Own",
   "triggers": [
    "it came with its own"
@@ -8432,5 +8424,13 @@
    "- the cost of the canopy"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135374881399152762"
+ },
+ {
+  "band": "NN",
+  "name": "Let the Agent Handle It",
+  "triggers": [
+   "let the agent handle it"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135382400603447313"
  }
 ]

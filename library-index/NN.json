@@ -9,14 +9,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Let the Agent Handle It",
-  "triggers": [
-   "let the agent handle it"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104999676344697224",
-  "tag": "$MfT"
- },
- {
   "name": "It Came With Its Own",
   "triggers": [
    "it came with its own"
@@ -390,6 +382,14 @@
    "one clean drop"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135080415505355068",
+  "tag": "MfT"
+ },
+ {
+  "name": "Let the Agent Handle It",
+  "triggers": [
+   "let the agent handle it"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135382400603447313",
   "tag": "MfT"
  }
 ]
