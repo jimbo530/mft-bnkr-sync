@@ -3634,14 +3634,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114250592054870054"
  },
  {
-  "band": "Myco",
-  "name": "The Catalog of Tools",
-  "triggers": [
-   "the catalog of tools"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114290847508263144"
- },
- {
   "band": "Rish",
   "name": "The Warden's Round",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "stores that never empty"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135616418729124053"
+ },
+ {
+  "band": "Myco",
+  "name": "The Catalog of Tools",
+  "triggers": [
+   "the catalog of tools"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135623962545602945"
  }
 ]
