@@ -3498,14 +3498,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113732148423258407"
  },
  {
-  "band": "SEAS",
-  "name": "Feed Your Crew",
-  "triggers": [
-   "feed your crew"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113772410008670372"
- },
- {
   "band": "Jasmine",
   "name": "Tunnels of Darkness",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "witness in the timber"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135805139600449626"
+ },
+ {
+  "band": "SEAS",
+  "name": "Feed Your Crew",
+  "triggers": [
+   "feed your crew"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135857991148560405"
  }
 ]

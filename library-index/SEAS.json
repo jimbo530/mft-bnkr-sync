@@ -17,14 +17,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Feed Your Crew",
-  "triggers": [
-   "feed your crew"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113772410008670372",
-  "tag": "$MfT"
- },
- {
   "name": "The Bells of Port Royal",
   "triggers": [
    "the bells of port royal"
@@ -94,6 +86,14 @@
    "stores that never empty"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135616418729124053",
+  "tag": "MfT"
+ },
+ {
+  "name": "Feed Your Crew",
+  "triggers": [
+   "feed your crew"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135857991148560405",
   "tag": "MfT"
  }
 ]
