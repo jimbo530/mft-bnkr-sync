@@ -241,14 +241,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "CHARGE! (The Ballad of Bold Nobi)",
-  "triggers": [
-   "charge! (the ballad of bold nobi)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116711868773376441",
-  "tag": "$MfT"
- },
- {
   "name": "Drums Don't Stop",
   "triggers": [
    "drums don't stop"
@@ -414,6 +406,14 @@
    "what is happening (welcome, friend)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134551875261181977",
+  "tag": "MfT"
+ },
+ {
+  "name": "CHARGE! (The Ballad of Bold Nobi)",
+  "triggers": [
+   "charge! (the ballad of bold nobi)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135744758479725026",
   "tag": "MfT"
  }
 ]

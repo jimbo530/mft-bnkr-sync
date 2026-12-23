@@ -3962,14 +3962,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116671607657697514"
  },
  {
-  "band": "Bongo",
-  "name": "CHARGE! (The Ballad of Bold Nobi)",
-  "triggers": [
-   "charge! (the ballad of bold nobi)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116711868773376441"
- },
- {
   "band": "Strut",
   "name": "You're The Show",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "da long road"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135737199920386094"
+ },
+ {
+  "band": "Bongo",
+  "name": "CHARGE! (The Ballad of Bold Nobi)",
+  "triggers": [
+   "charge! (the ballad of bold nobi)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135744758479725026"
  }
 ]
