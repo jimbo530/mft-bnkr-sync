@@ -3218,14 +3218,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112081301910016348"
  },
  {
-  "band": "WarMachine",
-  "name": "Da Long Road",
-  "triggers": [
-   "da long road"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112121596160655553"
- },
- {
   "band": "MR",
   "name": "Water Is Life",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the meme lord's fanfare"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135684346006659275"
+ },
+ {
+  "band": "WarMachine",
+  "name": "Da Long Road",
+  "triggers": [
+   "da long road"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135737199920386094"
  }
 ]

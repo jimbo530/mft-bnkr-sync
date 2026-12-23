@@ -73,14 +73,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Da Long Road",
-  "triggers": [
-   "da long road"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112121596160655553",
-  "tag": "$MfT"
- },
- {
   "name": "Earn It",
   "triggers": [
    "earn it"
@@ -190,6 +182,14 @@
    "an army behind you"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135321977061568746",
+  "tag": "MfT"
+ },
+ {
+  "name": "Da Long Road",
+  "triggers": [
+   "da long road"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135737199920386094",
   "tag": "MfT"
  }
 ]
