@@ -321,14 +321,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Blueprint In My Head",
-  "triggers": [
-   "blueprint in my head"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117149738868887705",
-  "tag": "$MfT"
- },
- {
   "name": "Dig Season",
   "triggers": [
    "dig season"
@@ -782,6 +774,14 @@
    "better than we found it"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135254024962146519",
+  "tag": "MfT"
+ },
+ {
+  "name": "Blueprint In My Head",
+  "triggers": [
+   "blueprint in my head"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135556009036804410",
   "tag": "MfT"
  }
 ]

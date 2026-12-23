@@ -4115,14 +4115,6 @@
  },
  {
   "band": "JS",
-  "name": "Blueprint In My Head",
-  "triggers": [
-   "blueprint in my head"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117149738868887705"
- },
- {
-  "band": "JS",
   "name": "Dig Season",
   "triggers": [
    "dig season"
@@ -8432,5 +8424,13 @@
    "plant it, ye giants"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135503167429234792"
+ },
+ {
+  "band": "JS",
+  "name": "Blueprint In My Head",
+  "triggers": [
+   "blueprint in my head"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135556009036804410"
  }
 ]
