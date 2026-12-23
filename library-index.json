@@ -3082,14 +3082,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111351500073013388"
  },
  {
-  "band": "EBM",
-  "name": "Witness In The Timber",
-  "triggers": [
-   "witness in the timber"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111391797708554441"
- },
- {
   "band": "HammerTone",
   "name": "Name It and It's Made",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "brick by brick"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135797598984257962"
+ },
+ {
+  "band": "EBM",
+  "name": "Witness In The Timber",
+  "triggers": [
+   "witness in the timber"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135805139600449626"
  }
 ]
