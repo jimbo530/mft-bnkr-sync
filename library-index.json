@@ -2474,14 +2474,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107974261163831379"
  },
  {
-  "band": "DD",
-  "name": "Dig a Little Deeper",
-  "triggers": [
-   "dig a little deeper"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107999470478577890"
- },
- {
   "band": "JS",
   "name": "Jony Sings, Mangrove",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the catalog of tools"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135623962545602945"
+ },
+ {
+  "band": "DD",
+  "name": "Dig a Little Deeper",
+  "triggers": [
+   "dig a little deeper"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135676808225767700"
  }
 ]

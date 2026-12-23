@@ -4019,19 +4019,6 @@
     "caption": "\"Frens in the Field\" — Jony Sings\nlisten, like, and share to fund forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2107999470478577890",
-    "translation": "Dig a Little Deeper",
-    "name": "Dig a Little Deeper",
-    "triggers": [
-      "dig a little deeper"
-    ],
-    "band": "DD",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2107999470478577890",
-    "caption": "\"Dig a Little Deeper\" — Digerie Dude\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2108004515597177192",
     "translation": "Jony Sings, Mangrove",
     "name": "Jony Sings, Mangrove",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2135623962545602945",
     "caption": "\"- The Catalog of Tools\" — Myco\nturn it up for the trees 🔊🌳\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2135676808225767700",
+    "translation": "Dig a Little Deeper",
+    "name": "Dig a Little Deeper",
+    "triggers": [
+      "dig a little deeper"
+    ],
+    "band": "DD",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2135676808225767700",
+    "caption": "\"Dig a Little Deeper\" — Digerie Dude\nthe machine never sleeps, the forest never stops 🌲⚙️\n\nMfT"
   }
 ]
