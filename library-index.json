@@ -4122,14 +4122,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2118176546242400612"
  },
  {
-  "band": "Bongo",
-  "name": "Pulse of Living Time",
-  "triggers": [
-   "pulse of living time"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118523843073425810"
- },
- {
   "band": "HammerTone",
   "name": "All the Roots That Hold the Earth",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "you're the show"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136220370763927571"
+ },
+ {
+  "band": "Bongo",
+  "name": "Pulse of Living Time",
+  "triggers": [
+   "pulse of living time"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136227926353805598"
  }
 ]

@@ -257,14 +257,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Pulse of Living Time",
-  "triggers": [
-   "pulse of living time"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118523843073425810",
-  "tag": "$MfT"
- },
- {
   "name": "Grow It Loud",
   "triggers": [
    "grow it loud"
@@ -414,6 +406,14 @@
    "charge! (the ballad of bold nobi)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135744758479725026",
+  "tag": "MfT"
+ },
+ {
+  "name": "Pulse of Living Time",
+  "triggers": [
+   "pulse of living time"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136227926353805598",
   "tag": "MfT"
  }
 ]
