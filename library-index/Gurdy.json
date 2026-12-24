@@ -9,14 +9,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Quiet Crown",
-  "triggers": [
-   "the quiet crown"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105316815760945627",
-  "tag": "$MfT"
- },
- {
   "name": "The Drone Won't Die",
   "triggers": [
    "the drone won't die"
@@ -86,6 +78,14 @@
    "no saints, just us"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136039185890914306",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Quiet Crown",
+  "triggers": [
+   "the quiet crown"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136046735419900222",
   "tag": "MfT"
  }
 ]

@@ -1578,14 +1578,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105291656635314602"
  },
  {
-  "band": "Gurdy",
-  "name": "The Quiet Crown",
-  "triggers": [
-   "the quiet crown"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105316815760945627"
- },
- {
   "band": "NN",
   "name": "Toast to the Trees",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "no saints, just us"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136039185890914306"
+ },
+ {
+  "band": "Gurdy",
+  "name": "The Quiet Crown",
+  "triggers": [
+   "the quiet crown"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136046735419900222"
  }
 ]
