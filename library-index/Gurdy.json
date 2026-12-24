@@ -25,14 +25,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "RAISE THE CRACKS",
-  "triggers": [
-   "raise the cracks"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110667059654725939",
-  "tag": "$MfT"
- },
- {
   "name": "The Drone Won't Die",
   "triggers": [
    "the drone won't die"
@@ -86,6 +78,14 @@
    "society is a meme"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2132951930263515591",
+  "tag": "MfT"
+ },
+ {
+  "name": "RAISE THE CRACKS",
+  "triggers": [
+   "raise the cracks"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135918401897795744",
   "tag": "MfT"
  }
 ]

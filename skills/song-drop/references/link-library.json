@@ -4786,19 +4786,6 @@
     "caption": "\"jony sings decentralize\" — Jony Sings\nevery listen grows the jungle\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2110667059654725939",
-    "translation": "RAISE THE CRACKS",
-    "name": "RAISE THE CRACKS",
-    "triggers": [
-      "raise the cracks"
-    ],
-    "band": "Gurdy",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2110667059654725939",
-    "caption": "\"RAISE THE CRACKS\" — Gurdy\nevery listen grows the jungle\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2110747585895944311",
     "translation": "Move Like Magic",
     "name": "Move Like Magic",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2135865535027900914",
     "caption": "\"Halls Outlive Kingdoms\" — Elves of Ballinmoore\ndance to defend the earth 💃🌍\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2135918401897795744",
+    "translation": "RAISE THE CRACKS",
+    "name": "RAISE THE CRACKS",
+    "triggers": [
+      "raise the cracks"
+    ],
+    "band": "Gurdy",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2135918401897795744",
+    "caption": "\"RAISE THE CRACKS\" — Gurdy\nself-watering money tree 🌳💧📈\n\nMfT"
   }
 ]
