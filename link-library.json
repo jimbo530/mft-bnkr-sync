@@ -5852,19 +5852,6 @@
     "caption": "\"Build the Grove\" — Jony Sings\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2114492211421123027",
-    "translation": "Somebody Bet On You",
-    "name": "Somebody Bet On You",
-    "triggers": [
-      "somebody bet on you"
-    ],
-    "band": "DGT",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2114492211421123027",
-    "caption": "\"Somebody Bet On You\" — Damned Good Time Orchestra\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2114537470066876909",
     "translation": "Catch the Song, Pass the Song",
     "name": "Catch the Song, Pass the Song",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2135978783836361007",
     "caption": "\"Stone Upon Stone\" — Rish\ndance to defend the earth 💃🌍\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2135986372016005503",
+    "translation": "Somebody Bet On You",
+    "name": "Somebody Bet On You",
+    "triggers": [
+      "somebody bet on you"
+    ],
+    "band": "DGT",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2135986372016005503",
+    "caption": "\"Somebody Bet On You\" — Damned Good Time Orchestra\none bag. self-pumping. forest-funding. 🍃📈\n\nMfT"
   }
 ]
