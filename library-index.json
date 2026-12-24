@@ -3882,14 +3882,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116671607657697514"
  },
  {
-  "band": "Strut",
-  "name": "You're The Show",
-  "triggers": [
-   "you're the show"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116787358460723623"
- },
- {
   "band": "DGT",
   "name": "Bear Market Ballroom",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "proof of function"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136167530087448670"
+ },
+ {
+  "band": "Strut",
+  "name": "You're The Show",
+  "triggers": [
+   "you're the show"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136220370763927571"
  }
 ]
