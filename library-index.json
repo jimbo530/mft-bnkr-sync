@@ -4162,14 +4162,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2118584223300804631"
  },
  {
-  "band": "PW",
-  "name": "So It Is",
-  "triggers": [
-   "so it is"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118644640995856837"
- },
- {
   "band": "CB",
   "name": "BASE is for Builders",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "a billion in a day"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136107132344799478"
+ },
+ {
+  "band": "PW",
+  "name": "So It Is",
+  "triggers": [
+   "so it is"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136159969275682905"
  }
 ]

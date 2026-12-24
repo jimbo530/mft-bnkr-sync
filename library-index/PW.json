@@ -17,14 +17,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "So It Is",
-  "triggers": [
-   "so it is"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2118644640995856837",
-  "tag": "$MfT"
- },
- {
   "name": "March Of The Crownless",
   "triggers": [
    "march of the crownless"
@@ -62,6 +54,14 @@
    "the meme lord's fanfare"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135684346006659275",
+  "tag": "MfT"
+ },
+ {
+  "name": "So It Is",
+  "triggers": [
+   "so it is"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136159969275682905",
   "tag": "MfT"
  }
 ]

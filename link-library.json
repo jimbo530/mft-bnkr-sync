@@ -6762,19 +6762,6 @@
     "caption": "\"Settle Like Fertile Rain\" — Jasmine\ngrow with us 🌳🫶\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2118644640995856837",
-    "translation": "So It Is",
-    "name": "So It Is",
-    "triggers": [
-      "so it is"
-    ],
-    "band": "PW",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2118644640995856837",
-    "caption": "\"So It Is\" — The Public Works\nlove you famitree 🌲💚\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2118765442235879551",
     "translation": "BASE is for Builders",
     "name": "BASE is for Builders",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2136107132344799478",
     "caption": "\"A Billion in a Day\" — CB\nevery trade waters the forest 💧🌳\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2136159969275682905",
+    "translation": "So It Is",
+    "name": "So It Is",
+    "triggers": [
+      "so it is"
+    ],
+    "band": "PW",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2136159969275682905",
+    "caption": "\"So It Is\" — The Public Works\nlove you famitree 🌲💚\n\nMfT"
   }
 ]
