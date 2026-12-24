@@ -1418,14 +1418,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2104843592564977666"
  },
  {
-  "band": "CB",
-  "name": "A Billion in a Day",
-  "triggers": [
-   "a billion in a day"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104893967900799358"
- },
- {
   "band": "Myco",
   "name": "Mean Green Meme Machine",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "can't stop won't stop"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136099577803497571"
+ },
+ {
+  "band": "CB",
+  "name": "A Billion in a Day",
+  "triggers": [
+   "a billion in a day"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136107132344799478"
  }
 ]
