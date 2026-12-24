@@ -2962,14 +2962,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110828062451421618"
  },
  {
-  "band": "EBM",
-  "name": "The First Joke",
-  "triggers": [
-   "the first joke"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110873398523916403"
- },
- {
   "band": "NN",
   "name": "The Price of a Song Darling",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "raise the cracks"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135918401897795744"
+ },
+ {
+  "band": "EBM",
+  "name": "The First Joke",
+  "triggers": [
+   "the first joke"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135925942203588740"
  }
 ]

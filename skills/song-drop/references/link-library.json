@@ -4812,19 +4812,6 @@
     "caption": "\"The Long Rains\" — Moon Rasta\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2110873398523916403",
-    "translation": "The First Joke",
-    "name": "The First Joke",
-    "triggers": [
-      "the first joke"
-    ],
-    "band": "EBM",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2110873398523916403",
-    "caption": "\"The First Joke\" — Elves of Ballinmoore\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2110908629645746594",
     "translation": "The Price of a Song Darling",
     "name": "The Price of a Song Darling",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2135918401897795744",
     "caption": "\"RAISE THE CRACKS\" — Gurdy\nself-watering money tree 🌳💧📈\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2135925942203588740",
+    "translation": "The First Joke",
+    "name": "The First Joke",
+    "triggers": [
+      "the first joke"
+    ],
+    "band": "EBM",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2135925942203588740",
+    "caption": "\"The First Joke\" — Elves of Ballinmoore\nthe bag that pumps itself and plants forests 🔥🌳\n\nMfT"
   }
 ]
