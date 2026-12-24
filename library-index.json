@@ -4130,14 +4130,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2117753708192645220"
  },
  {
-  "band": "Rish",
-  "name": "Stone Upon Stone",
-  "triggers": [
-   "stone upon stone"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117834195636482456"
- },
- {
   "band": "SEAS",
   "name": "Haul For The Hidden Gold",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the first joke"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135925942203588740"
+ },
+ {
+  "band": "Rish",
+  "name": "Stone Upon Stone",
+  "triggers": [
+   "stone upon stone"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2135978783836361007"
  }
 ]
