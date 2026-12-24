@@ -57,14 +57,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Can't Stop Won't Stop",
-  "triggers": [
-   "can't stop won't stop"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117436621872091269",
-  "tag": "$MfT"
- },
- {
   "name": "Full Sail Ahead",
   "triggers": [
    "full sail ahead"
@@ -142,6 +134,14 @@
    "she carries her own"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2134249879249523083",
+  "tag": "MfT"
+ },
+ {
+  "name": "Can't Stop Won't Stop",
+  "triggers": [
+   "can't stop won't stop"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136099577803497571",
   "tag": "MfT"
  }
 ]
