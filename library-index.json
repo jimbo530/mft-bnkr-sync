@@ -3578,14 +3578,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114658215614906821"
  },
  {
-  "band": "NN",
-  "name": "New Address",
-  "triggers": [
-   "new address"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114698507344838949"
- },
- {
   "band": "EBM",
   "name": "They Came to Us",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "smash da ants"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136288315699572797"
+ },
+ {
+  "band": "NN",
+  "name": "New Address",
+  "triggers": [
+   "new address"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136341167339864487"
  }
 ]
