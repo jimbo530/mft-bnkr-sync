@@ -5122,14 +5122,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2123370741282353460"
  },
  {
-  "band": "Bongo",
-  "name": "Grow It Loud",
-  "triggers": [
-   "grow it loud"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2123431125871624198"
- },
- {
   "band": "Rish",
   "name": "The Ground Remembers",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "new address"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136341167339864487"
+ },
+ {
+  "band": "Bongo",
+  "name": "Grow It Loud",
+  "triggers": [
+   "grow it loud"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136348724443885794"
  }
 ]
