@@ -1722,14 +1722,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105734539108659427"
  },
  {
-  "band": "DD",
-  "name": "Walk With the Eight",
-  "triggers": [
-   "walk with the eight"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105789933084434512"
- },
- {
   "band": "Myco",
   "name": "Drop The Beats To Fund The Forest",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "slow trees, fast drums"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136469506335617184"
+ },
+ {
+  "band": "DD",
+  "name": "Walk With the Eight",
+  "triggers": [
+   "walk with the eight"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136522357841801237"
  }
 ]
