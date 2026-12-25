@@ -3570,14 +3570,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2114738791533387842"
  },
  {
-  "band": "Myco",
-  "name": "- Spark In The Soil",
-  "triggers": [
-   "- spark in the soil"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114779073159299420"
- },
- {
   "band": "RickyBobbie",
   "name": "No Value But Songs We Sing",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "- spores don't read the chart"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136529911422607485"
+ },
+ {
+  "band": "Myco",
+  "name": "- Spark In The Soil",
+  "triggers": [
+   "- spark in the soil"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136582772189790612"
  }
 ]

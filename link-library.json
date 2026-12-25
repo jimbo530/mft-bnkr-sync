@@ -5800,19 +5800,6 @@
     "caption": "\"Always GM on Robinhood Chain\" — Bongo\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2114779073159299420",
-    "translation": "- Spark In The Soil",
-    "name": "- Spark In The Soil",
-    "triggers": [
-      "- spark in the soil"
-    ],
-    "band": "Myco",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2114779073159299420",
-    "caption": "\"- Spark In The Soil\" — Myco\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2114899815456776459",
     "translation": "No Value But Songs We Sing",
     "name": "No Value But Songs We Sing",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2136529911422607485",
     "caption": "\"- Spores Don't Read The Chart\" — Myco\ndance to defend the earth 💃🌍\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2136582772189790612",
+    "translation": "- Spark In The Soil",
+    "name": "- Spark In The Soil",
+    "triggers": [
+      "- spark in the soil"
+    ],
+    "band": "Myco",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2136582772189790612",
+    "caption": "\"- Spark In The Soil\" — Myco\nit pumps itself so you can hug trees 🫂🌲\n\nMfT"
   }
 ]
