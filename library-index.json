@@ -3706,14 +3706,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115544081992417721"
  },
  {
-  "band": "Bongo",
-  "name": "Set Sail (Seize the Seas)",
-  "triggers": [
-   "set sail (seize the seas)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115579269703197117"
- },
- {
   "band": "SEAS",
   "name": "The Bells of Port Royal",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "grow it loud"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136348724443885794"
+ },
+ {
+  "band": "Bongo",
+  "name": "Set Sail (Seize the Seas)",
+  "triggers": [
+   "set sail (seize the seas)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136401571764138354"
  }
 ]
