@@ -3138,14 +3138,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111955512535228491"
  },
  {
-  "band": "NN",
-  "name": "Last Call Is a Lie",
-  "triggers": [
-   "last call is a lie"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112036055083819037"
- },
- {
   "band": "Myco",
   "name": "- Spores Don't Read The Chart",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "pulse of living time"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136227926353805598"
+ },
+ {
+  "band": "NN",
+  "name": "Last Call Is a Lie",
+  "triggers": [
+   "last call is a lie"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136280775012093987"
  }
 ]
