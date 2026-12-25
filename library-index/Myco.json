@@ -368,14 +368,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "- Spores Don't Read The Chart",
-  "triggers": [
-   "- spores don't read the chart"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112076399720763864",
-  "tag": "$MfT"
- },
- {
   "name": "- Two Rivers, Many Tools",
   "triggers": [
    "- two rivers, many tools"
@@ -933,6 +925,14 @@
    "the catalog of tools"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135623962545602945",
+  "tag": "MfT"
+ },
+ {
+  "name": "- Spores Don't Read The Chart",
+  "triggers": [
+   "- spores don't read the chart"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136529911422607485",
   "tag": "MfT"
  }
 ]

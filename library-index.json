@@ -3123,14 +3123,6 @@
  },
  {
   "band": "Myco",
-  "name": "- Spores Don't Read The Chart",
-  "triggers": [
-   "- spores don't read the chart"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112076399720763864"
- },
- {
-  "band": "Myco",
   "name": "- Two Rivers, Many Tools",
   "triggers": [
    "- two rivers, many tools"
@@ -8432,5 +8424,13 @@
    "walk with the eight"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136522357841801237"
+ },
+ {
+  "band": "Myco",
+  "name": "- Spores Don't Read The Chart",
+  "triggers": [
+   "- spores don't read the chart"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136529911422607485"
  }
 ]
