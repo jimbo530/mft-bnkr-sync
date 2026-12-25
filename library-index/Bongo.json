@@ -209,14 +209,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Slow Trees, Fast Drums",
-  "triggers": [
-   "slow trees, fast drums"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115906544197914990",
-  "tag": "$MfT"
- },
- {
   "name": "The Hungry Drum",
   "triggers": [
    "the hungry drum"
@@ -414,6 +406,14 @@
    "set sail (seize the seas)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136401571764138354",
+  "tag": "MfT"
+ },
+ {
+  "name": "Slow Trees, Fast Drums",
+  "triggers": [
+   "slow trees, fast drums"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136469506335617184",
   "tag": "MfT"
  }
 ]

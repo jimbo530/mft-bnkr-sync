@@ -3730,14 +3730,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115901645783527734"
  },
  {
-  "band": "Bongo",
-  "name": "Slow Trees, Fast Drums",
-  "triggers": [
-   "slow trees, fast drums"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115906544197914990"
- },
- {
   "band": "JS",
   "name": "I Poured It Tea",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "dancing through the dips"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136461984711184683"
+ },
+ {
+  "band": "Bongo",
+  "name": "Slow Trees, Fast Drums",
+  "triggers": [
+   "slow trees, fast drums"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136469506335617184"
  }
 ]
