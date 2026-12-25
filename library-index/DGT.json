@@ -129,14 +129,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Dancing Through the Dips",
-  "triggers": [
-   "dancing through the dips"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116827662249288027",
-  "tag": "$MfT"
- },
- {
   "name": "Dip Boogie",
   "triggers": [
    "dip boogie"
@@ -310,6 +302,14 @@
    "somebody bet on you"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135986372016005503",
+  "tag": "MfT"
+ },
+ {
+  "name": "Dancing Through the Dips",
+  "triggers": [
+   "dancing through the dips"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136461984711184683",
   "tag": "MfT"
  }
 ]

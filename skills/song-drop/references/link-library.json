@@ -6255,19 +6255,6 @@
     "caption": "\"Bear Market Ballroom\" — Damned Good Time Orchestra\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2116827662249288027",
-    "translation": "Dancing Through the Dips",
-    "name": "Dancing Through the Dips",
-    "triggers": [
-      "dancing through the dips"
-    ],
-    "band": "DGT",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2116827662249288027",
-    "caption": "\"Dancing Through the Dips\" — Damned Good Time Orchestra\nevery listen grows the jungle\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2116832683544211925",
     "translation": "Dip Boogie",
     "name": "Dip Boogie",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2136409109544992829",
     "caption": "\"The Garden Watch\" — Elves of Ballinmoore\none bag. self-pumping. forest-funding. 🍃📈\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2136461984711184683",
+    "translation": "Dancing Through the Dips",
+    "name": "Dancing Through the Dips",
+    "triggers": [
+      "dancing through the dips"
+    ],
+    "band": "DGT",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2136461984711184683",
+    "caption": "\"Dancing Through the Dips\" — Damned Good Time Orchestra\nself-watering money tree 🌳💧📈\n\nMfT"
   }
 ]

@@ -3851,14 +3851,6 @@
  },
  {
   "band": "DGT",
-  "name": "Dancing Through the Dips",
-  "triggers": [
-   "dancing through the dips"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116827662249288027"
- },
- {
-  "band": "DGT",
   "name": "Dip Boogie",
   "triggers": [
    "dip boogie"
@@ -8432,5 +8424,13 @@
    "the garden watch"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136409109544992829"
+ },
+ {
+  "band": "DGT",
+  "name": "Dancing Through the Dips",
+  "triggers": [
+   "dancing through the dips"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136461984711184683"
  }
 ]
