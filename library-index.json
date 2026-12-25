@@ -3298,14 +3298,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112841324206367119"
  },
  {
-  "band": "EBM",
-  "name": "The Garden Watch",
-  "triggers": [
-   "the garden watch"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112967108531257625"
- },
- {
   "band": "DGT",
   "name": "One Night Ahead",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "set sail (seize the seas)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136401571764138354"
+ },
+ {
+  "band": "EBM",
+  "name": "The Garden Watch",
+  "triggers": [
+   "the garden watch"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136409109544992829"
  }
 ]
