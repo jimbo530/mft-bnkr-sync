@@ -1938,14 +1938,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106434162164998210"
  },
  {
-  "band": "Strut",
-  "name": "One Dollar (What The Hell)",
-  "triggers": [
-   "one dollar (what the hell)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106459276881342544"
- },
- {
   "band": "Myco",
   "name": "After the Winter Comes",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "name it once"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136884731861963192"
+ },
+ {
+  "band": "Strut",
+  "name": "One Dollar (What The Hell)",
+  "triggers": [
+   "one dollar (what the hell)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136892351213674642"
  }
 ]

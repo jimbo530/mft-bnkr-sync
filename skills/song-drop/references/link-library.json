@@ -3148,19 +3148,6 @@
     "caption": "\"Digerie Dude- Weather the storm\"\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2106459276881342544",
-    "translation": "One Dollar (What The Hell)",
-    "name": "One Dollar (What The Hell)",
-    "triggers": [
-      "one dollar (what the hell)"
-    ],
-    "band": "Strut",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2106459276881342544",
-    "caption": "\"One Dollar (What The Hell)\" — Miss Strut\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2106509678175822065",
     "translation": "After the Winter Comes",
     "name": "After the Winter Comes",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2136884731861963192",
     "caption": "\"Name It Once\" — Biggins Mcjammin\nturn it up for the trees 🔊🌳\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2136892351213674642",
+    "translation": "One Dollar (What The Hell)",
+    "name": "One Dollar (What The Hell)",
+    "triggers": [
+      "one dollar (what the hell)"
+    ],
+    "band": "Strut",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2136892351213674642",
+    "caption": "\"One Dollar (What The Hell)\" — Miss Strut\nlove you famitree 🌲💚\n\nMfT"
   }
 ]
