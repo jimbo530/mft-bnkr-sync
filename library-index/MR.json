@@ -65,14 +65,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Where I Can",
-  "triggers": [
-   "where i can"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106252967850446973",
-  "tag": "$MfT"
- },
- {
   "name": "Un-Rug-Able Family",
   "triggers": [
    "un-rug-able family"
@@ -462,6 +454,14 @@
    "name it once"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135261579553788037",
+  "tag": "MfT"
+ },
+ {
+  "name": "Where I Can",
+  "triggers": [
+   "where i can"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136771496227803168",
   "tag": "MfT"
  }
 ]

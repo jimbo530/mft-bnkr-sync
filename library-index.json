@@ -1890,14 +1890,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106247949793530061"
  },
  {
-  "band": "MR",
-  "name": "Where I Can",
-  "triggers": [
-   "where i can"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106252967850446973"
- },
- {
   "band": "MV",
   "name": "EBM- Community of Communities",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "pull for the horizon"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136763932203229301"
+ },
+ {
+  "band": "MR",
+  "name": "Where I Can",
+  "triggers": [
+   "where i can"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136771496227803168"
  }
 ]
