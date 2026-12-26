@@ -1922,14 +1922,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106338547510759835"
  },
  {
-  "band": "WarMachine",
-  "name": "It Moves When We Roar",
-  "triggers": [
-   "it moves when we roar"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106343526145380369"
- },
- {
   "band": "MV",
   "name": "Garden spinning green",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "never miss a day"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136650694463537163"
+ },
+ {
+  "band": "WarMachine",
+  "name": "It Moves When We Roar",
+  "triggers": [
+   "it moves when we roar"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136703552026226764"
  }
 ]

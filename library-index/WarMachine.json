@@ -25,14 +25,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "It Moves When We Roar",
-  "triggers": [
-   "it moves when we roar"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106343526145380369",
-  "tag": "$MfT"
- },
- {
   "name": "The Hordes Keep Coming",
   "triggers": [
    "the hordes keep coming"
@@ -190,6 +182,14 @@
    "smash da ants"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136288315699572797",
+  "tag": "MfT"
+ },
+ {
+  "name": "It Moves When We Roar",
+  "triggers": [
+   "it moves when we roar"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136703552026226764",
   "tag": "MfT"
  }
 ]
