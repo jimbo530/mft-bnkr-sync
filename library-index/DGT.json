@@ -137,14 +137,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Rain Skips the Runners",
-  "triggers": [
-   "the rain skips the runners"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116867936472154391",
-  "tag": "$MfT"
- },
- {
   "name": "The Show Goes On",
   "triggers": [
    "the show goes on"
@@ -310,6 +302,14 @@
    "dancing through the dips"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136461984711184683",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Rain Skips the Runners",
+  "triggers": [
+   "the rain skips the runners"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136643183744262340",
   "tag": "MfT"
  }
 ]

@@ -3818,14 +3818,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116832683544211925"
  },
  {
-  "band": "DGT",
-  "name": "The Rain Skips the Runners",
-  "triggers": [
-   "the rain skips the runners"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116867936472154391"
- },
- {
   "band": "DD",
   "name": "Everybody In",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "little meme little tree"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136590298482438176"
+ },
+ {
+  "band": "DGT",
+  "name": "The Rain Skips the Runners",
+  "triggers": [
+   "the rain skips the runners"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136643183744262340"
  }
 ]
