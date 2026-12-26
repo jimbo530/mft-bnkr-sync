@@ -3186,14 +3186,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112564512888918223"
  },
  {
-  "band": "DGT",
-  "name": "They Buried It (It Danced)",
-  "triggers": [
-   "they buried it (it danced)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112599807067918711"
- },
- {
   "band": "DD",
   "name": "Gather the Good Road",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "where i can"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136771496227803168"
+ },
+ {
+  "band": "DGT",
+  "name": "They Buried It (It Danced)",
+  "triggers": [
+   "they buried it (it danced)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136824350279954877"
  }
 ]
