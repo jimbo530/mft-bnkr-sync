@@ -3314,14 +3314,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113485592990228985"
  },
  {
-  "band": "Myco",
-  "name": "- Sky People (Good Vibes Make Forests)",
-  "triggers": [
-   "- sky people (good vibes make forests)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113530862964720094"
- },
- {
   "band": "MR",
   "name": "Once You Have Seen",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "one dollar (what the hell)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136892351213674642"
+ },
+ {
+  "band": "Myco",
+  "name": "- Sky People (Good Vibes Make Forests)",
+  "triggers": [
+   "- sky people (good vibes make forests)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136945142456046040"
  }
 ]
