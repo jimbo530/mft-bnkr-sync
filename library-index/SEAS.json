@@ -25,14 +25,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Pull for the Horizon",
-  "triggers": [
-   "pull for the horizon"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116550813313126893",
-  "tag": "$MfT"
- },
- {
   "name": "Haul For The Hidden Gold",
   "triggers": [
    "haul for the hidden gold"
@@ -94,6 +86,14 @@
    "feed your crew"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135857991148560405",
+  "tag": "MfT"
+ },
+ {
+  "name": "Pull for the Horizon",
+  "triggers": [
+   "pull for the horizon"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136763932203229301",
   "tag": "MfT"
  }
 ]
