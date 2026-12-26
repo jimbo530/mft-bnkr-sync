@@ -3682,14 +3682,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116389758452531687"
  },
  {
-  "band": "Bongo",
-  "name": "The Coconut Takes Requests",
-  "triggers": [
-   "the coconut takes requests"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116470267950088604"
- },
- {
   "band": "Myco",
   "name": "What Survives the Dark",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "- sky people (good vibes make forests)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136945142456046040"
+ },
+ {
+  "band": "Bongo",
+  "name": "The Coconut Takes Requests",
+  "triggers": [
+   "the coconut takes requests"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136952677456093581"
  }
 ]
