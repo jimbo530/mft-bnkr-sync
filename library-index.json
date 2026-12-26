@@ -3658,14 +3658,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115785743549214953"
  },
  {
-  "band": "EBM",
-  "name": "Revolution of Money",
-  "triggers": [
-   "revolution of money"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115826008645349621"
- },
- {
   "band": "DD",
   "name": "Roots That Hold Forever",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "it moves when we roar"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136703552026226764"
+ },
+ {
+  "band": "EBM",
+  "name": "Revolution of Money",
+  "triggers": [
+   "revolution of money"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136711086095118548"
  }
 ]
