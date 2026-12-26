@@ -3658,14 +3658,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115503807576641957"
  },
  {
-  "band": "EBM",
-  "name": "Never Miss a Day",
-  "triggers": [
-   "never miss a day"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115544081992417721"
- },
- {
   "band": "SEAS",
   "name": "The Bells of Port Royal",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the rain skips the runners"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136643183744262340"
+ },
+ {
+  "band": "EBM",
+  "name": "Never Miss a Day",
+  "triggers": [
+   "never miss a day"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2136650694463537163"
  }
 ]
