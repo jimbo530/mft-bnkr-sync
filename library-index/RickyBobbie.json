@@ -25,14 +25,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Banana A Day",
-  "triggers": [
-   "banana a day"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110430450137145419",
-  "tag": "$MfT"
- },
- {
   "name": "No Value But Songs We Sing",
   "triggers": [
    "no value but songs we sing"
@@ -142,6 +134,14 @@
    "sign on"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137073474447216972",
+  "tag": "MfT"
+ },
+ {
+  "name": "Banana A Day",
+  "triggers": [
+   "banana a day"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137194312060273096",
   "tag": "MfT"
  }
 ]

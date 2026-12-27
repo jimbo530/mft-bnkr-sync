@@ -2826,14 +2826,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110425475386401101"
  },
  {
-  "band": "RickyBobbie",
-  "name": "Banana A Day",
-  "triggers": [
-   "banana a day"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110430450137145419"
- },
- {
   "band": "MV",
   "name": "Biggins Mcjamin - Math isn't Mathing",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the bells of port royal"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137186720713990199"
+ },
+ {
+  "band": "RickyBobbie",
+  "name": "Banana A Day",
+  "triggers": [
+   "banana a day"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137194312060273096"
  }
 ]
