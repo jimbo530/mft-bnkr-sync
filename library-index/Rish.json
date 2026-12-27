@@ -113,14 +113,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Will Ye Come to Shillwood",
-  "triggers": [
-   "will ye come to shillwood"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113445291810582625",
-  "tag": "$MfT"
- },
- {
   "name": "The Warden's Round",
   "triggers": [
    "the warden's round"
@@ -406,6 +398,14 @@
    "spread the spark"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137013087836278798",
+  "tag": "MfT"
+ },
+ {
+  "name": "Will Ye Come to Shillwood",
+  "triggers": [
+   "will ye come to shillwood"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137126323315220635",
   "tag": "MfT"
  }
 ]

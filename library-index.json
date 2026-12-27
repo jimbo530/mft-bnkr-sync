@@ -3282,14 +3282,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113410054464372834"
  },
  {
-  "band": "Rish",
-  "name": "Will Ye Come to Shillwood",
-  "triggers": [
-   "will ye come to shillwood"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113445291810582625"
- },
- {
   "band": "MR",
   "name": "First Everybody Builds",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "sign on"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137073474447216972"
+ },
+ {
+  "band": "Rish",
+  "name": "Will Ye Come to Shillwood",
+  "triggers": [
+   "will ye come to shillwood"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137126323315220635"
  }
 ]
