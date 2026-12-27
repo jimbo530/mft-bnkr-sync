@@ -1834,14 +1834,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106066709962449094"
  },
  {
-  "band": "RickyBobbie",
-  "name": "Wind In Your Sails",
-  "triggers": [
-   "wind in your sails"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106096952257462647"
- },
- {
   "band": "MV",
   "name": "Digerie Dude - Small Voices Big Waves",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "water to the village"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137201867515965568"
+ },
+ {
+  "band": "RickyBobbie",
+  "name": "Wind In Your Sails",
+  "triggers": [
+   "wind in your sails"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137209412171292768"
  }
 ]
