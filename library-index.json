@@ -3722,14 +3722,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2117275574469120261"
  },
  {
-  "band": "DGT",
-  "name": "The Show Goes On",
-  "triggers": [
-   "the show goes on"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117315800298135595"
- },
- {
   "band": "Bongo",
   "name": "Drums Don't Stop",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "three weeks in a minute"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137307552832536783"
+ },
+ {
+  "band": "DGT",
+  "name": "The Show Goes On",
+  "triggers": [
+   "the show goes on"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137315110905352399"
  }
 ]
