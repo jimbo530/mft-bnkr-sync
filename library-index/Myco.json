@@ -344,14 +344,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Vault That Feeds",
-  "triggers": [
-   "the vault that feeds"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111034421956473016",
-  "tag": "$MfT"
- },
- {
   "name": "- Counted and Kept",
   "triggers": [
    "- counted and kept"
@@ -933,6 +925,14 @@
    "- sky people (good vibes make forests)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136945142456046040",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Vault That Feeds",
+  "triggers": [
+   "the vault that feeds"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137247172663882008",
   "tag": "MfT"
  }
 ]
