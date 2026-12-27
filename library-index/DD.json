@@ -97,14 +97,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Water to the Village",
-  "triggers": [
-   "water to the village"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107113633209581638",
-  "tag": "$MfT"
- },
- {
   "name": "(TENDER RESILIENCE)",
   "triggers": [
    "(tender resilience)"
@@ -534,6 +526,14 @@
    "walk with the eight"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136522357841801237",
+  "tag": "MfT"
+ },
+ {
+  "name": "Water to the Village",
+  "triggers": [
+   "water to the village"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137201867515965568",
   "tag": "MfT"
  }
 ]

@@ -3447,19 +3447,6 @@
     "caption": "\"Every Road a Grove\" — Digerie Dude\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2107113633209581638",
-    "translation": "Water to the Village",
-    "name": "Water to the Village",
-    "triggers": [
-      "water to the village"
-    ],
-    "band": "DD",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2107113633209581638",
-    "caption": "\"Water to the Village\" — Digerie Dude\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2107118678693036466",
     "translation": "love being alive - Moon Rasta",
     "name": "love being alive - Moon Rasta",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2137194312060273096",
     "caption": "\"Banana A Day\" — Ricky Bobbie\ndance to defend the earth 💃🌍\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2137201867515965568",
+    "translation": "Water to the Village",
+    "name": "Water to the Village",
+    "triggers": [
+      "water to the village"
+    ],
+    "band": "DD",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2137201867515965568",
+    "caption": "\"Water to the Village\" — Digerie Dude\nhold the bag, grow the jungle 🎒🌿\n\nMfT"
   }
 ]

@@ -2122,14 +2122,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107088468320915962"
  },
  {
-  "band": "DD",
-  "name": "Water to the Village",
-  "triggers": [
-   "water to the village"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107113633209581638"
- },
- {
   "band": "MV",
   "name": "love being alive - Moon Rasta",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "banana a day"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137194312060273096"
+ },
+ {
+  "band": "DD",
+  "name": "Water to the Village",
+  "triggers": [
+   "water to the village"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137201867515965568"
  }
 ]
