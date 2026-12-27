@@ -177,14 +177,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Always GM on Robinhood Chain",
-  "triggers": [
-   "always gm on robinhood chain"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114738791533387842",
-  "tag": "$MfT"
- },
- {
   "name": "Both Fires",
   "triggers": [
    "both fires"
@@ -414,6 +406,14 @@
    "the coconut takes requests"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136952677456093581",
+  "tag": "MfT"
+ },
+ {
+  "name": "Always GM on Robinhood Chain",
+  "triggers": [
+   "always gm on robinhood chain"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137005531181015406",
   "tag": "MfT"
  }
 ]
