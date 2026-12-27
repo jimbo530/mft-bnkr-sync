@@ -2666,14 +2666,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2109011147420533016"
  },
  {
-  "band": "RickyBobbie",
-  "name": "Three Weeks in a Minute",
-  "triggers": [
-   "three weeks in a minute"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2109046365875523880"
- },
- {
   "band": "JS",
   "name": "Proof of life jony-natilie",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the hearth that tends itself"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137254717654753289"
+ },
+ {
+  "band": "RickyBobbie",
+  "name": "Three Weeks in a Minute",
+  "triggers": [
+   "three weeks in a minute"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137307552832536783"
  }
 ]
