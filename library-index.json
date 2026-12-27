@@ -1786,14 +1786,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105890583621361954"
  },
  {
-  "band": "Strut",
-  "name": "Play Games, Save The World",
-  "triggers": [
-   "play games, save the world"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105915706394943759"
- },
- {
   "band": "Bongo",
   "name": "The Beat Votes Tomorrow",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "will ye come to shillwood"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137126323315220635"
+ },
+ {
+  "band": "Strut",
+  "name": "Play Games, Save The World",
+  "triggers": [
+   "play games, save the world"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137133866741584364"
  }
 ]
