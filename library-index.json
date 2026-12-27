@@ -2442,14 +2442,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108059857853063293"
  },
  {
-  "band": "RickyBobbie",
-  "name": "Sign On",
-  "triggers": [
-   "sign on"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108064896298459342"
- },
- {
   "band": "JS",
   "name": "Blockchain Boogie",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "name it once"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137065916055646252"
+ },
+ {
+  "band": "RickyBobbie",
+  "name": "Sign On",
+  "triggers": [
+   "sign on"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137073474447216972"
  }
 ]
