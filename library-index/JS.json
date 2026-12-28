@@ -313,14 +313,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Plate on the Table",
-  "triggers": [
-   "plate on the table"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116671607657697514",
-  "tag": "$MfT"
- },
- {
   "name": "Dig Season",
   "triggers": [
    "dig season"
@@ -782,6 +774,14 @@
    "blueprint in my head"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2135556009036804410",
+  "tag": "MfT"
+ },
+ {
+  "name": "Plate on the Table",
+  "triggers": [
+   "plate on the table"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137375501081600307",
   "tag": "MfT"
  }
 ]

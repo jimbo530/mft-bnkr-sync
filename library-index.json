@@ -3594,14 +3594,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116631355526164605"
  },
  {
-  "band": "JS",
-  "name": "Plate on the Table",
-  "triggers": [
-   "plate on the table"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116671607657697514"
- },
- {
   "band": "DGT",
   "name": "Bear Market Ballroom",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the beat votes tomorrow"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137367959924265072"
+ },
+ {
+  "band": "JS",
+  "name": "Plate on the Table",
+  "triggers": [
+   "plate on the table"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137375501081600307"
  }
 ]
