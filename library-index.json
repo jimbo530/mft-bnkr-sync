@@ -3306,14 +3306,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113973732712595466"
  },
  {
-  "band": "Bongo",
-  "name": "Number Go Up, Number Go Down (Always Fun In Monkey Town)",
-  "triggers": [
-   "number go up, number go down (always fun in monkey town)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114009001029501033"
- },
- {
   "band": "DD",
   "name": "Dancefloor Grows a Forest",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "plant it back"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137428357880951028"
+ },
+ {
+  "band": "Bongo",
+  "name": "Number Go Up, Number Go Down (Always Fun In Monkey Town)",
+  "triggers": [
+   "number go up, number go down (always fun in monkey town)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137435906231468395"
  }
 ]
