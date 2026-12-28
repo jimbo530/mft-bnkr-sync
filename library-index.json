@@ -3082,14 +3082,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112478958461575246"
  },
  {
-  "band": "Rish",
-  "name": "Plant It Back",
-  "triggers": [
-   "plant it back"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112483986907803933"
- },
- {
   "band": "Jasmine",
   "name": "A Banana a Day (Monkey Town)",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "plate on the table"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137375501081600307"
+ },
+ {
+  "band": "Rish",
+  "name": "Plant It Back",
+  "triggers": [
+   "plant it back"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137428357880951028"
  }
 ]
