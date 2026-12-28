@@ -2745,19 +2745,6 @@
     "caption": "\"The Rainmakers Daughter\" — Jony Sings\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2105674188040073480",
-    "translation": "The Backwards Paywall",
-    "name": "The Backwards Paywall",
-    "triggers": [
-      "the backwards paywall"
-    ],
-    "band": "DGT",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2105674188040073480",
-    "caption": "\"The Backwards Paywall\" — Damned Good Time Orchestra\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2105699293243887995",
     "translation": "Greatness Grows",
     "name": "Greatness Grows",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2137586902735736985",
     "caption": "\"Plant It Loud\" — CB\nvibes for the canopy 🎧🍃\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2137647322636972504",
+    "translation": "The Backwards Paywall",
+    "name": "The Backwards Paywall",
+    "triggers": [
+      "the backwards paywall"
+    ],
+    "band": "DGT",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2137647322636972504",
+    "caption": "\"The Backwards Paywall\" — Damned Good Time Orchestra\ngood tunes, real forests 🎵🌲\n\nMfT"
   }
 ]

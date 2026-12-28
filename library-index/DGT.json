@@ -41,14 +41,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Backwards Paywall",
-  "triggers": [
-   "the backwards paywall"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105674188040073480",
-  "tag": "$MfT"
- },
- {
   "name": "The Diamond Hand Swing",
   "triggers": [
    "the diamond hand swing"
@@ -310,6 +302,14 @@
    "the show goes on"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137315110905352399",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Backwards Paywall",
+  "triggers": [
+   "the backwards paywall"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137647322636972504",
   "tag": "MfT"
  }
 ]
