@@ -3546,14 +3546,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116626326970835094"
  },
  {
-  "band": "Rish",
-  "name": "Bet On Yourself",
-  "triggers": [
-   "bet on yourself"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116631355526164605"
- },
- {
   "band": "DGT",
   "name": "Bear Market Ballroom",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "come all ye (sing a forest)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137571809952174151"
+ },
+ {
+  "band": "Rish",
+  "name": "Bet On Yourself",
+  "triggers": [
+   "bet on yourself"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137579357237297441"
  }
 ]
