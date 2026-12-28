@@ -65,14 +65,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Come All Ye (Sing a Forest)",
-  "triggers": [
-   "come all ye (sing a forest)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108845000951779521",
-  "tag": "$MfT"
- },
- {
   "name": "Setups in Disguise",
   "triggers": [
    "setups in disguise"
@@ -406,6 +398,14 @@
    "plant it back"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137428357880951028",
+  "tag": "MfT"
+ },
+ {
+  "name": "Come All Ye (Sing a Forest)",
+  "triggers": [
+   "come all ye (sing a forest)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137571809952174151",
   "tag": "MfT"
  }
 ]

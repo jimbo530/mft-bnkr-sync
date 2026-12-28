@@ -2602,14 +2602,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108769564464955711"
  },
  {
-  "band": "Rish",
-  "name": "Come All Ye (Sing a Forest)",
-  "triggers": [
-   "come all ye (sing a forest)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108845000951779521"
- },
- {
   "band": "MR",
   "name": "Coast to the Cabinet",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the realest magic"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137534045198172369"
+ },
+ {
+  "band": "Rish",
+  "name": "Come All Ye (Sing a Forest)",
+  "triggers": [
+   "come all ye (sing a forest)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137571809952174151"
  }
 ]
