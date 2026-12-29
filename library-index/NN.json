@@ -65,14 +65,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Price of a Song Darling",
-  "triggers": [
-   "the price of a song darling"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110908629645746594",
-  "tag": "$MfT"
- },
- {
   "name": "It Does It for You",
   "triggers": [
    "it does it for you"
@@ -390,6 +382,14 @@
    "little meme little tree"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136590298482438176",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Price of a Song Darling",
+  "triggers": [
+   "the price of a song darling"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137760538700415287",
   "tag": "MfT"
  }
 ]
