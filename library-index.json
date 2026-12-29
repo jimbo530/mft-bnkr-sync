@@ -1666,14 +1666,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105613727080792181"
  },
  {
-  "band": "Rish",
-  "name": "The Bringing-In",
-  "triggers": [
-   "the bringing-in"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105618757817172040"
- },
- {
   "band": "JS",
   "name": "For the Short Lived",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "catch the song, pass the song"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137881332524945797"
+ },
+ {
+  "band": "Rish",
+  "name": "The Bringing-In",
+  "triggers": [
+   "the bringing-in"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137903995129622884"
  }
 ]
