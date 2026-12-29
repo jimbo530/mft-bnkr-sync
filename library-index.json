@@ -3611,14 +3611,6 @@
  },
  {
   "band": "WarMachine",
-  "name": "Can't Be Stopped",
-  "triggers": [
-   "can't be stopped"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117597692507332638"
- },
- {
-  "band": "WarMachine",
   "name": "Dirt Under The Nails",
   "triggers": [
    "dirt under the nails"
@@ -8432,5 +8424,13 @@
    "the good word"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137911537520013422"
+ },
+ {
+  "band": "WarMachine",
+  "name": "Can't Be Stopped",
+  "triggers": [
+   "can't be stopped"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137971951385666004"
  }
 ]
