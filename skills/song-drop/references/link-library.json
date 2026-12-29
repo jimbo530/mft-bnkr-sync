@@ -4695,19 +4695,6 @@
     "caption": "\"Back A Friend's Dream\" — Jasmine\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2111512602534621683",
-    "translation": "Meme to a Mangrove",
-    "name": "Meme to a Mangrove",
-    "triggers": [
-      "meme to a mangrove"
-    ],
-    "band": "DD",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2111512602534621683",
-    "caption": "\"Meme to a Mangrove\" — Digerie Dude\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2111517624869777754",
     "translation": "No Gate",
     "name": "No Gate",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2137971951385666004",
     "caption": "\"Can't Be Stopped\" — War Machine\nyield becomes trees 🌊🌲\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2138024781848936900",
+    "translation": "Meme to a Mangrove",
+    "name": "Meme to a Mangrove",
+    "triggers": [
+      "meme to a mangrove"
+    ],
+    "band": "DD",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2138024781848936900",
+    "caption": "\"Meme to a Mangrove\" — Digerie Dude\nwe don't sell tokens to plant trees — the yield does it 🌊🌳\n\nMfT"
   }
 ]

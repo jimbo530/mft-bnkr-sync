@@ -2890,14 +2890,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111477393370017877"
  },
  {
-  "band": "DD",
-  "name": "Meme to a Mangrove",
-  "triggers": [
-   "meme to a mangrove"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111512602534621683"
- },
- {
   "band": "EBM",
   "name": "No Gate",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "can't be stopped"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137971951385666004"
+ },
+ {
+  "band": "DD",
+  "name": "Meme to a Mangrove",
+  "triggers": [
+   "meme to a mangrove"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138024781848936900"
  }
 ]
