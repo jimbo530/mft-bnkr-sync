@@ -2090,14 +2090,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107058274050646198"
  },
  {
-  "band": "DD",
-  "name": "Every Road a Grove",
-  "triggers": [
-   "every road a grove"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107088468320915962"
- },
- {
   "band": "MV",
   "name": "love being alive - Moon Rasta",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "pennies into thunder"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137820934543216816"
+ },
+ {
+  "band": "DD",
+  "name": "Every Road a Grove",
+  "triggers": [
+   "every road a grove"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137828489885520175"
  }
 ]

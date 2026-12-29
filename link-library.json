@@ -3395,19 +3395,6 @@
     "caption": "\"Two Shores, One Agent\" — Rish\nevery listen grows the jungle\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2107088468320915962",
-    "translation": "Every Road a Grove",
-    "name": "Every Road a Grove",
-    "triggers": [
-      "every road a grove"
-    ],
-    "band": "DD",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2107088468320915962",
-    "caption": "\"Every Road a Grove\" — Digerie Dude\ndance to defend the earth\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2107118678693036466",
     "translation": "love being alive - Moon Rasta",
     "name": "love being alive - Moon Rasta",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2137820934543216816",
     "caption": "\"Pennies Into Thunder\" — Miss Strut\npumps itself. plants forests. 🌲💰\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2137828489885520175",
+    "translation": "Every Road a Grove",
+    "name": "Every Road a Grove",
+    "triggers": [
+      "every road a grove"
+    ],
+    "band": "DD",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2137828489885520175",
+    "caption": "\"Every Road a Grove\" — Digerie Dude\nthe forest compounds ♻️🌲\n\nMfT"
   }
 ]
