@@ -2866,14 +2866,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111316312123117681"
  },
  {
-  "band": "EBM",
-  "name": "The Good Word",
-  "triggers": [
-   "the good word"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111351500073013388"
- },
- {
   "band": "HammerTone",
   "name": "Name It and It's Made",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the bringing-in"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137903995129622884"
+ },
+ {
+  "band": "EBM",
+  "name": "The Good Word",
+  "triggers": [
+   "the good word"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2137911537520013422"
  }
 ]
