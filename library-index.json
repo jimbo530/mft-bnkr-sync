@@ -2106,14 +2106,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107204188295844019"
  },
  {
-  "band": "Rish",
-  "name": "The Planter's Rounds",
-  "triggers": [
-   "the planter's rounds"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107244478893351387"
- },
- {
   "band": "Jasmine",
   "name": "Shade I'll Never Sit In",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "it brought its own pack"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138273960307433584"
+ },
+ {
+  "band": "Rish",
+  "name": "The Planter's Rounds",
+  "triggers": [
+   "the planter's rounds"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138334322058813595"
  }
 ]
