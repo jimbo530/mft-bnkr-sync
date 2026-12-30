@@ -3330,14 +3330,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2115297484318613660"
  },
  {
-  "band": "HammerTone",
-  "name": "The Guild That Raises You",
-  "triggers": [
-   "the guild that raises you"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2115337731102450114"
- },
- {
   "band": "Biggins",
   "name": "Let It Die (Watch Me)",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "noon over the new grove"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138145579146313737"
+ },
+ {
+  "band": "HammerTone",
+  "name": "The Guild That Raises You",
+  "triggers": [
+   "the guild that raises you"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138153128566391165"
  }
 ]
