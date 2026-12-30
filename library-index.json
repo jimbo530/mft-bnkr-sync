@@ -2490,14 +2490,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108603455761727879"
  },
  {
-  "band": "JS",
-  "name": "The Block Plants Oaks",
-  "triggers": [
-   "the block plants oaks"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108608490801357247"
- },
- {
   "band": "Myco",
   "name": "One Act At A Time",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "ebm - meme war"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138205975303606625"
+ },
+ {
+  "band": "JS",
+  "name": "The Block Plants Oaks",
+  "triggers": [
+   "the block plants oaks"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138213525990363556"
  }
 ]
