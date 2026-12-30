@@ -2986,14 +2986,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2112358112233472506"
  },
  {
-  "band": "DD",
-  "name": "Down the Trade Routes",
-  "triggers": [
-   "down the trade routes"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112403453485961720"
- },
- {
   "band": "Myco",
   "name": "Roots That Hold",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "oldest magic"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138032331164192862"
+ },
+ {
+  "band": "DD",
+  "name": "Down the Trade Routes",
+  "triggers": [
+   "down the trade routes"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138092731926774121"
  }
 ]
