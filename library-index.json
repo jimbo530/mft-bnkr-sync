@@ -1930,14 +1930,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106605312983622048"
  },
  {
-  "band": "CB",
-  "name": "EBM - MEME War",
-  "triggers": [
-   "ebm - meme war"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106635495371383251"
- },
- {
   "band": "Jasmine",
   "name": "Warmth of the Dwarven Hearth",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the guild that raises you"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138153128566391165"
+ },
+ {
+  "band": "CB",
+  "name": "EBM - MEME War",
+  "triggers": [
+   "ebm - meme war"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138205975303606625"
  }
 ]
