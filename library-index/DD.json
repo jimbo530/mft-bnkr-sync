@@ -161,14 +161,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Noon Over The New Grove",
-  "triggers": [
-   "noon over the new grove"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114250592054870054",
-  "tag": "$MfT"
- },
- {
   "name": "Roots That Hold Forever",
   "triggers": [
    "roots that hold forever"
@@ -534,6 +526,14 @@
    "down the trade routes"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138092731926774121",
+  "tag": "MfT"
+ },
+ {
+  "name": "Noon Over The New Grove",
+  "triggers": [
+   "noon over the new grove"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138145579146313737",
   "tag": "MfT"
  }
 ]

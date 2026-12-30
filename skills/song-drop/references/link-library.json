@@ -5254,19 +5254,6 @@
     "caption": "\"Post Laugh Plant Repeat\" — CB\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2114250592054870054",
-    "translation": "Noon Over The New Grove",
-    "name": "Noon Over The New Grove",
-    "triggers": [
-      "noon over the new grove"
-    ],
-    "band": "DD",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2114250592054870054",
-    "caption": "\"Noon Over The New Grove\" — Digerie Dude\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2114336157676798145",
     "translation": "The Warden's Round",
     "name": "The Warden's Round",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2138092731926774121",
     "caption": "\"Down the Trade Routes\" — Digerie Dude\nthe soundtrack of the forest 🎶🌲\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2138145579146313737",
+    "translation": "Noon Over The New Grove",
+    "name": "Noon Over The New Grove",
+    "triggers": [
+      "noon over the new grove"
+    ],
+    "band": "DD",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2138145579146313737",
+    "caption": "\"Noon Over The New Grove\" — Digerie Dude\nvibes for the canopy 🎧🍃\n\nMfT"
   }
 ]
