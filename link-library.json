@@ -5592,19 +5592,6 @@
     "caption": "\"- Seeds Of Tomorrow\" — Myco\nlisten, like, and share to fund forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2117109483503485232",
-    "translation": "Roots Go Down",
-    "name": "Roots Go Down",
-    "triggers": [
-      "roots go down"
-    ],
-    "band": "MR",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2117109483503485232",
-    "caption": "\"Roots Go Down\" — Moon Rasta\nturn it up for the trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2117114474259739046",
     "translation": "Still Standing Here",
     "name": "Still Standing Here",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2138387187032862847",
     "caption": "\"Money Grows Trees (They Said It Wrong)\" — Bongo\nplay it loud, plant it deep 🔊🌱\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2138394717159080187",
+    "translation": "Roots Go Down",
+    "name": "Roots Go Down",
+    "triggers": [
+      "roots go down"
+    ],
+    "band": "MR",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2138394717159080187",
+    "caption": "\"Roots Go Down\" — Moon Rasta\nbuys its own dip, plants its own forest 🤖🌳\n\nMfT"
   }
 ]

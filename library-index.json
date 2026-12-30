@@ -3443,14 +3443,6 @@
  },
  {
   "band": "MR",
-  "name": "Roots Go Down",
-  "triggers": [
-   "roots go down"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117109483503485232"
- },
- {
-  "band": "MR",
   "name": "Still Standing Here",
   "triggers": [
    "still standing here"
@@ -8432,5 +8424,13 @@
    "money grows trees (they said it wrong)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138387187032862847"
+ },
+ {
+  "band": "MR",
+  "name": "Roots Go Down",
+  "triggers": [
+   "roots go down"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138394717159080187"
  }
 ]

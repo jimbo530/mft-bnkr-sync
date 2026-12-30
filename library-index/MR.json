@@ -233,14 +233,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Roots Go Down",
-  "triggers": [
-   "roots go down"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117109483503485232",
-  "tag": "$MfT"
- },
- {
   "name": "Still Standing Here",
   "triggers": [
    "still standing here"
@@ -462,6 +454,14 @@
    "where i can"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2136771496227803168",
+  "tag": "MfT"
+ },
+ {
+  "name": "Roots Go Down",
+  "triggers": [
+   "roots go down"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138394717159080187",
   "tag": "MfT"
  }
 ]
