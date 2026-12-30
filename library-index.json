@@ -3170,14 +3170,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113812665906655342"
  },
  {
-  "band": "Biggins",
-  "name": "It Brought Its Own Pack",
-  "triggers": [
-   "it brought its own pack"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113847892192444869"
- },
- {
   "band": "MR",
   "name": "Champion of the Trees",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the block plants oaks"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138213525990363556"
+ },
+ {
+  "band": "Biggins",
+  "name": "It Brought Its Own Pack",
+  "triggers": [
+   "it brought its own pack"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138273960307433584"
  }
 ]
