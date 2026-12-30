@@ -1626,14 +1626,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105518142810157155"
  },
  {
-  "band": "Bongo",
-  "name": "Money Grows Trees (They Said It Wrong)",
-  "triggers": [
-   "money grows trees (they said it wrong)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105543250018783691"
- },
- {
   "band": "MV",
   "name": "Opp to be awesome - Biggins Mcjamin",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the planter's rounds"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138334322058813595"
+ },
+ {
+  "band": "Bongo",
+  "name": "Money Grows Trees (They Said It Wrong)",
+  "triggers": [
+   "money grows trees (they said it wrong)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138387187032862847"
  }
 ]
