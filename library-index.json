@@ -2250,14 +2250,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107727693265457154"
  },
  {
-  "band": "WarMachine",
-  "name": "March to the Time War",
-  "triggers": [
-   "march to the time war"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107788095143780591"
- },
- {
   "band": "JS",
   "name": "Devil Wants My Song",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "first seat"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138455118940873023"
+ },
+ {
+  "band": "WarMachine",
+  "name": "March to the Time War",
+  "triggers": [
+   "march to the time war"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138507977250210116"
  }
 ]

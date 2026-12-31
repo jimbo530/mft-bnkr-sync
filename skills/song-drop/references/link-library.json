@@ -3655,19 +3655,6 @@
     "caption": "\"Move Your Feet, Fund The Forest\" — Myco\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2107788095143780591",
-    "translation": "March to the Time War",
-    "name": "March to the Time War",
-    "triggers": [
-      "march to the time war"
-    ],
-    "band": "WarMachine",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2107788095143780591",
-    "caption": "\"March to the Time War\" — War Machine\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2107793122629406894",
     "translation": "Devil Wants My Song",
     "name": "Devil Wants My Song",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2138455118940873023",
     "caption": "\"First Seat\" — Jony Sings\nplay it loud, plant it deep 🔊🌱\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2138507977250210116",
+    "translation": "March to the Time War",
+    "name": "March to the Time War",
+    "triggers": [
+      "march to the time war"
+    ],
+    "band": "WarMachine",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2138507977250210116",
+    "caption": "\"March to the Time War\" — War Machine\nrooted together 🌳💚\n\nMfT"
   }
 ]
