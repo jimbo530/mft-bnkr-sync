@@ -2210,14 +2210,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107576701710393489"
  },
  {
-  "band": "Myco",
-  "name": "- It Does Not Go Unseen",
-  "triggers": [
-   "- it does not go unseen"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107667311192584228"
- },
- {
   "band": "MR",
   "name": "We Water Each Other vid",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "no gate"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138689150291259773"
+ },
+ {
+  "band": "Myco",
+  "name": "- It Does Not Go Unseen",
+  "triggers": [
+   "- it does not go unseen"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138696721047633952"
  }
 ]

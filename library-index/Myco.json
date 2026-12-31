@@ -280,14 +280,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "- It Does Not Go Unseen",
-  "triggers": [
-   "- it does not go unseen"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107667311192584228",
-  "tag": "$MfT"
- },
- {
   "name": "Move Your Feet, Fund The Forest",
   "triggers": [
    "move your feet, fund the forest"
@@ -933,6 +925,14 @@
    "- all one network"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138568367237652709",
+  "tag": "MfT"
+ },
+ {
+  "name": "- It Does Not Go Unseen",
+  "triggers": [
+   "- it does not go unseen"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138696721047633952",
   "tag": "MfT"
  }
 ]
