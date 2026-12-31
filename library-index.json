@@ -1659,14 +1659,6 @@
  },
  {
   "band": "JS",
-  "name": "For the Short Lived",
-  "triggers": [
-   "for the short lived"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105643975017152587"
- },
- {
-  "band": "JS",
   "name": "The Rainmakers Daughter",
   "triggers": [
    "the rainmakers daughter"
@@ -8432,5 +8424,13 @@
    "plant it anyway"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138575911158952285"
+ },
+ {
+  "band": "JS",
+  "name": "For the Short Lived",
+  "triggers": [
+   "for the short lived"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138628764376416365"
  }
 ]
