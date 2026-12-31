@@ -384,14 +384,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "- All One Network",
-  "triggers": [
-   "- all one network"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116988690987712572",
-  "tag": "$MfT"
- },
- {
   "name": "- Dream Out Loud",
   "triggers": [
    "- dream out loud"
@@ -933,6 +925,14 @@
    "- mycelium never empties"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137488763873841252",
+  "tag": "MfT"
+ },
+ {
+  "name": "- All One Network",
+  "triggers": [
+   "- all one network"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138568367237652709",
   "tag": "MfT"
  }
 ]

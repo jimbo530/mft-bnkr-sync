@@ -3379,14 +3379,6 @@
  },
  {
   "band": "Myco",
-  "name": "- All One Network",
-  "triggers": [
-   "- all one network"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116988690987712572"
- },
- {
-  "band": "Myco",
   "name": "- Dream Out Loud",
   "triggers": [
    "- dream out loud"
@@ -8432,5 +8424,13 @@
    "haul the harvest home"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138515520936641009"
+ },
+ {
+  "band": "Myco",
+  "name": "- All One Network",
+  "triggers": [
+   "- all one network"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138568367237652709"
  }
 ]
