@@ -2874,14 +2874,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2111638438587871569"
  },
  {
-  "band": "JS",
-  "name": "First Seat",
-  "triggers": [
-   "first seat"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111713919127425389"
- },
- {
   "band": "DGT",
   "name": "Just Got Out",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "dancefloor grows a forest"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138447582049255553"
+ },
+ {
+  "band": "JS",
+  "name": "First Seat",
+  "triggers": [
+   "first seat"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138455118940873023"
  }
 ]
