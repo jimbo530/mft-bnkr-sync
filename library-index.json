@@ -2827,14 +2827,6 @@
  },
  {
   "band": "EBM",
-  "name": "No Gate",
-  "triggers": [
-   "no gate"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111517624869777754"
- },
- {
-  "band": "EBM",
   "name": "Feed The People",
   "triggers": [
    "feed the people"
@@ -8432,5 +8424,13 @@
    "quick off the line"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138636308738158634"
+ },
+ {
+  "band": "EBM",
+  "name": "No Gate",
+  "triggers": [
+   "no gate"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138689150291259773"
  }
 ]

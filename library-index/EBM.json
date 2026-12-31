@@ -278,14 +278,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "No Gate",
-  "triggers": [
-   "no gate"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111517624869777754",
-  "tag": "$MfT"
- },
- {
   "name": "Feed The People",
   "triggers": [
    "feed the people"
@@ -875,6 +867,14 @@
    "oldest magic"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138032331164192862",
+  "tag": "MfT"
+ },
+ {
+  "name": "No Gate",
+  "triggers": [
+   "no gate"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138689150291259773",
   "tag": "MfT"
  }
 ]
