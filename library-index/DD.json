@@ -153,14 +153,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Dancefloor Grows a Forest",
-  "triggers": [
-   "dancefloor grows a forest"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114049264913358959",
-  "tag": "$MfT"
- },
- {
   "name": "Roots That Hold Forever",
   "triggers": [
    "roots that hold forever"
@@ -534,6 +526,14 @@
    "noon over the new grove"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138145579146313737",
+  "tag": "MfT"
+ },
+ {
+  "name": "Dancefloor Grows a Forest",
+  "triggers": [
+   "dancefloor grows a forest"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138447582049255553",
   "tag": "MfT"
  }
 ]

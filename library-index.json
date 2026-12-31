@@ -3170,14 +3170,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113973732712595466"
  },
  {
-  "band": "DD",
-  "name": "Dancefloor Grows a Forest",
-  "triggers": [
-   "dancefloor grows a forest"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2114049264913358959"
- },
- {
   "band": "EBM",
   "name": "Plug That Backs Real Ones",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "roots go down"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138394717159080187"
+ },
+ {
+  "band": "DD",
+  "name": "Dancefloor Grows a Forest",
+  "triggers": [
+   "dancefloor grows a forest"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138447582049255553"
  }
 ]
