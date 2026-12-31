@@ -81,14 +81,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Plant It Anyway",
-  "triggers": [
-   "plant it anyway"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117753708192645220",
-  "tag": "$MfT"
- },
- {
   "name": "Plain Words, Open Road",
   "triggers": [
    "plain words, open road"
@@ -150,6 +142,14 @@
    "settle like fertile rain"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137496300123787731",
+  "tag": "MfT"
+ },
+ {
+  "name": "Plant It Anyway",
+  "triggers": [
+   "plant it anyway"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138575911158952285",
   "tag": "MfT"
  }
 ]
