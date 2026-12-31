@@ -105,14 +105,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Dip Boogie",
-  "triggers": [
-   "dip boogie"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116832683544211925",
-  "tag": "$MfT"
- },
- {
   "name": "One More Grove Tonight",
   "triggers": [
    "one more grove tonight"
@@ -310,6 +302,14 @@
    "open the gates (monkey town tonight)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138749590400631133",
+  "tag": "MfT"
+ },
+ {
+  "name": "Dip Boogie",
+  "triggers": [
+   "dip boogie"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138757140307116534",
   "tag": "MfT"
  }
 ]

@@ -3322,14 +3322,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116792427621019977"
  },
  {
-  "band": "DGT",
-  "name": "Dip Boogie",
-  "triggers": [
-   "dip boogie"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116832683544211925"
- },
- {
   "band": "DD",
   "name": "Everybody In",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "open the gates (monkey town tonight)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138749590400631133"
+ },
+ {
+  "band": "DGT",
+  "name": "Dip Boogie",
+  "triggers": [
+   "dip boogie"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138757140307116534"
  }
 ]
