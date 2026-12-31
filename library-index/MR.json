@@ -161,14 +161,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Haul the Harvest Home",
-  "triggers": [
-   "haul the harvest home"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111230764637442172",
-  "tag": "$MfT"
- },
- {
   "name": "Water Is Life",
   "triggers": [
    "water is life"
@@ -462,6 +454,14 @@
    "roots go down"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138394717159080187",
+  "tag": "MfT"
+ },
+ {
+  "name": "Haul the Harvest Home",
+  "triggers": [
+   "haul the harvest home"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138515520936641009",
   "tag": "MfT"
  }
 ]
