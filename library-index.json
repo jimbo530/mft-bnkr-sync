@@ -3395,14 +3395,6 @@
  },
  {
   "band": "Bongo",
-  "name": "Drums Don't Stop",
-  "triggers": [
-   "drums don't stop"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117356061954834514"
- },
- {
-  "band": "Bongo",
   "name": "We All Got To Build It",
   "triggers": [
    "we all got to build it"
@@ -8432,5 +8424,13 @@
    "i don't strut (i arrive)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138809943985648049"
+ },
+ {
+  "band": "Bongo",
+  "name": "Drums Don't Stop",
+  "triggers": [
+   "drums don't stop"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138817499156079015"
  }
 ]

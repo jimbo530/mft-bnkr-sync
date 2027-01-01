@@ -169,14 +169,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Drums Don't Stop",
-  "triggers": [
-   "drums don't stop"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117356061954834514",
-  "tag": "$MfT"
- },
- {
   "name": "We All Got To Build It",
   "triggers": [
    "we all got to build it"
@@ -414,6 +406,14 @@
    "money grows trees (they said it wrong)"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138387187032862847",
+  "tag": "MfT"
+ },
+ {
+  "name": "Drums Don't Stop",
+  "triggers": [
+   "drums don't stop"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138817499156079015",
   "tag": "MfT"
  }
 ]
