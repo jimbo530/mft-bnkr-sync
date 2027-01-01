@@ -1235,14 +1235,6 @@
  },
  {
   "band": "Myco",
-  "name": "The Rite of the Floor",
-  "triggers": [
-   "the rite of the floor"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104415834785386666"
- },
- {
-  "band": "Myco",
   "name": "Welcome To The Party",
   "triggers": [
    "welcome to the party"
@@ -8432,5 +8424,13 @@
    "the hordes keep coming"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138998704476422547"
+ },
+ {
+  "band": "Myco",
+  "name": "The Rite of the Floor",
+  "triggers": [
+   "the rite of the floor"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139051556662133143"
  }
 ]
