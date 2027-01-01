@@ -4426,14 +4426,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2123370741282353460"
  },
  {
-  "band": "ALAN",
-  "name": "Rooted Deep",
-  "triggers": [
-   "rooted deep"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2123491520799981625"
- },
- {
   "band": "MV",
   "name": "Love is the work - Jasmine",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "bear market ballroom"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2139111974680104971"
+ },
+ {
+  "band": "ALAN",
+  "name": "Rooted Deep",
+  "triggers": [
+   "rooted deep"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139119501710913556"
  }
 ]
