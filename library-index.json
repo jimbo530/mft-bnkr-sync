@@ -3066,14 +3066,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2113807678963175599"
  },
  {
-  "band": "NN",
-  "name": "The Path to Personal Shows",
-  "triggers": [
-   "the path to personal shows"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113812665906655342"
- },
- {
   "band": "MR",
   "name": "Feed the Village",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the agent does it"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138938303202119839"
+ },
+ {
+  "band": "NN",
+  "name": "The Path to Personal Shows",
+  "triggers": [
+   "the path to personal shows"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138991153592582327"
  }
 ]
