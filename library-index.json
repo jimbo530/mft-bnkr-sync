@@ -2442,14 +2442,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2108568241236816100"
  },
  {
-  "band": "Strut",
-  "name": "I Don't Strut (I Arrive)",
-  "triggers": [
-   "i don't strut (i arrive)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108603455761727879"
- },
- {
   "band": "Myco",
   "name": "One Act At A Time",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "dip boogie"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138757140307116534"
+ },
+ {
+  "band": "Strut",
+  "name": "I Don't Strut (I Arrive)",
+  "triggers": [
+   "i don't strut (i arrive)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138809943985648049"
  }
 ]

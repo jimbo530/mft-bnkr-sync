@@ -3967,19 +3967,6 @@
     "caption": "\"Signal in the Noise\" — Digerie Dude\nevery listen grows the jungle\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2108603455761727879",
-    "translation": "I Don't Strut (I Arrive)",
-    "name": "I Don't Strut (I Arrive)",
-    "triggers": [
-      "i don't strut (i arrive)"
-    ],
-    "band": "Strut",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2108603455761727879",
-    "caption": "\"I Don't Strut (I Arrive)\" — Miss Strut\nlisten, like, and share to fund forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2108643750272504252",
     "translation": "One Act At A Time",
     "name": "One Act At A Time",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2138757140307116534",
     "caption": "\"Dip Boogie\" — Damned Good Time Orchestra\nthe FIRST bag that buys itself and grows forests — and we left the door open 🚪♻️🌳\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2138809943985648049",
+    "translation": "I Don't Strut (I Arrive)",
+    "name": "I Don't Strut (I Arrive)",
+    "triggers": [
+      "i don't strut (i arrive)"
+    ],
+    "band": "Strut",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2138809943985648049",
+    "caption": "\"I Don't Strut (I Arrive)\" — Miss Strut\na meme with roots 🌱😂\n\nMfT"
   }
 ]

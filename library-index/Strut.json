@@ -17,14 +17,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "I Don't Strut (I Arrive)",
-  "triggers": [
-   "i don't strut (i arrive)"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2108603455761727879",
-  "tag": "$MfT"
- },
- {
   "name": "Feathers Down",
   "triggers": [
    "feathers down"
@@ -150,6 +142,14 @@
    "pennies into thunder"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2137820934543216816",
+  "tag": "MfT"
+ },
+ {
+  "name": "I Don't Strut (I Arrive)",
+  "triggers": [
+   "i don't strut (i arrive)"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138809943985648049",
   "tag": "MfT"
  }
 ]
