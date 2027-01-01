@@ -2050,14 +2050,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2107118678693036466"
  },
  {
-  "band": "WarMachine",
-  "name": "The Hordes Keep Coming",
-  "triggers": [
-   "the hordes keep coming"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2107148865275097524"
- },
- {
   "band": "MR",
   "name": "Un-Rug-Able Family",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the path to personal shows"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138991153592582327"
+ },
+ {
+  "band": "WarMachine",
+  "name": "The Hordes Keep Coming",
+  "triggers": [
+   "the hordes keep coming"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138998704476422547"
  }
 ]
