@@ -4474,14 +4474,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2123370741282353460"
  },
  {
-  "band": "Rish",
-  "name": "The Ground Remembers",
-  "triggers": [
-   "the ground remembers"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2123483919320260788"
- },
- {
   "band": "ALAN",
   "name": "Rooted Deep",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "champion of the trees"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138877911163638127"
+ },
+ {
+  "band": "Rish",
+  "name": "The Ground Remembers",
+  "triggers": [
+   "the ground remembers"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138930758697824323"
  }
 ]
