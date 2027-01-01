@@ -1306,14 +1306,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2104647354708025727"
  },
  {
-  "band": "Bongo",
-  "name": "The Agent Does It",
-  "triggers": [
-   "the agent does it"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104672467465691204"
- },
- {
   "band": "MV",
   "name": "EBM- Ballinmoore extends its love",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the ground remembers"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138930758697824323"
+ },
+ {
+  "band": "Bongo",
+  "name": "The Agent Does It",
+  "triggers": [
+   "the agent does it"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138938303202119839"
  }
 ]

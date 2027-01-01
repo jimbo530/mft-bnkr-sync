@@ -65,14 +65,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Agent Does It",
-  "triggers": [
-   "the agent does it"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2104672467465691204",
-  "tag": "$MfT"
- },
- {
   "name": "Nobody Told The Tree To Grow",
   "triggers": [
    "nobody told the tree to grow"
@@ -414,6 +406,14 @@
    "drums don't stop"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138817499156079015",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Agent Does It",
+  "triggers": [
+   "the agent does it"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138938303202119839",
   "tag": "MfT"
  }
 ]
