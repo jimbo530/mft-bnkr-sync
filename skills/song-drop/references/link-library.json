@@ -5007,19 +5007,6 @@
     "caption": "\"The Path to Personal Shows\" — Natilie Nightclub\nlisten, like, and share to fund forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2113852973373637098",
-    "translation": "Champion of the Trees",
-    "name": "Champion of the Trees",
-    "triggers": [
-      "champion of the trees"
-    ],
-    "band": "MR",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2113852973373637098",
-    "caption": "\"Champion of the Trees\" — Moon Rasta\nlisten, like, and share to fund forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2113973732712595466",
     "translation": "Feed the Village",
     "name": "Feed the Village",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2138870362171457622",
     "caption": "\"The Seed In My Pack\" — Digerie Dude\nthis bag pumps itself while funding forests 🌲📈\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2138877911163638127",
+    "translation": "Champion of the Trees",
+    "name": "Champion of the Trees",
+    "triggers": [
+      "champion of the trees"
+    ],
+    "band": "MR",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2138877911163638127",
+    "caption": "\"Champion of the Trees\" — Moon Rasta\nyour bag has a carbon footprint. a good one 🐾🌲\n\nMfT"
   }
 ]

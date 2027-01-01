@@ -3083,14 +3083,6 @@
  },
  {
   "band": "MR",
-  "name": "Champion of the Trees",
-  "triggers": [
-   "champion of the trees"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2113852973373637098"
- },
- {
-  "band": "MR",
   "name": "Feed the Village",
   "triggers": [
    "feed the village"
@@ -8432,5 +8424,13 @@
    "the seed in my pack"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138870362171457622"
+ },
+ {
+  "band": "MR",
+  "name": "Champion of the Trees",
+  "triggers": [
+   "champion of the trees"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2138877911163638127"
  }
 ]
