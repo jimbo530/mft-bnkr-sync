@@ -3250,14 +3250,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2116626326970835094"
  },
  {
-  "band": "DGT",
-  "name": "Bear Market Ballroom",
-  "triggers": [
-   "bear market ballroom"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2116792427621019977"
- },
- {
   "band": "DD",
   "name": "Everybody In",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "two shores, one agent"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2139059101061517445"
+ },
+ {
+  "band": "DGT",
+  "name": "Bear Market Ballroom",
+  "triggers": [
+   "bear market ballroom"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139111974680104971"
  }
 ]
