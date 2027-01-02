@@ -73,14 +73,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Tavern at the Tide",
-  "triggers": [
-   "tavern at the tide"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2112358112233472506",
-  "tag": "$MfT"
- },
- {
   "name": "Just Ask Darling",
   "triggers": [
    "just ask darling"
@@ -390,6 +382,14 @@
    "the path to personal shows"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138991153592582327",
+  "tag": "MfT"
+ },
+ {
+  "name": "Tavern at the Tide",
+  "triggers": [
+   "tavern at the tide"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139232739085676928",
   "tag": "MfT"
  }
 ]
