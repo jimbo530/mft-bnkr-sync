@@ -105,14 +105,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Revolution Has Begun",
-  "triggers": [
-   "revolution has begun"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105568463674626351",
-  "tag": "$MfT"
- },
- {
   "name": "Name It Once",
   "triggers": [
    "name it once"
@@ -558,6 +550,14 @@
    "ebm - meme war"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138205975303606625",
+  "tag": "MfT"
+ },
+ {
+  "name": "Revolution Has Begun",
+  "triggers": [
+   "revolution has begun"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139361083089387942",
   "tag": "MfT"
  }
 ]
