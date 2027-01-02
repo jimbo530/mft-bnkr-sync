@@ -2690,14 +2690,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2110953884763963789"
  },
  {
-  "band": "MR",
-  "name": "Five Hundred Homes",
-  "triggers": [
-   "five hundred homes"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2110989153894633797"
- },
- {
   "band": "HammerTone",
   "name": "The Stone Beneath",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "nix at the front"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2139172344325157153"
+ },
+ {
+  "band": "MR",
+  "name": "Five Hundred Homes",
+  "triggers": [
+   "five hundred homes"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139179893942272024"
  }
 ]
