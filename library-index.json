@@ -3235,14 +3235,6 @@
  },
  {
   "band": "Myco",
-  "name": "- Dream Out Loud",
-  "triggers": [
-   "- dream out loud"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2117028908193157316"
- },
- {
-  "band": "Myco",
   "name": "- Rock Bottom Has A Basement",
   "triggers": [
    "- rock bottom has a basement"
@@ -8432,5 +8424,13 @@
    "tavern at the tide"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2139232739085676928"
+ },
+ {
+  "band": "Myco",
+  "name": "- Dream Out Loud",
+  "triggers": [
+   "- dream out loud"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139240289826943103"
  }
 ]
