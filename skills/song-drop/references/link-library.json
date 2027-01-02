@@ -2355,19 +2355,6 @@
     "caption": "\"Wide Open World\"\npress play, plant trees\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
   },
   {
-    "file": "https://x.com/MemeForTrees/status/2105075175410536899",
-    "translation": "One Mycelium",
-    "name": "One Mycelium",
-    "triggers": [
-      "one mycelium"
-    ],
-    "band": "Myco",
-    "tag": "$MfT",
-    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
-    "xPost": "https://x.com/MemeForTrees/status/2105075175410536899",
-    "caption": "\"- One Mycelium\" — Myco\ngood tunes, real forests\n\n$MfT 0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3"
-  },
-  {
     "file": "https://x.com/MemeForTrees/status/2105080254150680662",
     "translation": "The Internet We Dreamed Of",
     "name": "The Internet We Dreamed Of",
@@ -13702,5 +13689,18 @@
     "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
     "xPost": "https://x.com/MemeForTrees/status/2139293141639340416",
     "caption": "\"The Stone Beneath\" — Hammer Tone\nthis bag pumps itself while funding forests 🌲📈\n\nMfT"
+  },
+  {
+    "file": "https://x.com/MemeForTrees/status/2139300694200910272",
+    "translation": "One Mycelium",
+    "name": "One Mycelium",
+    "triggers": [
+      "one mycelium"
+    ],
+    "band": "Myco",
+    "tag": "MfT",
+    "ca": "0x8FB87d13B40B1A67B22ED1a17e2835fe7e3a9bA3",
+    "xPost": "https://x.com/MemeForTrees/status/2139300694200910272",
+    "caption": "\"- One Mycelium\" — Myco\nthe donation comes from yield, not your exit liquidity 💚⚙️\n\nMfT"
   }
 ]

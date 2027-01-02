@@ -1450,14 +1450,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105050058244669826"
  },
  {
-  "band": "Myco",
-  "name": "One Mycelium",
-  "triggers": [
-   "one mycelium"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105075175410536899"
- },
- {
   "band": "DD",
   "name": "The Internet We Dreamed Of",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "the stone beneath"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2139293141639340416"
+ },
+ {
+  "band": "Myco",
+  "name": "One Mycelium",
+  "triggers": [
+   "one mycelium"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139300694200910272"
  }
 ]
