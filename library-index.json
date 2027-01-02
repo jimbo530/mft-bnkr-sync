@@ -1882,14 +1882,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2106605312983622048"
  },
  {
-  "band": "Jasmine",
-  "name": "Warmth of the Dwarven Hearth",
-  "triggers": [
-   "warmth of the dwarven hearth"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2106660680799490441"
- },
- {
   "band": "NN",
   "name": "Grow Greatness",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "one mycelium"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2139300694200910272"
+ },
+ {
+  "band": "Jasmine",
+  "name": "Warmth of the Dwarven Hearth",
+  "triggers": [
+   "warmth of the dwarven hearth"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139353534868914615"
  }
 ]
