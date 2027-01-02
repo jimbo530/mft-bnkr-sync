@@ -65,14 +65,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "Nix at the Front",
-  "triggers": [
-   "nix at the front"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105825158929822068",
-  "tag": "$MfT"
- },
- {
   "name": "You Dont Know",
   "triggers": [
    "you dont know"
@@ -782,6 +774,14 @@
    "for the short lived"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138628764376416365",
+  "tag": "MfT"
+ },
+ {
+  "name": "Nix at the Front",
+  "triggers": [
+   "nix at the front"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139172344325157153",
   "tag": "MfT"
  }
 ]

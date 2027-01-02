@@ -1690,14 +1690,6 @@
   "xPost": "https://x.com/MemeForTrees/status/2105800002383618506"
  },
  {
-  "band": "JS",
-  "name": "Nix at the Front",
-  "triggers": [
-   "nix at the front"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2105825158929822068"
- },
- {
   "band": "Myco",
   "name": "Seeds To Save Humanity",
   "triggers": [
@@ -8432,5 +8424,13 @@
    "rooted deep"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2139119501710913556"
+ },
+ {
+  "band": "JS",
+  "name": "Nix at the Front",
+  "triggers": [
+   "nix at the front"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139172344325157153"
  }
 ]
