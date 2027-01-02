@@ -57,14 +57,6 @@
   "tag": "$MfT"
  },
  {
-  "name": "The Stone Beneath",
-  "triggers": [
-   "the stone beneath"
-  ],
-  "xPost": "https://x.com/MemeForTrees/status/2111074722012098984",
-  "tag": "$MfT"
- },
- {
   "name": "Name It and It's Made",
   "triggers": [
    "name it and it's made"
@@ -174,6 +166,14 @@
    "the guild that raises you"
   ],
   "xPost": "https://x.com/MemeForTrees/status/2138153128566391165",
+  "tag": "MfT"
+ },
+ {
+  "name": "The Stone Beneath",
+  "triggers": [
+   "the stone beneath"
+  ],
+  "xPost": "https://x.com/MemeForTrees/status/2139293141639340416",
   "tag": "MfT"
  }
 ]
